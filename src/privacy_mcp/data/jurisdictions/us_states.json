@@ -1,0 +1,1304 @@
+{
+  "jurisdictions": [
+    {
+      "code": "US-AL",
+      "name": "Alabama",
+      "region": "North America",
+      "phase": 3,
+      "status": "enacted_not_yet_effective",
+      "framework": "Alabama Personal Data Protection Act (HB 351, 2026)",
+      "effective_date": "2027-05-01",
+      "source_url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+      "sources": [
+        "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf",
+        "https://www.morganlewis.com/pubs/2026/07/new-us-state-consumer-privacy-laws-what-businesses-should-know",
+        "https://www.multistate.us/insider/2026/10/28/twenty-four-states-now-have-comprehensive-consumer-privacy-laws",
+        "https://www.mintz.com/mintz-matrix/alabama"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Alabama Office of the Attorney General",
+      "regulator_url": "https://www.alabamaag.gov/",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt, extendable once by 45 more days when reasonably necessary if the consumer is told within the first 45 days. Appeals must be offered. Free once per 12 months.",
+      "breach_notification_hours": 1080,
+      "breach_notes": "Separate statute: Alabama Data Breach Notification Act of 2018 (Ala. Code 8-38-1 et seq.). Notify affected residents as soon as possible and within 45 days. If more than 1,000 residents are notified, notify the Attorney General within 45 days (1080 h) and the consumer reporting agencies without unreasonable delay. Up to $5,000 per day for failing to notify, capped at $500,000 per breach; AG enforcement only.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal a refused request",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving personal data",
+        "Whether personal data is sold or used for targeted advertising/profiling, and how to opt out",
+        "A contact method (e.g. active email address or online form)"
+      ],
+      "mandatory_ui_controls": [
+        "Clear and conspicuous website link to an opt-out page for targeted advertising and sale (or up-to-date contact details for opt-out requests)"
+      ],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive: racial/ethnic origin, religious beliefs, mental or physical health condition or diagnosis, sex life, sexual orientation, citizenship/immigration status, genetic/biometric data for identification, data of a known child, precise geolocation. Opt-in consent to process. No data protection assessment requirement (unusual).",
+      "children_age_threshold": 16,
+      "children_notes": "Under 13 (known child): COPPA. 13-15: no targeted advertising or sale without the teen's consent where the controller has actual knowledge of the age.",
+      "max_penalty": "Up to $15,000 per violation, assessed only if the controller fails to cure within 45 days of the AG's notice; AG exclusive enforcement.",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": false,
+        "gpc_notes": "No duty to honor universal opt-out signals; if a controller does accept one, it must follow it over conflicting account settings."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Signed 2026-04-17, effective 2027-05-01. Applies to businesses processing data of more than 25,000 AL consumers (excl. payment-only) or earning over 25% of revenue from selling data; exempts businesses with fewer than 500 employees that do not sell data, and small nonprofits. Permanent 45-day cure period. Disclosures for analytics or for marketing solely to the controller are not 'sales'."
+    },
+    {
+      "code": "US-CO",
+      "name": "Colorado",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Colorado Privacy Act (CPA), C.R.S. § 6-1-1301 et seq., and the Attorney General's CPA Rules",
+      "effective_date": "2023-07-01",
+      "source_url": "https://leg.colorado.gov/bills/sb21-190",
+      "sources": [
+        "https://leg.colorado.gov/bills/sb21-190",
+        "https://www.coag.gov/cpa",
+        "https://colorado.public.law/statutes/crs_6-1-1306",
+        "https://colorado.public.law/statutes/crs_6-1-1308",
+        "https://colorado.public.law/statutes/crs_6-1-716",
+        "https://colorado.public.law/statutes/crs_6-1-112",
+        "https://leg.colorado.gov/bills/sb24-041",
+        "https://www.bclplaw.com/en-US/events-insights-news/colorados-childrens-privacy-amendments-a-compliance-check-at-the-six-month-mark.html"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Colorado Attorney General (Colorado Department of Law); district attorneys also enforce",
+      "regulator_url": "https://www.coag.gov/cpa",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt; one 45-day extension where reasonably necessary, with notice and reasons inside the first 45 days. A refusal must give reasons and appeal instructions within the same 45 days.",
+      "breach_notification_hours": 720,
+      "breach_notes": "C.R.S. § 6-1-716: notify affected Colorado residents no later than 30 days after determining that a breach occurred. If the breach is reasonably believed to affect 500 or more Colorado residents, notify the Attorney General within the same 30 days. If more than 1,000 residents are notified, also notify nationwide consumer reporting agencies.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data collected or processed",
+        "Purposes for each category",
+        "How and where to exercise rights, with controller contact details and how to appeal",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving data",
+        "Clear and conspicuous disclosure of any sale or targeted advertising and how to opt out"
+      ],
+      "mandatory_ui_controls": [
+        "Clear and conspicuous opt-out method for sale and targeted advertising, shown in the privacy notice and in a readily accessible place outside it"
+      ],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive data: racial or ethnic origin, religious beliefs, mental or physical health condition or diagnosis, sex life or sexual orientation, citizenship or immigration status, genetic or biometric data, and known-child data; 2024 amendments added biological and neural data and threshold-free duties for biometric identifiers (HB 24-1130). Prior consent is required (parental consent for a known child). Data protection assessments are required for heightened-risk processing (targeted advertising, sale, sensitive data, certain profiling), with content set by the CPA Rules.",
+      "children_age_threshold": 18,
+      "children_notes": "Minor = under 18 (SB 24-041, in force 1 Oct 2025). A controller offering an online service to consumers it knows or wilfully disregards are minors needs opt-in consent (parent for under 13, the teen for 13-17) before targeted advertising, sale or profiling for significant decisions, and before some other uses such as precise geolocation or longer retention. These duties apply regardless of the CPA's volume thresholds. COPPA applies under 13.",
+      "max_penalty": "Up to USD 20,000 per violation under the Colorado Consumer Protection Act (C.R.S. § 6-1-112(1)(a)); up to USD 50,000 per violation where the victim is an elderly person (60+); no inflation adjustment",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": true,
+        "gpc_notes": "Since 1 July 2024 (C.R.S. § 6-1-1306(1)(a)(IV)) controllers that sell data or do targeted advertising must honor user-selected universal opt-out mechanisms that meet the Attorney General's technical specifications; the AG has recognized Global Privacy Control."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Applies to controllers processing data of 100,000+ Colorado consumers a year, or 25,000+ while earning revenue or discounts from selling data; nonprofits are covered. Minors' and biometric duties apply without thresholds. The 60-day cure period ended 1 Jan 2025. Enforced by the AG and district attorneys; no private right of action. SB 26-189 (signed May 2026, effective 1 Jan 2027) replaces the Colorado AI Act and links automated-decision rights to CPA access and correction rights."
+    },
+    {
+      "code": "US-CT",
+      "name": "Connecticut",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Connecticut Data Privacy Act (CTDPA), Conn. Gen. Stat. § 42-515 et seq., as amended by Public Acts 25-113 and 26-64",
+      "effective_date": "2023-07-01",
+      "source_url": "https://cga.ct.gov/2025/pub/chap_743jj.htm",
+      "sources": [
+        "https://cga.ct.gov/2025/pub/chap_743jj.htm",
+        "https://prdext3.cga.ct.gov/2026/sup/chap_743jj.htm",
+        "https://prdext3.cga.ct.gov/2026/act/pa/pdf/2026PA-00064-R00SB-00004-PA.pdf",
+        "https://portal.ct.gov/ag/sections/privacy/the-connecticut-data-privacy-act",
+        "https://portal.ct.gov/-/media/ag/press_releases/2024/ctdpa-final-report.pdf",
+        "https://portal.ct.gov/ag/sections/privacy/reporting-a-data-breach",
+        "https://fpf.org/blog/the-connecticut-data-privacy-act-gets-an-overhaul-again/",
+        "https://www.hunton.com/privacy-and-cybersecurity-law-blog/connecticut-amends-the-connecticut-data-privacy-act",
+        "https://www.foley.com/insights/publications/2026/07/connecticut-dramatically-expands-its-data-privacy-act-what-businesses-need-to-know-now/",
+        "https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law/20260731-connecticut-amends-its-data-privacy-act-to-increase-data-protections"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Connecticut Office of the Attorney General (OAG)",
+      "regulator_url": "https://portal.ct.gov/ag/sections/privacy/the-connecticut-data-privacy-act",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt (§ 42-518); one 45-day extension when reasonably necessary, with notice and reasons in the first 45 days. Appeals decided within 60 days.",
+      "breach_notification_hours": 1440,
+      "breach_notes": "Conn. Gen. Stat. § 36a-701b: notify affected residents without unreasonable delay and no later than 60 days after discovering the breach; notify the Attorney General no later than the residents, whatever the number affected (online form). Failure to notify is a CUTPA violation. A 2026 bill (SB 117) to replace the section with extra duties for very large breaches was not confirmed as enacted.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving data",
+        "Active email address or other online contact method",
+        "Clear disclosure of any sale or targeted advertising and how to opt out",
+        "Whether personal data is collected, used or sold to train large language models (from 1 July 2026)",
+        "Whether the controller profiles consumers for significant decisions (from 1 July 2026)",
+        "Month and year the notice was last updated"
+      ],
+      "mandatory_ui_controls": [
+        "Clear and conspicuous link (a hyperlink from 1 July 2026) on the website to a page for opting out of targeted advertising and sale",
+        "Conspicuous homepage hyperlink containing the word 'privacy' leading to the privacy notice (from 1 July 2026)"
+      ],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive data covers racial or ethnic origin, religious beliefs, mental or physical health condition, diagnosis, disability or treatment, sex life or orientation, transgender or nonbinary status, citizenship or immigration status, genetic or biometric data and data derived from it, neural data, some financial account and login data, government ID numbers, known-child data and precise geolocation (several items added 1 July 2026). Consent is required, processing must be reasonably necessary, and selling sensitive data needs separate consent. Selling any consumer's precise geolocation is banned from 1 Oct 2026 (PA 26-64). Data protection assessments for heightened-risk processing; separate profiling impact assessments for activities created on or after 1 Aug 2026.",
+      "children_age_threshold": 18,
+      "children_notes": "Minor = under 18. From 1 July 2026 (PA 25-113) a controller that knows or wilfully disregards that a consumer is a minor may not use the minor's data for targeted advertising or sell it, even with consent, and may not use design features meant to significantly extend a minor's use. Profiling of minors is narrowly limited and precise geolocation may be collected only when strictly necessary, with a signal to the minor. Before July 2026, consent was the rule (13-15 under the core act, under 18 for online services under the 2023 amendments). COPPA applies under 13.",
+      "max_penalty": "Up to USD 5,000 per wilful violation under CUTPA (Conn. Gen. Stat. § 42-110o), plus restitution, disgorgement and injunctions; no inflation adjustment",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": true,
+        "gpc_notes": "Since 1 Jan 2025 (§ 42-520) controllers must honor opt-out preference signals such as GPC for sale and targeted advertising; the AG's enforcement reports say the signal should be applied to all of the consumer's personal data."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "From 1 July 2026 applies to controllers processing data of 35,000+ consumers, any controller processing sensitive data, or any that offers personal data for sale (payment-only data excluded); the GLBA exemption is now mostly data-level. The cure period ended 31 Dec 2024. New rights: access to inferences, a list of third parties data was sold to, and contesting profiling decisions. PA 26-64 (2026) adds a data broker registry (registration by 1 Jan 2027) and the geolocation sale ban from 1 Oct 2026."
+    },
+    {
+      "code": "US-DE",
+      "name": "Delaware",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Delaware Personal Data Privacy Act (DPDPA), 6 Del. C. ch. 12D, as amended by HB 380 (2026)",
+      "effective_date": "2025-01-01",
+      "source_url": "https://delcode.delaware.gov/title6/c012d/index.html",
+      "sources": [
+        "https://delcode.delaware.gov/title6/c012d/index.html",
+        "https://delcode.delaware.gov/title6/c012b/index.html",
+        "https://delcode.delaware.gov/title6/c025/sc02/index.html",
+        "https://attorneygeneral.delaware.gov/fraud/personal-data-privacy-portal/consumer",
+        "https://fpf.org/blog/updating-the-delaware-personal-data-privacy-act-the-first-state-becomes-the-latest-to-get-a-privacy-refresh/",
+        "https://natlawreview.com/article/delaware-consumer-privacy-and-data-breach-law-updates"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Delaware Department of Justice (DOJ)",
+      "regulator_url": "https://attorneygeneral.delaware.gov/fraud/personal-data-privacy-portal/consumer",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt (§ 12D-104); one 45-day extension when reasonably necessary, with notice and reasons in the first 45 days. Appeals answered within 60 days; a denial must include a way to contact the DOJ.",
+      "breach_notification_hours": 1440,
+      "breach_notes": "6 Del. C. § 12B-102: notify affected Delaware residents without unreasonable delay and no later than 60 days after determining the breach. If more than 500 residents are notified, notify the Attorney General no later than the residents. If the affected residents cannot be identified within 60 days, the AG must be told within 60 days of determining the breach (HB 381, effective on signing 2 Sept 2026). Breaches of Social Security numbers require one year of free credit monitoring. HB 381 also limited the deemed-compliance rule for HIPAA/GLBA-regulated entities to the timing requirement.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving data",
+        "Active email address or other online contact method",
+        "Clear disclosure of any sale or targeted advertising and how to opt out"
+      ],
+      "mandatory_ui_controls": [
+        "Clear and conspicuous link on the website or app to opt out of targeted advertising or sale (extended to profiling from 1 Jan 2027)"
+      ],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive data: racial or ethnic origin, religious beliefs, mental or physical health condition or diagnosis, sex life or orientation, transgender or nonbinary status, citizenship or immigration status, genetic or biometric data, known-child data and precise geolocation (1,750 ft). Consent is required. Data protection assessments for heightened-risk processing apply only to controllers processing data of 100,000+ consumers (50,000+ from 1 Jan 2027, when profiling impact assessments are added). From 1 Jan 2027 (HB 380) the list adds national origin, neural data, financial account data and government IDs, and selling sensitive data is allowed only when strictly necessary for a requested product, with consent records kept 5 years.",
+      "children_age_threshold": 18,
+      "children_notes": "Child = under 13 (COPPA). For consumers aged 13-17, a controller with actual knowledge or wilful disregard of age needs consent before targeted advertising or sale; from 1 Jan 2027 (HB 380) consent also covers profiling, and processing a child's data needs parental consent under 6 Del. C. § 1204C.",
+      "max_penalty": "Up to USD 10,000 per wilful violation (a violation is an unlawful practice under 6 Del. C. § 2513; penalty under § 2522(b)); no inflation adjustment",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": true,
+        "gpc_notes": "§ 12D-106(e): since 1 Jan 2026 controllers must honor opt-out preference signals such as GPC for targeted advertising and sale; the signal must reflect an affirmative choice and beats conflicting controller settings."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Until 31 Dec 2026 applies to controllers processing data of 35,000+ Delaware consumers (excluding payment-only), or 10,000+ while earning over 20% of gross revenue from data sales; from 1 Jan 2027 (HB 380, signed 2 Sept 2026) the figures drop to 10,000 and 5,000, and third parties that acquire data are covered. Nonprofits are generally covered. The mandatory 60-day cure ended 31 Dec 2025; cure is now at the DOJ's discretion. No private right of action."
+    },
+    {
+      "code": "US-FL",
+      "name": "Florida",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Florida Digital Bill of Rights (FDBR, Fla. Stat. 501.701-501.722)",
+      "effective_date": "2024-07-01",
+      "source_url": "https://www.flsenate.gov/Laws/Statutes/2025/501.702",
+      "sources": [
+        "https://www.flsenate.gov/Laws/Statutes/2025/501.702",
+        "https://www.flsenate.gov/Laws/Statutes/2025/501.71",
+        "https://www.flsenate.gov/Laws/Statutes/2025/501.715",
+        "https://www.flsenate.gov/Laws/Statutes/2025/501.72",
+        "https://www.flsenate.gov/Laws/Statutes/2025/501.1735",
+        "https://www.flsenate.gov/Laws/Statutes/2025/501.171",
+        "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.706.html"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Florida Department of Legal Affairs (Office of the Attorney General)",
+      "regulator_url": "https://www.myfloridalegal.com/",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt, extendable once by only 15 days (60 max) if the consumer is told within the first 45 days. Controllers must confirm compliance within 60 days and offer an appeal (s. 501.707).",
+      "breach_notification_hours": 720,
+      "breach_notes": "Separate breach statute Fla. Stat. 501.171. Notify the Department of Legal Affairs within 30 days after determining a breach (or reason to believe one occurred) if 500+ Floridians are affected. Notify individuals within 30 days; 15 more days if good cause is given to the Department in writing within the 30 days. Consumer reporting agencies if more than 1,000 are notified. Penalties up to $500,000 per breach.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal a refused request",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving personal data",
+        "Whether personal data is sold or used for targeted advertising/profiling, and how to opt out",
+        "A contact method (e.g. active email address or online form)"
+      ],
+      "mandatory_ui_controls": [
+        "\"NOTICE: This website may sell your sensitive personal data.\" posted by any for-profit business that sells sensitive data (s. 501.715)"
+      ],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive: racial/ethnic origin, religious beliefs, mental or physical health diagnosis, sexual orientation, citizenship/immigration status, genetic/biometric data, data of a known child (under 18), precise geolocation. Consent required to process (in-scope controllers). Selling sensitive data needs prior consent for ANY for-profit business in Florida that collects personal data, not only $1B controllers. In-scope controllers must do assessments for targeted advertising, sale, sensitive data and risky profiling.",
+      "children_age_threshold": 18,
+      "children_notes": "FDBR defines child as under 18. Known child 13-17: processing that child's (sensitive) data needs the child's affirmative authorization; under 13: COPPA parental consent. Violations involving known children are trebled and cannot be cured. Separately s. 501.1735 bars online platforms likely to be predominantly accessed by under-18s from profiling, selling precise geolocation and dark patterns (sunsets 2028-10-02 unless reenacted).",
+      "max_penalty": "Up to $50,000 per violation, tripled for violations involving known children, failure to delete/correct after a request, or continued sale/sharing after opt-out.",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": false,
+        "gpc_notes": "No universal opt-out mechanism requirement."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Narrow: the full FDBR applies only to for-profit 'controllers' with >$1B global revenue that also earn 50%+ from online ads, run a smart speaker/voice assistant service, or run an app store with 250,000+ apps (and their affiliates). Most businesses face only the sensitive-data sale consent/notice rule and the breach law. Department of Legal Affairs enforces exclusively and MAY grant a 45-day cure (not for child violations). Search engines must disclose ranking criteria."
+    },
+    {
+      "code": "US-IA",
+      "name": "Iowa",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Iowa Consumer Data Protection Act (ICDPA), Iowa Code ch. 715D",
+      "effective_date": "2025-01-01",
+      "source_url": "https://www.legis.iowa.gov/docs/code/715D.pdf",
+      "sources": [
+        "https://www.legis.iowa.gov/docs/code/715D.pdf",
+        "https://www.legis.iowa.gov/docs/code/715C.2.pdf",
+        "https://www.dwt.com/gcp/state-privacy-laws-tracker/broad-state-privacy-law-tracker/iowa"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Iowa Attorney General, Consumer Protection Division",
+      "regulator_url": "https://www.iowaattorneygeneral.gov/",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 90,
+      "dsar_notes": "90 days from receipt (§ 715D.3(2)); may be extended once by 45 days when reasonably necessary, with notice and reasons within the first 90 days. Free up to twice a year. Appeals answered in writing within 60 days.",
+      "breach_notification_hours": null,
+      "breach_notes": "Iowa Code § 715C.2: notify affected consumers in the most expeditious manner possible and without unreasonable delay. If more than 500 Iowa residents are notified, give written notice to the director of the AG's Consumer Protection Division within 5 business days after notifying consumers. Notice may be skipped if a documented investigation finds no reasonable likelihood of financial harm (record kept 5 years).",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving data",
+        "Clear and conspicuous disclosure of any sale or targeted advertising and how to opt out",
+        "Secure and reliable methods for submitting requests"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-out",
+      "sensitive_data_notes": "Sensitive data: racial or ethnic origin, religious beliefs, mental or physical health diagnosis, sexual orientation, citizenship or immigration status, genetic or biometric data, known-child data and precise geolocation. Controllers need only give clear notice and a chance to opt out (known-child data must follow COPPA). No data protection assessment requirement.",
+      "children_age_threshold": 13,
+      "children_notes": "Child = under 13; a known child's data is sensitive and must be processed under COPPA, and a parent or guardian exercises the child's rights. No teen tier.",
+      "max_penalty": "Up to USD 7,500 per violation (after the cure period), plus injunction; no inflation adjustment",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": false,
+        "gpc_notes": "No universal opt-out mechanism or GPC requirement."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Applies to businesses processing data of 100,000+ Iowa consumers a year, or 25,000+ while earning over 50% of gross revenue from data sales. Nonprofits, higher education, GLBA and HIPAA entities exempt. Permanent 90-day cure period. Statutory rights are access, deletion, portability and opt-out of sale (targeted advertising must still be disclosed with an opt-out route); no correction right, no profiling opt-out. The 2026 Iowa Code shows no amendments since 2023."
+    },
+    {
+      "code": "US-IN",
+      "name": "Indiana",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Indiana Consumer Data Protection Act (ICDPA, IC 24-15)",
+      "effective_date": "2026-01-01",
+      "source_url": "https://iga.in.gov/legislative/2023/bills/senate/5/details",
+      "sources": [
+        "https://iga.in.gov/legislative/2023/bills/senate/5/details",
+        "https://www.in.gov/attorneygeneral/files/Indiana-Consumer-Data-Protection_Consumer-Bill-of-Rights_CDPCBOR.pdf",
+        "https://secure.in.gov/attorneygeneral/consumer-protection-division/id-theft-prevention/security-breaches/security-breach-faqs-and-notification-form-for-businesses/",
+        "https://www.ipm.org/news/2025-11-25/indiana-prepares-for-2026-data-privacy-law-with-new-consumer-bill-of-rights"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Indiana Office of the Attorney General, Consumer Protection Division (Data Privacy & Identity Theft Unit)",
+      "regulator_url": "https://www.in.gov/attorneygeneral/consumer-protection-division/file-a-complaint/",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt, extendable once by 45 more days when reasonably necessary if the consumer is told within the first 45 days. Appeals must be offered. Access may be met with a copy or a representative summary of the data, free once a year.",
+      "breach_notification_hours": 1080,
+      "breach_notes": "Separate breach statute IC 24-4.9. Notify affected residents without unreasonable delay and no later than 45 days after discovery (HEA 1351, 2022). Whenever residents are notified, the Attorney General must also be notified (AG form to DataBreach@atg.in.gov); the 45-day limit is read as covering this AG disclosure. Consumer reporting agencies if more than 1,000 residents are notified. Up to $150,000 per deceptive act (AG only).",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal a refused request",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving personal data",
+        "Whether personal data is sold or used for targeted advertising/profiling, and how to opt out",
+        "A contact method (e.g. active email address or online form)"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive: racial/ethnic origin, religious beliefs, mental or physical health diagnosis, sexual orientation, citizenship/immigration status, genetic/biometric data for identification, data of a known child, precise geolocation. Opt-in consent to process. Assessments required for targeted advertising, sale, sensitive data and risky profiling (processing generated after 2025-12-31).",
+      "children_age_threshold": 13,
+      "children_notes": "Only a known child under 13: parental consent per COPPA. No teen-specific rules.",
+      "max_penalty": "Up to $7,500 per violation; AG exclusive enforcement, no private right of action.",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": false,
+        "gpc_notes": "No universal opt-out mechanism requirement."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Applies to entities processing data of 100,000+ IN consumers or 25,000+ with >50% revenue from sales; exempts GLBA financial institutions, HIPAA covered entities, nonprofits, higher education and utilities. Permanent 30-day cure period. AG issued a Consumer Data Bill of Rights in Nov 2025."
+    },
+    {
+      "code": "US-KY",
+      "name": "Kentucky",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Kentucky Consumer Data Protection Act (KRS 367.3611-367.3629)",
+      "effective_date": "2026-01-01",
+      "source_url": "https://apps.legislature.ky.gov/law/acts/24RS/documents/0072.pdf",
+      "sources": [
+        "https://apps.legislature.ky.gov/law/acts/24RS/documents/0072.pdf",
+        "https://apps.legislature.ky.gov/record/24rs/hb15.html",
+        "https://apps.legislature.ky.gov/record/26rs/hb692.html",
+        "https://dwt.com/gcp/state-privacy-laws-tracker/broad-state-privacy-law-tracker/kentucky",
+        "https://www.mintz.com/mintz-matrix/kentucky"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Kentucky Office of the Attorney General",
+      "regulator_url": "https://www.ag.ky.gov/",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt, extendable once by 45 more days when reasonably necessary if the consumer is told within the first 45 days. Appeals must be offered.",
+      "breach_notification_hours": null,
+      "breach_notes": "Separate breach statute KRS 365.732. Notify affected residents in the most expedient time possible and without unreasonable delay (law-enforcement delay allowed). No requirement to notify the Attorney General for private businesses. Consumer reporting agencies must be notified promptly if more than 1,000 people are notified at once. No private right of action.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal a refused request",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving personal data",
+        "Whether personal data is sold or used for targeted advertising/profiling, and how to opt out",
+        "A contact method (e.g. active email address or online form)"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive: racial/ethnic origin, religious beliefs, mental or physical health diagnosis, sexual orientation, citizenship/immigration status, genetic/biometric data for identification, data of a known child, precise geolocation. Opt-in consent to process. Assessments required for processing created or generated on or after 2026-06-01. From 2027-07-01 (HB 692, Acts ch. 118 of 2026) collecting automatic content recognition (smart TV/monitor) data needs consent.",
+      "children_age_threshold": 13,
+      "children_notes": "Only a known child under 13: processed per COPPA (parental consent). No teen-specific rules.",
+      "max_penalty": "Up to $7,500 for each continued violation after the cure period; AG exclusive enforcement.",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": false,
+        "gpc_notes": "No universal opt-out mechanism requirement."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Applies to entities processing data of 100,000+ KY consumers or 25,000+ with >50% revenue from sales. Permanent 30-day cure period: no action if the violation is cured and the AG gets a written statement. Penalties go to a consumer privacy fund run by the AG."
+    },
+    {
+      "code": "US-LA",
+      "name": "Louisiana",
+      "region": "North America",
+      "phase": 3,
+      "status": "enacted_not_yet_effective",
+      "framework": "Louisiana Data Privacy Act (SB 386, 2026; La. R.S. 51:1780.1-1780.5)",
+      "effective_date": "2027-01-01",
+      "source_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1475339",
+      "sources": [
+        "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1475339",
+        "https://www.morganlewis.com/pubs/2026/07/new-us-state-consumer-privacy-laws-what-businesses-should-know",
+        "https://www.venable.com/insights/publications/2026/07/2026-mid-year-state-privacy-law-update",
+        "https://www.mintz.com/mintz-matrix/louisiana"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Louisiana Department of Justice, Office of the Attorney General",
+      "regulator_url": "https://www.ag.state.la.us/",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt, extendable once by 45 more days when reasonably necessary if the consumer is told within the first 45 days. Appeals must be offered. All rights (including opt-outs) require authentication; two or more request methods.",
+      "breach_notification_hours": 1680,
+      "breach_notes": "Separate statute: Database Security Breach Notification Law (La. R.S. 51:3071 et seq.). Notify affected residents as soon as possible and within 60 days of discovery. Notify the AG Consumer Protection Section within 10 days after notices are sent (no head-count threshold), so at most ~70 days (1680 h) from discovery. Fines up to $5,000 per violation, each day of missed AG notice counting separately; private actions for actual damages.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal a refused request",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving personal data",
+        "Whether personal data is sold or used for targeted advertising/profiling, and how to opt out",
+        "A contact method (e.g. active email address or online form)",
+        "Specific notice when selling sensitive or biometric data"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive: racial/ethnic origin, religious beliefs, mental or physical health diagnosis, sexuality, citizenship/immigration status, genetic/biometric data for identification, data of a known child, precise geolocation. Consent required to process; selling sensitive data needs prior consent. Data protection assessments required for processing from 2027-01-01.",
+      "children_age_threshold": 13,
+      "children_notes": "Only a known child (under 13, actual knowledge or wilful disregard): processed per COPPA. No teen-specific rules.",
+      "max_penalty": "Unfair trade practice under the Louisiana Unfair Trade Practices and Consumer Protection Law (R.S. 51:1401 et seq.), enforced only by the AG; per-violation amount not stated in the act (see open_questions).",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": false,
+        "gpc_notes": "No universal opt-out mechanism requirement."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Signed May 2026 (reported as Act 502), effective 2027-01-01. Broad CCPA-style scope: any business in LA with >$25M annual revenue, OR that buys/sells/shares data of 75,000+ consumers, households or devices, OR earns 50%+ of revenue from selling data. Nonprofits generally exempt. 30-day cure applies only 2027-01-01 to 2027-07-31."
+    },
+    {
+      "code": "US-MD",
+      "name": "Maryland",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Maryland Online Data Privacy Act (MODPA, Md. Code Com. Law 14-4701 to 14-4714)",
+      "effective_date": "2025-10-01",
+      "source_url": "https://mgaleg.maryland.gov/2024RS/chapters_noln/Ch_455_sb0541E.pdf",
+      "sources": [
+        "https://mgaleg.maryland.gov/2024RS/chapters_noln/Ch_455_sb0541E.pdf",
+        "https://mgaleg.maryland.gov/2026RS/Statute_Web/gcl/14-4707.pdf",
+        "https://mgaleg.maryland.gov/2026RS/Statute_Web/gcl/14-4706.pdf",
+        "https://mgaleg.maryland.gov/2026RS/Statute_Web/gcl/14-3504.pdf",
+        "https://mgaleg.maryland.gov/2026RS/fnotes/bil_0001/hb0711.pdf",
+        "https://www.dwt.com/gcp/state-privacy-laws-tracker/broad-state-privacy-law-tracker/maryland",
+        "https://www.cooley.com/news/insight/2025/2025-09-09-marylands-unique-state-privacy-law-takes-effect-october-1--what-you-should-know",
+        "https://www.hoganlovells.com/en/publications/maryland-legislature-passes-comprehensive-data-privacy-bill",
+        "https://www.bakerdonelson.com/immediate-action-items-to-prepare-for-website-automatic-opt-out-signal-mandates"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Office of the Attorney General of Maryland, Consumer Protection Division",
+      "regulator_url": "https://oag.maryland.gov/i-need-to/Pages/Guidelines-for-Businesses-to-Comply-with-the-Maryland-Personal-Information-Protection-Act.aspx",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt, extendable once by 45 more days when reasonably necessary if the consumer is told within the first 45 days. Appeals must be offered. Consent revocation must stop processing within 30 days.",
+      "breach_notification_hours": 1080,
+      "breach_notes": "Separate breach statute Md. Code Com. Law 14-3504 (PIPA). Notify affected residents as soon as reasonably practicable and within 45 days after discovering or being notified of the breach. The Office of the Attorney General must be notified BEFORE residents (no head-count threshold), so the AG deadline is effectively within 45 days (1080 h). Consumer reporting agencies if 1,000+ are notified. Violations are unfair or deceptive trade practices.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal a refused request",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving personal data",
+        "Whether personal data is sold or used for targeted advertising/profiling, and how to opt out",
+        "A contact method (e.g. active email address or online form)",
+        "Third-party categories described in enough detail to understand each third party's type/business model",
+        "Prominent statement whether data is sold or shared with third parties"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Stricter than other states: sensitive data (incl. national origin, sex life, transgender/non-binary status, consumer health data, precise geolocation, child data) may be collected, processed or shared ONLY when strictly necessary to provide or maintain a product or service the consumer asked for; consent does not lift this limit. Selling sensitive data is banned outright. General data minimization: reasonably necessary and proportionate. Assessments required for heightened-risk processing, including for each algorithm used.",
+      "children_age_threshold": 18,
+      "children_notes": "No targeted advertising to, and no sale of the data of, anyone the controller knew or should have known is under 18. These are prohibitions, not consent options. Known child (under 13) data is also processed per COPPA.",
+      "max_penalty": "Up to $10,000 per violation and up to $25,000 for each repeat violation (Maryland Consumer Protection Act); AG enforcement, no private right of action under MODPA.",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": false,
+        "gpc_notes": "The statute lets controllers satisfy the opt-out channel via a clear opt-out link OR an opt-out preference signal (from 2025-10-01), and authorized agents may act via browser or device settings. Practitioners split on whether honoring GPC is mandatory; honoring it is the safe course."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Applies to entities processing data of 35,000+ MD consumers (excl. payment-only) or 10,000+ with >20% revenue from sales; no entity-level HIPAA exemption and few nonprofit exemptions. Processing activities are covered from 2026-04-01. AG may offer a 60-day cure until 2027-04-01. HB 711 (2026, ch. 874) bars knowingly selling data to government units engaged in civil immigration enforcement."
+    },
+    {
+      "code": "US-MN",
+      "name": "Minnesota",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Minnesota Consumer Data Privacy Act (MCDPA, Minn. Stat. 325M.10-325M.21)",
+      "effective_date": "2025-07-31",
+      "source_url": "https://www.revisor.mn.gov/statutes/cite/325M",
+      "sources": [
+        "https://www.revisor.mn.gov/statutes/cite/325M",
+        "https://www.revisor.mn.gov/statutes/cite/325M/full",
+        "https://www.revisor.mn.gov/statutes/cite/325E.61"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Minnesota Attorney General's Office",
+      "regulator_url": "https://www.ag.state.mn.us/",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt, extendable once by 45 more days when reasonably necessary if the consumer is told within the first 45 days. Appeals must be offered. Opt-outs no later than 45 days. Appeals within 45 days, extendable by 60.",
+      "breach_notification_hours": null,
+      "breach_notes": "Separate breach statute Minn. Stat. 325E.61. Notify affected residents in the most expedient time possible and without unreasonable delay (law-enforcement delay allowed). No general duty to notify the Attorney General. If more than 500 people are notified at once, notify all nationwide consumer reporting agencies within 48 hours. No 2025-2026 amendments shown.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal a refused request",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving personal data",
+        "Whether personal data is sold or used for targeted advertising/profiling, and how to opt out",
+        "A contact method (e.g. active email address or online form)",
+        "Data retention policies",
+        "Date the notice was last updated"
+      ],
+      "mandatory_ui_controls": [
+        "Privacy notice linked from the homepage with a conspicuous hyperlink containing the word \"privacy\""
+      ],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive: racial/ethnic origin, religious beliefs, mental or physical health condition or diagnosis, sexual orientation, citizenship/immigration status, genetic/biometric data for identification, data of a known child, precise geolocation. Opt-in consent to process. Controllers must keep a data inventory and documented privacy policies, and do assessments for targeted advertising, sale, sensitive data and risky profiling (AG may request them). SBA small businesses may not sell sensitive data without consent.",
+      "children_age_threshold": 16,
+      "children_notes": "Under 13 (known child): processed per COPPA with parental consent. Teens: no targeted advertising or sale without consent where the controller knows the consumer is 'between the ages of 13 and 16' (read here as under 16; see open_questions).",
+      "max_penalty": "Up to $7,500 per violation, plus injunction and costs; AG enforcement only.",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": true,
+        "gpc_notes": "Opt-out preference signals (e.g. GPC) for targeted advertising and sale must be honored since 2025-07-31 (325M.14 subd. 3)."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Applies to entities processing data of 100,000+ MN consumers or 25,000+ with >25% revenue from sales. Unique rights: question a profiling decision and learn the reasons, and get a list of the specific third parties that received the consumer's data. The 30-day cure period expired 2026-01-31. Postsecondary institutions covered from 2029-07-31."
+    },
+    {
+      "code": "US-MT",
+      "name": "Montana",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Montana Consumer Data Privacy Act (MCDPA), Mont. Code Ann. § 30-14-2801 et seq., as amended by SB 297 (2025)",
+      "effective_date": "2024-10-01",
+      "source_url": "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/sections_index.html",
+      "sources": [
+        "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/sections_index.html",
+        "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/section_0090/0300-0140-0280-0090.html",
+        "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/section_0120/0300-0140-0280-0120.html",
+        "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/section_0200/0300-0140-0280-0200.html",
+        "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0170/section_0040/0300-0140-0170-0040.html",
+        "https://fpf.org/blog/amendments-to-the-montana-consumer-data-privacy-act-bring-big-changes-to-big-sky-country/",
+        "https://www.dwt.com/gcp/state-privacy-laws-tracker/broad-state-privacy-law-tracker/montana"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Montana Attorney General, Department of Justice Office of Consumer Protection",
+      "regulator_url": "https://dojmt.gov/?p=35056",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt (§ 30-14-2808(4)); one 45-day extension when reasonably necessary, with notice and reasons in the first 45 days.",
+      "breach_notification_hours": null,
+      "breach_notes": "Mont. Code Ann. § 30-14-1704: notify affected Montana residents without unreasonable delay (law-enforcement delay allowed). At the same time, send an electronic copy of the notice, with the date and method of distribution, to the Attorney General's Office of Consumer Protection. No numeric threshold and no fixed deadline.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed",
+        "Purposes of processing",
+        "Categories of personal data sold or shared with third parties",
+        "Categories of third parties receiving data",
+        "Active email address or other contact mechanism",
+        "Consumer rights and how to exercise and appeal them",
+        "Date the notice was last updated",
+        "Disclosure of any sale or targeted advertising",
+        "Notice in each language the service is offered in and accessible to people with disabilities"
+      ],
+      "mandatory_ui_controls": [
+        "Clear and conspicuous opt-out method outside the privacy notice (e.g. a 'your opt-out rights' or 'your privacy rights' link) where data is sold or used for targeted advertising",
+        "Homepage hyperlink with the word 'privacy' to the privacy notice (app store page and settings for apps)"
+      ],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive data: racial or ethnic origin, religious beliefs, mental or physical health diagnosis, sex life or orientation, citizenship or immigration status, genetic or biometric data, known-child data and precise geolocation. Consent is required; known-child data follows COPPA. Data protection assessments are required for heightened-risk processing, plus separate minors' assessments (with a mitigation plan, kept 3 years) for online services posing a heightened risk to minors.",
+      "children_age_threshold": 18,
+      "children_notes": "Minor = under 18 (SB 297, from 1 Oct 2025). A controller that knows or wilfully disregards that a user is a minor needs consent before targeted advertising, sale, significant profiling, engagement-extending design features or non-essential precise geolocation, and owes a duty of reasonable care; these duties apply regardless of the volume thresholds. The older consent rule for 13-15 year olds still applies. Under 13: COPPA.",
+      "max_penalty": "Up to USD 7,500 per violation (§ 30-14-2820, added in 2025), plus injunction and fees; no inflation adjustment",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": true,
+        "gpc_notes": "§ 30-14-2809(3): since 1 Jan 2025 controllers must let consumers opt out of sale and targeted advertising through an opt-out preference signal (e.g. GPC); the signal beats conflicting controller-specific settings."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Since 1 Oct 2025 applies to controllers processing data of 25,000+ Montana consumers (excluding payment-only), or 15,000+ while earning 25%+ of gross revenue from data sales. The GLBA exemption is now data-level, with entity exemptions for banks, credit unions and insurers; the nonprofit exemption was narrowed. SB 297 removed the 60-day cure period (though § 30-14-2820 still mentions a 30-day period). Five-year limitation period; no private right of action."
+    },
+    {
+      "code": "US-NE",
+      "name": "Nebraska",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Nebraska Data Privacy Act (NDPA), Neb. Rev. Stat. §§ 87-1101 to 87-1130",
+      "effective_date": "2025-01-01",
+      "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=87-1101",
+      "sources": [
+        "https://protectthegoodlife.nebraska.gov/",
+        "https://dwt.com/gcp/state-privacy-laws-tracker/broad-state-privacy-law-tracker/nebraska",
+        "https://www.troutman.com/insights/nebraska-enacts-comprehensive-privacy-law.html",
+        "https://perkinscoie.com/print/pdf/node/1178"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Nebraska Attorney General, Consumer Protection Division",
+      "regulator_url": "https://protectthegoodlife.nebraska.gov/",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt; one 45-day extension when reasonably necessary, with notice and reasons in the first 45 days (Texas-model text). An appeal process is required.",
+      "breach_notification_hours": null,
+      "breach_notes": "Neb. Rev. Stat. § 87-803: after a prompt investigation, notify affected Nebraska residents as soon as possible and without unreasonable delay; notify the Attorney General no later than the residents, whatever the number affected. No fixed deadline and no consumer reporting agency duty.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving data",
+        "Methods for submitting requests",
+        "Clear disclosure of any sale or targeted advertising and how to opt out"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive data: racial or ethnic origin, religious beliefs, mental or physical health diagnosis, sex life or orientation, citizenship or immigration status, genetic or biometric data used for identification, known-child data and precise geolocation. Opt-in consent required (blanket terms and dark patterns do not count); small businesses otherwise exempt still need consent to sell sensitive data. Data protection assessments are required for targeted advertising, sale, sensitive data, certain profiling and other heightened-risk processing.",
+      "children_age_threshold": 13,
+      "children_notes": "Child = under 13; a known child's data is sensitive and must be processed under COPPA. The NDPA has no teen tier.",
+      "max_penalty": "Up to USD 7,500 per violation (after the cure period), plus injunction; no inflation adjustment",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": true,
+        "gpc_notes": "Copies Texas: consumers may opt out of sale and targeted advertising through an authorized-agent technology (browser setting or extension, global device setting such as GPC) and controllers must honor it when they can verify the request; in force since 1 Jan 2025. Trackers disagree on whether this is a universal opt-out mandate."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "No volume threshold: applies to anyone doing business in Nebraska, or whose products residents consume, who processes or sells personal data, unless it is an SBA-defined small business. Nonprofits, higher education, GLBA and HIPAA entities exempt. Permanent 30-day cure period; AG has sole enforcement; no private right of action. Rights include correction and opting out of significant profiling."
+    },
+    {
+      "code": "US-NH",
+      "name": "New Hampshire",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "New Hampshire Data Privacy Act (RSA 507-H)",
+      "effective_date": "2025-01-01",
+      "source_url": "https://gc.nh.gov/rsa/html/LII/507-H/507-H-mrg.htm",
+      "sources": [
+        "https://gc.nh.gov/rsa/html/LII/507-H/507-H-mrg.htm",
+        "https://dwt.com/gcp/state-privacy-laws-tracker/broad-state-privacy-law-tracker/new-hampshire",
+        "https://datamatters.sidley.com/2024/03/25/new-hampshires-comprehensive-data-privacy-legislation/",
+        "https://www.hunton.com/privacy-and-cybersecurity-law-blog/new-hampshire-amends-the-nhdpa-to-prohibit-the-sale-of-childrens-personal-data",
+        "https://www.bakerdonelson.com/consumer-data-privacy-law-guide-new-hampshire",
+        "https://www.mintz.com/mintz-matrix/new-hampshire"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "New Hampshire Department of Justice, Office of the Attorney General (NH DOJ)",
+      "regulator_url": "https://doj.nh.gov/consumer/security-breaches/a.htm",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt, extendable once by 45 more days when reasonably necessary if the consumer is told within the first 45 days. Appeals must be offered. Appeal decisions within 60 days.",
+      "breach_notification_hours": null,
+      "breach_notes": "Separate breach statute RSA 359-C:19 to C:21. Notify affected residents as soon as possible. Also notify the AG (or, for entities regulated under RSA 358-A:3 I, their primary regulator) with the anticipated notice date and approximate number of NH residents affected; no head-count threshold and no fixed deadline. No notice needed if misuse is not reasonably likely. Consumer reporting agencies: without unreasonable delay if more than 1,000 people are notified. AG civil penalties up to $10,000 per violation; private actions possible.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal a refused request",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving personal data",
+        "Whether personal data is sold or used for targeted advertising/profiling, and how to opt out",
+        "A contact method (e.g. active email address or online form)"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive: racial/ethnic origin, religious beliefs, mental or physical health condition or diagnosis, sex life, sexual orientation, citizenship/immigration status, genetic or biometric data used to identify a person, data of a known child, precise geolocation (1,750 ft). Opt-in consent required. Data protection assessments required for targeted advertising, sale, sensitive data and risky profiling.",
+      "children_age_threshold": 16,
+      "children_notes": "Under 13 (known child): sensitive data, processed per COPPA (verifiable parental consent). 13-15: no targeted advertising or sale without the teen's consent where the controller knows or wilfully disregards the age. From 2027-01-01 (HB 1460, ch. 168 of 2026, signed 2026-06-19) selling a child's (under 13) personal data is banned outright, even with consent.",
+      "max_penalty": "Up to $10,000 per violation (civil penalty under the Consumer Protection Act, RSA 358-A); AG exclusive enforcement, no private right of action.",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": true,
+        "gpc_notes": "Controllers must honor opt-out preference signals (e.g. GPC) for targeted advertising and sale since the act took effect on 2025-01-01."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Applies to for-profit entities doing business in NH or targeting NH residents that process data of 35,000+ consumers (excl. payment-only) or 10,000+ consumers with >25% of gross revenue from sales. The mandatory 60-day cure period ended 2025-12-31; since 2026-01-01 cure is at the AG's discretion. Secretary of State may set notice/request standards."
+    },
+    {
+      "code": "US-NJ",
+      "name": "New Jersey",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "New Jersey Data Privacy Act (P.L.2023, c.266; N.J.S.A. 56:8-166.4 et seq.)",
+      "effective_date": "2025-01-15",
+      "source_url": "https://pub.njleg.gov/bills/2022/PL23/266_.HTM",
+      "sources": [
+        "https://pub.njleg.gov/bills/2022/PL23/266_.HTM",
+        "https://njconsumeraffairs.gov/ocp/Pages/NJ-Data-Privacy-Law-FAQ.aspx",
+        "https://dwt.com/gcp/state-privacy-laws-tracker/broad-state-privacy-law-tracker/new-jersey",
+        "https://www.foley.com/insights/publications/2024/01/new-jersey-passes-comprehensive-privacy-law-2024/",
+        "https://www.insideprivacy.com/state-privacy/new-jersey-enacts-amendment-to-its-comprehensive-privacy-law/",
+        "https://www.hunton.com/privacy-and-cybersecurity-law-blog/new-jersey-adopts-new-data-broker-registration-regime-and-sensitive-data-sale-and-licensing-restrictions",
+        "https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law/20250624-new-jersey-announces-proposed-rules-under-the-states-comprehensive-privacy-law",
+        "https://www.mintz.com/mintz-matrix/new-jersey"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "New Jersey Office of the Attorney General, Division of Consumer Affairs (DCA)",
+      "regulator_url": "https://njconsumeraffairs.gov/ocp/Pages/NJ-Data-Privacy-Law-FAQ.aspx",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt, extendable once by 45 more days when reasonably necessary if the consumer is told within the first 45 days. Appeals must be offered. Consent revocations must be honored within 15 days.",
+      "breach_notification_hours": null,
+      "breach_notes": "Separate breach statute N.J.S.A. 56:8-161 to -166. Report the breach to the Division of State Police (Dept. of Law and Public Safety) before notifying customers; no fixed hour deadline and no head-count threshold. Notify residents in the most expedient time possible and without unreasonable delay (law-enforcement delay allowed). Consumer reporting agencies if more than 1,000 people are notified. A no-misuse determination must be documented and kept 5 years.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal a refused request",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving personal data",
+        "Whether personal data is sold or used for targeted advertising/profiling, and how to opt out",
+        "A contact method (e.g. active email address or online form)"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive: racial/ethnic origin, religious beliefs, mental or physical health condition, treatment or diagnosis, sex life, sexual orientation, citizenship/immigration status, transgender or non-binary status, genetic/biometric data, financial account/card numbers with access credentials, precise geolocation, data of a known child. Opt-in consent to process. Since 2026-06-30 (P.L.2026, c.25 / A5328) selling sensitive data is banned outright for any person regardless of size or consent (limited HIPAA/GLBA carve-outs; $50,000 per record). Assessments required for heightened-risk processing.",
+      "children_age_threshold": 17,
+      "children_notes": "Under 13 (known child): sensitive data, processed per COPPA. Teens: consent needed for targeted advertising, sale, or significant profiling where the controller knows or wilfully disregards that the consumer is 'between the ages of 13 and 17' (read here as under 17; some summaries say 13-16, see open_questions).",
+      "max_penalty": "Consumer Fraud Act penalties: up to $10,000 for a first violation and $20,000 for each later one; $50,000 per record for unlawful sale/licensing of sensitive data (P.L.2026, c.25).",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": true,
+        "gpc_notes": "Universal opt-out mechanisms (e.g. GPC) for targeted advertising and sale must be honored from six months after the effective date (2025-07-15)."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Applies to controllers processing data of 100,000+ NJ consumers (excl. payment-only) or 25,000+ with any revenue or discount from selling data. The 30-day cure period applied only for the first 18 months (ended July 2026). A5017 (P.L.2025, c.367, 2026-01-20) added HIPAA-related and entity exemptions. DCA proposed rules in June 2025 (adoption status unconfirmed). Data broker registry starts in 2027."
+    },
+    {
+      "code": "US-NY",
+      "name": "New York",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "SHIELD Act (GBL 899-aa breach notice, 899-bb data security) & NY Child Data Protection Act (GBL Art. 39-FF)",
+      "effective_date": "2019-10-23",
+      "source_url": "https://www.nysenate.gov/legislation/laws/GBS/899-AA",
+      "sources": [
+        "https://www.nysenate.gov/legislation/laws/GBS/899-AA",
+        "https://www.nysenate.gov/legislation/laws/GBS/899-BB",
+        "https://www.nysenate.gov/legislation/laws/GBS/899-EE",
+        "https://www.nysenate.gov/legislation/laws/GBS/899-FF",
+        "https://www.nysenate.gov/legislation/laws/GBS/899-II",
+        "https://www.nysenate.gov/legislation/laws/GBS/899-MM",
+        "https://ag.ny.gov/resources/organizations/data-breach-reporting",
+        "https://www.multistate.us/insider/2026/10/28/twenty-four-states-now-have-comprehensive-consumer-privacy-laws"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "New York State Office of the Attorney General (OAG)",
+      "regulator_url": "https://ag.ny.gov/resources/organizations/data-breach-reporting",
+      "consent_model": "notice",
+      "lawful_bases_required": false,
+      "dsar_sla_days": null,
+      "dsar_notes": "No general consumer right of access, deletion or correction under NY law. Under the Child Data Protection Act, once an operator learns a user is a minor it must delete that user's unneeded data within 30 days and tell processors and third-party operators.",
+      "breach_notification_hours": null,
+      "breach_notes": "GBL 899-aa (amended Dec 2024 and 2025). Notify affected NY residents in the most expedient time possible and within 30 days after discovering the breach (law-enforcement delay only). Whenever residents are notified, also notify the AG, Department of State and Division of State Police (and DFS for Part 500 entities); no separate fixed deadline, and this must not delay resident notice. Consumer reporting agencies if 5,000+ notified. HIPAA filers notify the AG within 5 business days of notifying HHS. Medical and health-insurance data are covered since March 2025. DFS Part 500 entities separately report cyber events to DFS within 72 hours.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "notice",
+      "sensitive_data_notes": "No general sensitive-data category or consent rule for adults. SHIELD (899-bb) requires reasonable administrative, technical and physical safeguards for 'private information' (SSN, ID numbers, account/card numbers, biometrics, credentials, medical and health insurance data); compliance with GLBA, HIPAA or 23 NYCRR 500 counts, and small businesses get a scaled standard. No data protection assessment duty.",
+      "children_age_threshold": 18,
+      "children_notes": "Child Data Protection Act (in force 2025-06-20): for users an operator actually knows are under 18, or on services primarily directed to minors, under-13 data only as COPPA allows; 13-17 data only when strictly necessary for listed purposes or with informed, separately requested consent (refusal shown most prominently, no re-asking for a year). Selling covered users' data is banned. Operators must treat a device/browser signal that a user is a minor as such and honor clear consent/refusal signals. The SAFE for Kids Act separately restricts addictive feeds for minors.",
+      "max_penalty": "SHIELD breach notice: greater of $5,000 or $20 per failed notification, capped at $250,000 (knowing/reckless). Data security (899-bb via GBL 350-d): up to $5,000 per violation. Child Data Protection Act: up to $5,000 per violation plus restitution and disgorgement (incl. data deletion).",
+      "consent": {
+        "profile": "notice_opt_out",
+        "honor_gpc_signal": false,
+        "gpc_notes": "No adult universal opt-out requirement. Under the Child Data Protection Act operators must honor device/browser signals that a user is a minor or refuses consent (GBL 899-ii).",
+        "tracking": {
+          "advertising": {
+            "opt_in_required": false,
+            "opt_out_link_required": false,
+            "notes": "No NY statute requires a targeted-ads opt-out for adults (federal CAN-SPAM/TCPA rules still apply to direct marketing). For known minors or child-directed services, ad-related processing of 13-17s needs informed consent and under-13s COPPA consent; sale is banned."
+          }
+        }
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "New York has NO comprehensive consumer privacy law: no general rights to access, delete or opt out, and no privacy-notice statute; bills such as the NY Privacy Act have not passed. Compliance rests on the SHIELD Act (breach notice and data security for any business holding NY residents' private information), the Child Data Protection Act, DFS Part 500 for financial firms, and sector rules. The SHIELD data-security duty took effect 2020-03-21."
+    },
+    {
+      "code": "US-OK",
+      "name": "Oklahoma",
+      "region": "North America",
+      "phase": 3,
+      "status": "enacted_not_yet_effective",
+      "framework": "Oklahoma consumer data privacy act (SB 546, 2026; 75A O.S. 300 et seq.)",
+      "effective_date": "2027-01-01",
+      "source_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF",
+      "sources": [
+        "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF",
+        "https://www.okhouse.gov/posts/news-20260323_2",
+        "https://www.morganlewis.com/pubs/2026/07/new-us-state-consumer-privacy-laws-what-businesses-should-know",
+        "https://www.mintz.com/mintz-matrix/oklahoma"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Oklahoma Office of the Attorney General",
+      "regulator_url": "https://oklahoma.gov/oag.html",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt, extendable once by 45 more days when reasonably necessary if the consumer is told within the first 45 days. Appeals must be offered. Controllers must offer two or more request methods; online-only controllers may use an email address.",
+      "breach_notification_hours": null,
+      "breach_notes": "Separate breach statute 24 O.S. 161-166 (Security Breach Notification Act). Notify affected residents without unreasonable delay. Since 2026-01-01, notify the Attorney General no later than 60 days after notifying residents if 500+ residents are affected (1,000+ for credit bureaus); this runs from resident notice, so no fixed deadline from discovery. Up to $150,000 per breach ($75,000 if reasonable safeguards were used).",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal a refused request",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving personal data",
+        "Whether personal data is sold or used for targeted advertising/profiling, and how to opt out",
+        "A contact method (e.g. active email address or online form)"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive: racial/ethnic origin, religious beliefs, mental or physical health diagnosis, sexual orientation, citizenship/immigration status, genetic/biometric data for identification, data of a known child, precise geolocation (1,750 ft). Opt-in consent to process. Assessments required for targeted advertising, sale, sensitive data, risky profiling and other heightened-risk processing; AG may request them.",
+      "children_age_threshold": 13,
+      "children_notes": "Only a known child (under 13): processed per COPPA, which satisfies parental consent. No teen-specific rules.",
+      "max_penalty": "Up to $7,500 per violation (after the cure period), plus injunction and fees; AG exclusive enforcement.",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": false,
+        "gpc_notes": "No universal opt-out mechanism requirement."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Signed March 2026, effective 2027-01-01. Applies to businesses processing data of 100,000+ OK consumers, or 25,000+ with >50% of gross revenue from sales; exempts state agencies, nonprofits, higher education and HIPAA/GLBA-regulated data. Permanent 30-day cure period. Pseudonymous data counts as personal data when linked with other information."
+    },
+    {
+      "code": "US-OR",
+      "name": "Oregon",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Oregon Consumer Privacy Act (OCPA), ORS 646A.570 to 646A.589",
+      "effective_date": "2024-07-01",
+      "source_url": "https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html",
+      "sources": [
+        "https://www.doj.state.or.us/consumer-protection/id-theft-data-breaches/privacy/privacy-law-faqs-for-consumers/",
+        "https://www.doj.state.or.us/media-home/news-media-releases/attorney-general-rayfield-releases-one-year-report-on-oregon-consumer-privacy-act/",
+        "https://www.doj.state.or.us/consumer-protection/id-theft-data-breaches/data-breaches/",
+        "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2008",
+        "https://oregon.public.law/statutes/ors_646A.589",
+        "https://oregon.public.law/statutes/ors_646A.604",
+        "https://www.dwt.com/blogs/privacy--security-law-blog/2025/06/oregon-teen-and-geolocation-privacy-law-2026"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Oregon Department of Justice (Attorney General), Privacy Unit",
+      "regulator_url": "https://www.doj.state.or.us/consumer-protection/id-theft-data-breaches/privacy/privacy-law-faqs-for-consumers/",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt; one further 45 days when reasonably necessary, if the consumer is told it is being used and why.",
+      "breach_notification_hours": 1080,
+      "breach_notes": "ORS 646A.604 (Oregon Consumer Information Protection Act): notify affected Oregon consumers in the most expeditious manner possible and no later than 45 days after discovering the breach. If more than 250 Oregon consumers must be notified, send the Attorney General a report and a sample of the notice within the same 45 days (DOJ online form).",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving data",
+        "Contact method for the controller",
+        "Clear disclosure of any sale or targeted advertising and how to opt out"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive data includes racial or ethnic background, national origin, religious beliefs, mental or physical health condition or diagnosis, sex life or orientation, transgender or nonbinary status, crime-victim status, citizenship or immigration status, genetic or biometric data, known-child data and precise geolocation. Consent is required before processing. Since 1 Jan 2026 (HB 2008) selling precise geolocation data (within 1,750 feet) is banned outright. Data protection assessments are required for heightened-risk processing (targeted advertising, sale, sensitive data, risky profiling).",
+      "children_age_threshold": 16,
+      "children_notes": "Under 13: parental consent (COPPA) before any processing of a known child's data. Since 1 Jan 2026 (HB 2008) a controller that knows or wilfully disregards that a consumer is under 16 may not sell the data or use it for targeted advertising or certain profiling, even with consent; before that, 13-15 year olds could consent themselves.",
+      "max_penalty": "Up to USD 7,500 per violation (ORS 646A.589), plus injunction and fees; no inflation adjustment",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": true,
+        "gpc_notes": "Since 1 Jan 2026 controllers must honor opt-out requests for sale and targeted advertising sent through universal opt-out mechanisms such as GPC."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Applies to controllers processing data of 100,000+ Oregon consumers (excluding payment-only), or 25,000+ while earning 25%+ of gross revenue from data sales. Nonprofits covered since 1 July 2025; motor vehicle manufacturers covered regardless of volume since Sept 2025. Consumers can get a list of the specific third parties that received their data. The 30-day cure period ended 1 Jan 2026 (kept to 1 July 2026 only for some noncommercial educational broadcasters)."
+    },
+    {
+      "code": "US-RI",
+      "name": "Rhode Island",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Rhode Island Data Transparency and Privacy Protection Act (R.I. Gen. Laws 6-48.1)",
+      "effective_date": "2026-01-01",
+      "source_url": "https://dwt.com/gcp/state-privacy-laws-tracker/broad-state-privacy-law-tracker/rhode-island",
+      "sources": [
+        "https://dwt.com/gcp/state-privacy-laws-tracker/broad-state-privacy-law-tracker/rhode-island",
+        "https://www.mintz.com/mintz-matrix/rhode-island"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Rhode Island Office of the Attorney General",
+      "regulator_url": "https://riag.ri.gov/",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt, extendable once by 45 more days when reasonably necessary if the consumer is told within the first 45 days. Appeals must be offered.",
+      "breach_notification_hours": null,
+      "breach_notes": "Separate breach statute R.I. Gen. Laws 11-49.3-4. Notify affected residents no later than 45 calendar days after confirming the breach (unless no significant risk of identity theft). If more than 500 residents are affected, notify the Attorney General and the major consumer reporting agencies of the timing, content and distribution of notices and approximate number affected; no separate fixed AG deadline. Civil penalties up to $100 per record (reckless) or $200 per record (knowing and wilful).",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal a refused request",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving personal data",
+        "Whether personal data is sold or used for targeted advertising/profiling, and how to opt out",
+        "A contact method (e.g. active email address or online form)",
+        "Commercial websites/ISPs with RI customers: all third parties to which personal data has been or may be sold"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive: racial/ethnic origin, religious beliefs, mental or physical health condition or diagnosis, sex life, sexual orientation, citizenship/immigration status, genetic/biometric data, data of a known child, precise geolocation. Opt-in consent to process. Assessments required from 2026-01-01 for heightened-risk processing (targeted advertising, sale, sensitive data, risky profiling).",
+      "children_age_threshold": 13,
+      "children_notes": "Only a known child under 13: parental consent per COPPA. No teen-specific rules.",
+      "max_penalty": "Up to $10,000 per violation (deceptive trade practice); separately $100-$500 per intentional unauthorized disclosure. AG enforcement only.",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": false,
+        "gpc_notes": "No universal opt-out mechanism requirement."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Applies to for-profit entities processing data of 35,000+ RI customers (excl. payment-only) or 10,000+ with >20% revenue from sales. No cure period at all. The website privacy-notice duty reaches commercial websites and ISPs with RI customers even below the thresholds."
+    },
+    {
+      "code": "US-TN",
+      "name": "Tennessee",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Tennessee Information Protection Act (TIPA, Tenn. Code Ann. 47-18-3201 et seq.)",
+      "effective_date": "2025-07-01",
+      "source_url": "https://www.capitol.tn.gov/Bills/113/Bill/HB1181.pdf",
+      "sources": [
+        "https://www.capitol.tn.gov/Bills/113/Bill/HB1181.pdf",
+        "https://www.tn.gov/attorneygeneral/news/2025/4/30/pr25-25.html",
+        "https://www.dwt.com/gcp/state-privacy-laws-tracker/broad-state-privacy-law-tracker/tennessee",
+        "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/business.html"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Tennessee Attorney General's Office, Division of Consumer Affairs",
+      "regulator_url": "https://www.tn.gov/attorneygeneral/working-for-tennessee/consumer/business.html",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt, extendable once by 45 more days when reasonably necessary if the consumer is told within the first 45 days. Appeals must be offered.",
+      "breach_notification_hours": null,
+      "breach_notes": "Separate breach statute Tenn. Code Ann. 47-18-2107. Notify affected residents immediately and no later than 45 days after discovery (law-enforcement delay restarts the 45 days). No requirement to notify the Attorney General for private-sector breaches; state agencies report to the Comptroller. Consumer reporting agencies if more than 1,000 people are notified.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal a refused request",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving personal data",
+        "Whether personal data is sold or used for targeted advertising/profiling, and how to opt out",
+        "A contact method (e.g. active email address or online form)"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive: racial/ethnic origin, religious beliefs, mental or physical health diagnosis, sexual orientation, citizenship/immigration status, genetic/biometric data for identification, data of a known child, precise geolocation. Opt-in consent to process. Assessments required for targeted advertising, sale, sensitive data and risky profiling.",
+      "children_age_threshold": 13,
+      "children_notes": "Only a known child under 13: data is sensitive and must be processed per COPPA (parental consent). No teen-specific opt-in rules.",
+      "max_penalty": "Up to $7,500 per violation; treble damages for wilful or knowing violations. AG exclusive enforcement.",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": false,
+        "gpc_notes": "No universal opt-out mechanism requirement."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Narrow scope: only businesses with >$25M revenue that also process data of 175,000+ TN consumers, or 25,000+ consumers with >50% of revenue from sales. 60-day cure period with no sunset. A written privacy program conforming to the NIST Privacy Framework is an affirmative defense. AG published business/consumer guidance in April 2025."
+    },
+    {
+      "code": "US-TX",
+      "name": "Texas",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Texas Data Privacy and Security Act (TDPSA), Tex. Bus. & Com. Code ch. 541",
+      "effective_date": "2024-07-01",
+      "source_url": "https://tcss.legis.texas.gov/resources/bc/htm/bc.541.htm",
+      "sources": [
+        "https://tcss.legis.texas.gov/resources/bc/htm/bc.541.htm",
+        "https://tcss.legis.texas.gov/resources/bc/htm/bc.521.htm",
+        "https://capitol.texas.gov/tlodocs/88R/billtext/pdf/SB00768F.pdf"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Office of the Texas Attorney General (OAG), Consumer Protection Division",
+      "regulator_url": "https://www.texasattorneygeneral.gov/consumer-protection",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt (§ 541.052); one 45-day extension when reasonably necessary, with notice and reasons in the first 45 days. Free at least twice a year; manifestly unfounded, excessive or repetitive requests may be charged for or refused. An appeal process is required.",
+      "breach_notification_hours": 720,
+      "breach_notes": "Tex. Bus. & Com. Code § 521.053: notify affected individuals without unreasonable delay and no later than 60 days after determining the breach occurred. If at least 250 Texas residents are involved, notify the Attorney General through the OAG web form as soon as practicable and no later than 30 days after that determination (SB 768, effective 1 Sep 2023). Notify nationwide consumer reporting agencies if more than 10,000 persons are notified. Penalties: USD 2,000-50,000 per violation, and up to USD 100 per individual per day of late notice (capped at USD 250,000 per breach).",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including any sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving data",
+        "Methods for submitting requests",
+        "Clear disclosure of any sale or targeted advertising and how to opt out",
+        "'NOTICE: We may sell your sensitive personal data.' where sensitive data is sold (same place as the privacy notice)",
+        "'NOTICE: We may sell your biometric personal data.' where biometric data is sold (same place as the privacy notice)"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive data: racial or ethnic origin, religious beliefs, mental or physical health diagnosis, sexuality, citizenship or immigration status, genetic or biometric data used for identification, known-child data and precise geolocation. Consent must be a clear affirmative act (not blanket terms or dark patterns). Even SBA-small businesses that are otherwise exempt may not sell sensitive data without consent. Data protection assessments are required for targeted advertising, sale, risky profiling, sensitive data and other heightened-risk processing; the AG can demand them.",
+      "children_age_threshold": 13,
+      "children_notes": "Child = under 13 (known child = actual knowledge or wilful disregard). A known child's data is sensitive and must be processed under COPPA; parents exercise rights for the child. The TDPSA has no teen tier; separate Texas minors' online laws (such as the SCOPE Act) are outside this record.",
+      "max_penalty": "Up to USD 7,500 per violation (civil penalty after the cure period), plus injunction and the AG's fees; no inflation adjustment",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": true,
+        "gpc_notes": "§ 541.055(e)-(f): consumers may opt out of sale and targeted advertising through an authorized-agent technology such as a browser setting, extension or global device setting (e.g. GPC); controllers must honor it when they can verify the consumer, residency and the agent's authority. Applies from 1 Jan 2025."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "No volume threshold: applies to anyone doing business in Texas, or whose products or services Texans consume, who processes or sells personal data, unless it is an SBA-defined small business. Nonprofits, higher education, GLBA and HIPAA entities exempt. Permanent 30-day cure period; AG has sole enforcement; no private right of action. HB 149 (TRAIGA, effective 1 Jan 2026) added AI-system data to processors' security-assistance duties."
+    },
+    {
+      "code": "US-UT",
+      "name": "Utah",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Utah Consumer Privacy Act (UCPA), Utah Code § 13-61-101 et seq.",
+      "effective_date": "2023-12-31",
+      "source_url": "https://le.utah.gov/xcode/Title13/Chapter61/13-61.html",
+      "sources": [
+        "https://le.utah.gov/xcode/Title13/Chapter61/13-61.html",
+        "https://le.utah.gov/xcode/Title13/Chapter44/C13-44-S202_2024050120240501.html",
+        "https://attorneygeneral.utah.gov/wp-content/uploads/2023/12/PPIA-FACT-SHEET.pdf",
+        "https://www.dwt.com/gcp/state-privacy-laws-tracker/broad-state-privacy-law-tracker/utah"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Utah Attorney General (enforcement), with the Utah Division of Consumer Protection (complaints and investigation)",
+      "regulator_url": "https://attorneygeneral.utah.gov/",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt; may be extended once by 45 days when reasonably necessary, with notice to the consumer. The UCPA has no appeal right.",
+      "breach_notification_hours": null,
+      "breach_notes": "Utah Code § 13-44-202 (version effective 1 May 2024): notify affected Utah residents in the most expedient time possible without unreasonable delay. If misuse affecting 500 or more Utah residents has occurred or is reasonably likely, also notify the Office of the Attorney General and the Utah Cyber Center; 1,000 or more also requires notice to nationwide consumer reporting agencies. No fixed deadline. Only the AG enforces.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed",
+        "Purposes of processing",
+        "How to exercise consumer rights",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving data",
+        "Clear disclosure of any sale or targeted advertising and how to opt out"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-out",
+      "sensitive_data_notes": "Sensitive data includes racial or ethnic origin, religious beliefs, sexual orientation, citizenship or immigration status, medical or health information, genetic or biometric data and specific geolocation data. Controllers may process it after giving clear notice and a chance to opt out; no opt-in is needed (known-child data must follow COPPA). No data protection assessment duty.",
+      "children_age_threshold": 13,
+      "children_notes": "Child = under 13; a known child's data must be processed in line with COPPA (verifiable parental consent). The UCPA has no teen (13-17) tier. Utah's separate minors' online laws are outside this record.",
+      "max_penalty": "Up to USD 7,500 per violation, plus actual damages to consumers; no inflation adjustment",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": false,
+        "gpc_notes": "No universal opt-out mechanism or GPC requirement."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Applies only to controllers or processors with annual revenue of USD 25 million or more that also process data of 100,000+ Utah consumers a year, or of 25,000+ consumers while earning over 50% of gross revenue from data sales. Nonprofits, GLBA and HIPAA entities exempt. Permanent 30-day cure period. No profiling opt-out, no appeal right, no assessments. No private right of action."
+    },
+    {
+      "code": "US-VA",
+      "name": "Virginia",
+      "region": "North America",
+      "phase": 3,
+      "status": "in_force",
+      "framework": "Virginia Consumer Data Protection Act (VCDPA), Va. Code § 59.1-575 et seq.",
+      "effective_date": "2023-01-01",
+      "source_url": "https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/",
+      "sources": [
+        "https://law.lis.virginia.gov/vacodefull/title59.1/chapter53/",
+        "https://law.lis.virginia.gov/vacode/59.1-578",
+        "https://law.lis.virginia.gov/vacode/title18.2/chapter6/section18.2-186.6/",
+        "https://privacymatters.dlapiper.com/2026/03/virginias-social-media-time%E2%80%91limit-law-for-minors-blocked-key-takeaways/",
+        "https://newmedialaw.proskauer.com/2026/04/15/virginia-expands-vcdpa-with-ban-on-sale-of-precise-consumer-geolocation-data/"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Office of the Attorney General of Virginia (OAG), Consumer Protection Section",
+      "regulator_url": "https://www.oag.state.va.us/consumer-protection/",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt; one 45-day extension when reasonably necessary, if the consumer is told of it and why within the first 45 days. Free up to twice a year. Appeals must be decided within 60 days.",
+      "breach_notification_hours": null,
+      "breach_notes": "Va. Code § 18.2-186.6: notify the Attorney General and affected Virginia residents without unreasonable delay (no fixed number of days; delay allowed to scope the breach or at law enforcement's request). AG notice applies to every notifiable breach. If more than 1,000 persons are notified, also tell the AG the timing, distribution and content of the notice and notify nationwide consumer reporting agencies. AG may seek up to USD 150,000 per breach or series of similar breaches.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal a decision",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving data",
+        "Clear and conspicuous disclosure of any sale or targeted advertising and how to opt out",
+        "Secure and reliable methods for submitting rights requests"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive data: racial or ethnic origin, religious beliefs, mental or physical health diagnosis, sexual orientation, citizenship or immigration status, genetic or biometric data used to identify a person, known-child data and precise geolocation. Consent is required (COPPA parental consent for a known child). From 1 July 2026 (SB 338, 2026 c. 820) precise geolocation data may not be sold at all. Data protection assessments are required for targeted advertising, sale, risky profiling, sensitive data, other heightened-risk processing and online services aimed at known children; the AG can demand them.",
+      "children_age_threshold": 13,
+      "children_notes": "Child = under 13. Under the 2024 amendments a known child's data may not be used for targeted advertising, sale or significant profiling without COPPA-compliant parental consent; collection and retention must be limited and precise geolocation collection signalled. The 2025 amendment SB 854 (§ 59.1-577.1) limits users under 16 to one hour of social media a day unless a parent consents; a federal court preliminarily enjoined it on 27 Feb 2026 (NetChoice v. Jones) and Virginia appealed. COPPA applies under 13.",
+      "max_penalty": "Up to USD 7,500 per violation (civil penalty after the cure period), plus injunction and the AG's fees and costs; no inflation adjustment",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": false,
+        "gpc_notes": "The VCDPA does not require honoring universal opt-out mechanisms or GPC; opt-outs go through the controller's own request methods."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Applies to businesses that control or process data of 100,000+ Virginia consumers a year, or 25,000+ consumers while earning over 50% of gross revenue from selling data. Nonprofits, higher education, GLBA financial institutions and HIPAA entities are exempt. Permanent 30-day cure period before AG action. No private right of action. No specific opt-out link is mandated; a clear disclosure of how to opt out is enough."
+    },
+    {
+      "code": "US-VT",
+      "name": "Vermont",
+      "region": "North America",
+      "phase": 3,
+      "status": "enacted_not_yet_effective",
+      "framework": "Vermont Data Privacy and Online Surveillance Act (Act 145 of 2026, S.71)",
+      "effective_date": "2028-01-01",
+      "source_url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT145/ACT145%20As%20Enacted.pdf",
+      "sources": [
+        "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT145/ACT145%20As%20Enacted.pdf",
+        "https://www.morganlewis.com/pubs/2026/07/new-us-state-consumer-privacy-laws-what-businesses-should-know",
+        "https://www.multistate.us/insider/2026/10/28/twenty-four-states-now-have-comprehensive-consumer-privacy-laws",
+        "https://www.mintz.com/mintz-matrix/vermont"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Vermont Office of the Attorney General (AGO)",
+      "regulator_url": "https://ago.vermont.gov/",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "45 days from receipt, extendable once by 45 more days when reasonably necessary if the consumer is told within the first 45 days. Appeals must be offered. Free once per 12 months; consent revocations within 15 days. Consumers may also get a list of third parties their data was sold to.",
+      "breach_notification_hours": 336,
+      "breach_notes": "Separate statute 9 V.S.A. 2435 (Security Breach Notice Act). Preliminary notice to the Attorney General (or DFR for regulated financial firms) within 14 business days of discovery or when consumers are notified, if sooner; 336 h is the 14-calendar-day floor, business days run longer. No head-count threshold. Notify consumers within 45 days of discovery. Consumer reporting agencies if more than 1,000 are notified.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Categories of personal data processed, including sensitive data",
+        "Purposes of processing",
+        "How to exercise consumer rights and appeal a refused request",
+        "Categories of personal data shared with third parties",
+        "Categories of third parties receiving personal data",
+        "Whether personal data is sold or used for targeted advertising/profiling, and how to opt out",
+        "A contact method (e.g. active email address or online form)",
+        "Whether personal data is collected, used or sold to train large language models"
+      ],
+      "mandatory_ui_controls": [
+        "Clear and conspicuous website link to a page for opting out of targeted advertising and sale"
+      ],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Broad sensitive data: health and consumer health data, sex life, sexual orientation, transgender/non-binary status, citizenship/immigration, genetic/biometric data and derived information, child data, precise geolocation, neural data, financial account credentials, government IDs. Processing needs consent AND must be reasonably necessary; selling needs consent. Consumer health data rules (incl. no geofencing near health facilities) apply to any business regardless of thresholds. Data protection and impact assessments for processing after 2028-01-01.",
+      "children_age_threshold": 18,
+      "children_notes": "Under 13: COPPA. 13-17: no targeted advertising and no sale where the controller has actual knowledge or wilfully disregards the age (prohibition, not consent). Covered businesses must also follow the Vermont Age-Appropriate Design Code Act for covered minors.",
+      "max_penalty": "Vermont Consumer Protection Act remedies (9 V.S.A. ch. 63, AG enforcement); the act sets no separate amount (civil penalty up to $10,000 per violation under 9 V.S.A. 2458; see open_questions). No private right of action.",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": true,
+        "gpc_notes": "Controllers must let consumers opt out of targeted advertising and sale via an opt-out preference signal (e.g. GPC) from the effective date, 2028-01-01."
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Signed 2026-06-16, effective 2028-01-01 (after a 2024 veto). Low thresholds: 35,000+ VT consumers, or sensitive data of 3,000+, or selling data of 3,000+; no broad nonprofit exemption. Strict minimization (reasonably necessary and proportionate). AG may offer a 60-day cure from 2028-01-01 to 2029-06-30. Right to contest significant profiling decisions."
+    }
+  ],
+  "open_questions": [
+    "US-NE.consent.honor_gpc_signal: set true because the NDPA copies the Texas authorized-agent technology clause and Troutman says controllers must recognize universal opt-outs, but the DWT tracker lists no universal opt-out duty; the statute text was not read (nebraskalegislature.gov timed out).",
+    "US-NE.source_url: nebraskalegislature.gov timed out on every attempt; the URL follows the site's statute-page format but its content was not loaded.",
+    "US-NE.dsar_sla_days: 45 + 45 inferred from the Texas-model text and trackers; not read in the statute.",
+    "US-NE.sensitive_data_notes: the rule that exempt small businesses need consent to sell sensitive data comes from secondary sources only.",
+    "US-TX.consent.gpc_notes: the 1 Jan 2025 start date for § 541.055(e) comes from the enacting bill's transition clause and was not confirmed in this session (the codified text shows no date).",
+    "US-UT: 2025-2026 amendments not confirmed (web search budget ran out). The DWT tracker lists a correction right, which the original UCPA lacked, so an amendment (possibly HB 418 of 2025, 'Data Sharing Amendments') may have added it; the 45 + 45 response period was not re-read in the statute.",
+    "US-OR.source_url: oregonlegislature.gov timed out; the ORS 646A chapter URL was not loaded. Penalty and cure terms were confirmed on the oregon.public.law mirror and Oregon DOJ pages.",
+    "US-CT.breach_notes: 2026 SB 117 (would replace § 36a-701b from 1 Oct 2026 with extra duties for very large breaches) was found only as a committee substitute; enactment not confirmed.",
+    "US-CT.effective_date: 2023-07-01 comes from prior knowledge; not re-confirmed from a source in this session.",
+    "US-MT.effective_date: 2024-10-01 is the original MCDPA date from prior knowledge; the DWT tracker lists only the 1 Oct 2025 amendment date.",
+    "US-MT.regulator_url: dojmt.gov blocks automated fetches (403); the URL is the DOJ breach-reporting page seen in search results, not a dedicated privacy page.",
+    "US-TX.regulator_url: texasattorneygeneral.gov returned HTTP 402 to automated fetches; page content not confirmed.",
+    "US-VA.children_notes: status of the Fourth Circuit appeal of the SB 854 injunction is unknown.",
+    "US-CO.sensitive_data_notes: the 2024 additions (biological/neural data, HB 24-1130 biometric duties) and the AG's recognition of GPC come from prior knowledge, not a source opened in this session.",
+    "US-DE.breach_notification_hours: 1440 assumes the AG notice (more than 500 residents) is due no later than resident notice, which is capped at 60 days.",
+    "US-NH.source_url/regulator_url: gc.nh.gov and doj.nh.gov returned HTTP 403 to automated fetches; RSA 507-H details (45+45 days, 13-15 teen consent, $10,000 penalty) were confirmed only through law-firm trackers.",
+    "US-NH.children_notes: the 13-15 rule is treated as consent-based (no targeted ads or sale without the teen's consent); Sidley describes it as a flat ban, and the statute text (gc.nh.gov, HTTP 403) was not read.",
+    "US-NJ.children_age_threshold: the statute says 'between the ages of 13 and 17'; summaries split between 13-16 and 13-17. 17 used (read as under 17); 18 if read inclusively.",
+    "US-NJ.notes: could not confirm whether the Division of Consumer Affairs adopted the June 2025 proposed NJDPA rules (N.J.A.C. 13:45L) before the June 2026 deadline; pub.njleg.gov and the DCA FAQ did not load.",
+    "US-NJ.notes: exact cure-period end date: the statute runs 18 months from 2025-01-15; DWT gives 2026-07-16, a literal reading gives 2026-07-01.",
+    "US-MN.children_age_threshold: the statute says 'between the ages of 13 and 16'; 16 used (read as under 16); 17 if read inclusively.",
+    "US-MN.regulator_url: www.ag.state.mn.us timed out during research; the URL is the AG's known homepage but was not loaded.",
+    "US-MD.consent.honor_gpc_signal: Com. Law 14-4707(f)(3) lists the opt-out link OR an opt-out preference signal as methods a controller 'may utilize'. Hogan Lovells and Osano read GPC as optional, Baker Donelson and Usercentrics as mandatory. Set false; an AG reading could change this.",
+    "US-MD.notes: HB 711 (2026, ch. 874) effective date: the enacted-bills list says 2026-10-01 and Venable says 2026-07-01. In force either way as of 2026-12-02.",
+    "US-MD.sensitive_data_consent: set to 'opt-in' for lack of a better enum value; MODPA actually allows sensitive data only when strictly necessary, with or without consent, and bans its sale.",
+    "US-IN.breach_notification_hours: 1080 assumes the 45-day limit in IC 24-4.9-3-3 also covers the AG disclosure (secondary charts say so; the AG FAQ only says 'without unreasonable delay').",
+    "US-KY.regulator_url, US-RI.regulator_url, US-FL.regulator_url, US-VT.regulator_url: the AG homepages answered with HTTP 403 (bot blocking); pages not read.",
+    "US-RI.source_url: the official statute site (webserver.rilegislature.gov) timed out, so a DWT tracker URL is used. The 45+45 day response period and the website notice duty for all commercial sites/ISPs were not checked against the statute text.",
+    "US-FL.notes: 2025 Florida Statutes were checked; any 2026-session amendments to the FDBR were not checked (web search budget was exhausted).",
+    "US-LA.max_penalty: the act points to LUTPA (R.S. 51:1401 et seq.) without stating an amount; LUTPA civil penalties (R.S. 51:1407) are believed to be up to $5,000 per violation but were not checked. The Act number (502) and signing date (2026-05-29) come from secondary sources only.",
+    "US-LA.regulator_url: www.ag.state.la.us timed out during research; not loaded.",
+    "US-LA.breach_notification_hours: 1680 is the longest possible delay (60-day resident deadline plus 10 days), not a deadline set by the statute.",
+    "US-VT.max_penalty: the $10,000 per violation civil penalty under 9 V.S.A. 2458 is from prior knowledge, not checked today.",
+    "US-AL.notes: the signing date 2026-04-17 comes from secondary sources; the enrolled text shows Senate passage on 2026-04-07.",
+    "US-NY.effective_date: 2019-10-23 (SHIELD breach amendments) and 2020-03-21 (data security) are from prior knowledge; the nysenate.gov revision history matches the Dec 2024 and 2025 amendments.",
+    "NEW LAWS: Massachusetts S.2619/H.5479 was still in conference committee as of the latest sources (summer to October 2026; the session ends 2027-01-05); malegislature.gov did not load, so a late enactment cannot be ruled out. Pennsylvania HB 78 passed the House (Oct 2025) and a Senate committee (June 2026), but no sources show final passage."
+  ]
+}

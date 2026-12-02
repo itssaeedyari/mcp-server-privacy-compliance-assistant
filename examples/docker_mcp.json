@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "privacy": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "--network",
+        "none",
+        "--read-only",
+        "--cap-drop",
+        "ALL",
+        "--security-opt",
+        "no-new-privileges",
+        "ghcr.io/itssaeedyari/mcp-server-privacy-compliance-assistant:latest"
+      ]
+    }
+  }
+}

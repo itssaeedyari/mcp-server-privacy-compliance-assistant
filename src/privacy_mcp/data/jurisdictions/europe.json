@@ -1,0 +1,385 @@
+{
+  "jurisdictions": [
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "framework": "Federal Act on Data Protection (FADP/nDSG, SR 235.1) & Data Protection Ordinance (DPO/DSV, SR 235.11)",
+      "effective_date": "2023-09-01",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/en",
+      "sources": [
+        "https://www.fedlex.admin.ch/eli/cc/2022/491/en",
+        "https://www.bj.admin.ch/en/recognition-by-switzerland-of-states-that-guarantee-an-adequate-level-of-data-protection",
+        "https://www.edoeb.admin.ch/en/cross-border-transfer-of-personal-data",
+        "https://www.edoeb.admin.ch/en/criminal-law",
+        "https://www.edoeb.admin.ch/en/guidelines-data-breach",
+        "https://www.edoeb.admin.ch/dam/en/sd-web/T64CAUyvAMcF/1_2%20Leitfaden%20des%20ED%C3%96B%20betreffend%20die%20Meldung%20von%20Datensicherheitsverletzungen%20und%20Information%20der%20Betroffenen%20nach%20Art.%2024%20DSG_EN.pdf",
+        "https://www.edoeb.admin.ch/dam/en/sd-web/brLL9rM3ny9d/Leitfaden%20des%20ED%C3%96B%20betreffend%20Datenbearbeitungen%20mittels%20Cookies%20und%20%C3%A4hnlichen%20Technologien%20V.%201.1%20vom%2006.10.2025_EN.pdf",
+        "https://admin.ch/gov/en/start/documentation/media-releases.msg-id-102054.html",
+        "https://prighter.com/resources/laws/swiss-fadp/fadp/articles/article-25"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Federal Data Protection and Information Commissioner (FDPIC)",
+      "regulator_url": "https://www.edoeb.admin.ch/en",
+      "consent_model": "notice",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 30,
+      "dsar_notes": "Information is in general due within 30 days and free of charge (Art. 25(6)-(7) FADP); if more time is needed the controller must say so within the 30 days and give the new deadline. The Federal Council allows a fee only where the effort is disproportionate. Minimum content (Art. 25(2)) includes the data, purpose, retention, source, automated decisions and recipients incl. countries abroad.",
+      "breach_notification_hours": null,
+      "breach_notes": "Controller notifies the FDPIC as soon as possible when a breach is likely to result in a high risk to the person's personality or fundamental rights (Art. 24(1) FADP); no fixed hour limit. Report via the FDPIC DataBreach portal with the Art. 15 DPO content; missing details may follow. Processors tell the controller as soon as possible about any breach, whatever the risk. Individuals are informed when needed for their protection or if the FDPIC asks (Art. 24(4)), judged separately from the high-risk test. Not notifying is not itself a criminal offence, but the FDPIC can order it.",
+      "dpo_mandatory_conditions": [
+        "federal_body"
+      ],
+      "mandatory_disclosures": [
+        "Controller identity and contact details",
+        "Swiss representative's contact details, where one is required (Art. 14)",
+        "Purpose of processing",
+        "Recipients or categories of recipients",
+        "Categories of personal data, where not collected from the data subject",
+        "Countries or international bodies data are disclosed to, and the safeguard or Art. 17 exception used",
+        "Automated individual decisions and the right to state one's view and ask for human review (Art. 21)"
+      ],
+      "mandatory_ui_controls": [
+        "Information about non-essential cookies/device access and a way to refuse them (Telecommunications Act Art. 45c)",
+        "Express opt-in before cookies used for high-risk profiling or sensitive data (FDPIC cookie guidelines)"
+      ],
+      "sensitive_data_consent": "explicit-opt-in",
+      "sensitive_data_notes": "Art. 5(c): religious, philosophical, political or trade-union views or activities; health, intimate sphere, racial or ethnic origin; genetic data; biometric data that uniquely identify; administrative or criminal proceedings and sanctions; social assistance measures. Where consent is the justification it must be express (Art. 6(7)), also for high-risk profiling; disclosing sensitive data to third parties needs a justification (Art. 30(2)(c)). Large-scale processing requires a DPIA (Art. 22).",
+      "children_age_threshold": null,
+      "children_notes": "No fixed age like GDPR Art. 8. A minor can consent personally if capable of judgement for the specific processing (Civil Code concept), assessed case by case; otherwise a legal representative consents.",
+      "max_penalty": "Criminal fines up to CHF 250,000 on the responsible natural persons for intentional breaches of information, access and cooperation duties, data security minimums, transfer rules, confidentiality or FDPIC orders (Arts. 60-63 FADP); negligence is not punishable and cantonal authorities prosecute. The company can be fined up to CHF 50,000 instead where finding the individual would be disproportionate (Art. 64). The FDPIC itself cannot fine.",
+      "consent": {
+        "profile": "notice_opt_out",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "analytics": {
+            "opt_in_required": false,
+            "opt_out_link_required": true,
+            "notes": "Telecommunications Act Art. 45c: users must be told about cookies/similar technologies and their purpose and be able to refuse them; the FDPIC treats this opt-out as mandatory for every non-essential cookie."
+          },
+          "advertising": {
+            "opt_in_required": false,
+            "opt_out_link_required": true,
+            "notes": "Opt-out normally suffices for ordinary personalised ads, but express prior consent is needed where tracking amounts to high-risk profiling (e.g. third parties tracking across many sites), involves sensitive data or is unexpected; federal bodies always need express consent (FDPIC cookie guidelines v1.1, 2025-10-06)."
+          }
+        }
+      },
+      "transfer": {
+        "adequate": [
+          "@EEA",
+          "AD",
+          "AR",
+          "FO",
+          "GB",
+          "GG",
+          "GI",
+          "IL",
+          "IM",
+          "JE",
+          "MC",
+          "NZ",
+          "UY"
+        ],
+        "conditional": {
+          "US": {
+            "mechanism": "Swiss-US Data Privacy Framework (Annex 1 DPO, in force 2024-09-15)",
+            "note": "Only to organisations certified under the Swiss-US DPF; otherwise FDPIC-recognised SCCs plus a transfer assessment."
+          },
+          "CA": {
+            "mechanism": "Annex 1 DPO (partial)",
+            "note": "Only where PIPEDA or a substantially similar provincial law applies (private sector)."
+          }
+        },
+        "mechanisms": [
+          "Standard contractual clauses recognised by the FDPIC (EU SCCs 2021/914 with Swiss adjustments; Council of Europe model clauses), no notification needed",
+          "Binding corporate rules approved by the FDPIC or an authority of an adequate state",
+          "Contract-specific clauses notified to the FDPIC in advance",
+          "Other standard clauses approved by the FDPIC",
+          "Art. 17 FADP exceptions (e.g. explicit consent, contract, legal claims)"
+        ],
+        "restricted_risk": "medium",
+        "notes": "Annex 1 DPO is a binding list (FOJ table 'updated to 15 Sept 2024', page republished 2026-01-22; no 2025-2026 change found). It differs from the EU list: Monaco and Gibraltar are on it; Japan, Korea, Brazil and the European Patent Organisation are not. Privacy notices must name destination countries and safeguards (Art. 19(4)), and the processing register must list them. The Swiss-US DPF rests on its own Federal Council decision; an adverse CJEU ruling on the EU-US DPF would likely prompt a Swiss review."
+      },
+      "notes": "No lawful-basis requirement: private processing is lawful if FADP principles are respected; a justification (consent, overriding interest, law) is needed only for personality breaches, e.g. processing against an express objection or disclosing sensitive data to third parties (Arts. 30-31). Foreign controllers regularly processing Swiss residents' data at scale may need a Swiss representative (Art. 14). DPIA for high-risk processing (Art. 22). A data protection advisor is optional for private controllers."
+    },
+    {
+      "code": "EU",
+      "name": "European Union",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "framework": "GDPR (Regulation (EU) 2016/679) & ePrivacy Directive 2002/58/EC (Art. 5(3) for cookies)",
+      "effective_date": "2018-05-25",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "sources": [
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "https://eur-lex.europa.eu/eli/dir/2002/58/oj",
+        "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj",
+        "https://eur-lex.europa.eu/eli/dec_impl/2023/1795/oj",
+        "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
+        "https://commission.europa.eu/news-and-media/news/joint-press-statement-michael-mcgrath-and-waldemar-goncalves-ortunho-junior-director-president-2026-01-28_en",
+        "https://commission.europa.eu/news-and-media/news/joint-statement-michael-mcgrath-and-antonio-campinos-president-european-patent-office-2025-07-15_en",
+        "https://eur-lex.europa.eu/eli/C/2025/6610/oj",
+        "https://edpb.europa.eu/our-work-tools/our-documents/opinion-board-art-64/opinion-152026-europrivacy-certification-criteria_en",
+        "https://www.edpb.europa.eu/",
+        "https://hunton.com/privacy-and-information-security-law/european-commission-renews-uk-data-adequacy-decisions",
+        "https://www.wilmerhale.com/en/insights/blogs/wilmerhale-privacy-and-cybersecurity-law-blog/20251201-european-court-of-justice-to-review-challenge-to-eu-us-data-privacy-framework",
+        "https://www.lewissilkin.com/insights/2026/11/09/digital-rulebook-simplification-of-eu-data-protection-and-cyber-rules-102o7e4",
+        "https://www.arthurcox.com/knowledge/cross-border-processing-complaints/"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "National data protection supervisory authorities (lead supervisory authority under the one-stop-shop), coordinated by the European Data Protection Board (EDPB)",
+      "regulator_url": "https://www.edpb.europa.eu/",
+      "consent_model": "opt-in",
+      "lawful_bases_required": true,
+      "dsar_sla_days": 30,
+      "dsar_notes": "One month from receipt (Art. 12(3)), extendable by two further months where needed because of complexity or the number of requests; the requester must be told of the extension and why within the first month. Free of charge; a reasonable fee or refusal is possible only for manifestly unfounded or excessive requests.",
+      "breach_notification_hours": 72,
+      "breach_notes": "Controller notifies the competent (lead) supervisory authority without undue delay and, where feasible, within 72 hours of becoming aware, unless the breach is unlikely to result in a risk (Art. 33); a late notice must give reasons. Processors tell the controller without undue delay. Individuals are informed without undue delay when the risk is high (Art. 34). Every breach is recorded internally. The Digital Omnibus proposal (96 hours, high-risk threshold) is still in negotiation and not law.",
+      "dpo_mandatory_conditions": [
+        "public_authority",
+        "large_scale_monitoring",
+        "large_scale_special_category",
+        "member_state_law"
+      ],
+      "mandatory_disclosures": [
+        "Controller identity and contact details (and representative, if any)",
+        "DPO contact details, where appointed",
+        "Purposes and lawful basis for each processing purpose",
+        "Legitimate interests pursued, where relied on",
+        "Recipients or categories of recipients",
+        "Third-country transfers and the safeguard used, and how to get a copy",
+        "Retention period or the criteria used to set it",
+        "Data subject rights (access, rectification, erasure, restriction, objection, portability)",
+        "Right to withdraw consent at any time, where consent is the basis",
+        "Right to complain to a supervisory authority",
+        "Whether providing data is a statutory/contractual requirement and the consequences of not providing it",
+        "Existence of automated decision-making incl. profiling, the logic involved and its consequences",
+        "Categories and source of data not obtained from the data subject"
+      ],
+      "mandatory_ui_controls": [
+        "Prior consent mechanism before non-essential cookies or other device storage/access (ePrivacy Art. 5(3))",
+        "Way to withdraw consent that is as easy as giving it (GDPR Art. 7(3))"
+      ],
+      "sensitive_data_consent": "explicit-opt-in",
+      "sensitive_data_notes": "Art. 9 special categories: racial or ethnic origin, political opinions, religious or philosophical beliefs, trade union membership, genetic data, biometric data used to identify a person, health, sex life or sexual orientation. Processing is prohibited unless an Art. 9(2) exception applies (explicit consent is one). Criminal-offence data only under official authority or law (Art. 10). Large-scale processing of these data requires a DPIA (Art. 35(3)(b)) and can trigger a DPO.",
+      "children_age_threshold": 16,
+      "children_notes": "Art. 8: when information society services are offered directly to a child and consent is the basis, a parent must consent below 16; member states may set a lower age, not below 13 (see the member state records). Controllers must make reasonable efforts to verify parental consent. Notices for children must be in clear, plain language.",
+      "max_penalty": "Up to EUR 20,000,000 or 4% of total worldwide annual turnover of the preceding financial year, whichever is higher (Art. 83(5)-(6)); lower tier up to EUR 10,000,000 or 2% (Art. 83(4)). Fixed amounts, no inflation indexation. ePrivacy (cookie) penalties are set by national law.",
+      "consent": {
+        "profile": "gdpr_eprivacy",
+        "honor_gpc_signal": false,
+        "gpc_notes": "No EU rule requires honouring GPC; the Digital Omnibus proposal on browser-based preference signals has not been adopted."
+      },
+      "transfer": {
+        "adequate": [
+          "@EEA",
+          "AD",
+          "AR",
+          "BR",
+          "CH",
+          "FO",
+          "GB",
+          "GG",
+          "IL",
+          "IM",
+          "JE",
+          "KR",
+          "NZ",
+          "UY"
+        ],
+        "conditional": {
+          "US": {
+            "mechanism": "EU-US Data Privacy Framework (Implementing Decision (EU) 2023/1795)",
+            "note": "Only to organisations on the DPF List with active certification covering the data type; otherwise SCCs plus a transfer impact assessment. The General Court upheld the decision on 2025-09-03 (T-553/23); the appeal C-703/25 P is pending before the Court of Justice with no judgment as of 2026-12-02. Keep SCCs ready as a fallback."
+          },
+          "CA": {
+            "mechanism": "Adequacy decision 2002/2/EC",
+            "note": "Only recipients subject to PIPEDA (commercial activities); others need an Art. 46 safeguard."
+          },
+          "JP": {
+            "mechanism": "Adequacy decision (EU) 2019/419",
+            "note": "Only private-sector business operators under the APPI, bound by the Supplementary Rules; others need an Art. 46 safeguard."
+          }
+        },
+        "mechanisms": [
+          "EU Standard Contractual Clauses (Decision 2021/914)",
+          "Binding Corporate Rules (Art. 47)",
+          "Approved codes of conduct or certification with binding commitments (Art. 46(2)(e)-(f))",
+          "Ad hoc clauses authorised by the supervisory authority (Art. 46(3))",
+          "Art. 49 derogations"
+        ],
+        "restricted_risk": "medium",
+        "notes": "Chapter V applies to transfers outside the EEA. Commission list checked 2026-12-02: UK decisions renewed on 2025-12-19 until 2031-12-27; Brazil adopted 2026-01-26 (mutual); the European Patent Organisation (an international organisation, Decision of 2025-07-15) is adequate; Korea's first review closed 2026-07-23; Kenya is not yet adequate. With SCCs, BCRs or other Art. 46 tools the exporter must assess the destination's law and practice (transfer impact assessment) and add supplementary measures where needed (Schrems II, C-311/18). Since April 2026 an EDPB-approved certification (Europrivacy, Opinion 15/2026) is usable as an Art. 46(2)(f) tool. Art. 49 derogations are for occasional transfers only."
+      },
+      "sub_jurisdictions": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE"
+      ],
+      "notes": "Lead authority under the one-stop-shop for cross-border processing. Pending changes, not yet law: the Digital Omnibus GDPR/ePrivacy amendments (Council position 2026-10-21, no Parliament position or deal). The GDPR Procedural Regulation (EU) 2025/2518 harmonises cross-border complaint handling and applies from April 2027. The CJEU appeal on the EU-US DPF (C-703/25 P) is pending."
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "framework": "UK GDPR & Data Protection Act 2018 (as amended by the Data (Use and Access) Act 2025) & PECR 2003",
+      "effective_date": "2021-01-01",
+      "source_url": "https://www.legislation.gov.uk/eur/2016/679/contents",
+      "sources": [
+        "https://www.legislation.gov.uk/eur/2016/679/contents",
+        "https://www.legislation.gov.uk/ukpga/2025/18/contents",
+        "https://www.legislation.gov.uk/uksi/2026/82/made",
+        "https://www.legislation.gov.uk/ukpga/2025/18/section/78",
+        "https://www.legislation.gov.uk/ukpga/2025/18/schedule/13",
+        "https://www.legislation.gov.uk/uksi/2003/2426/schedule/A1",
+        "https://www.legislation.gov.uk/ukpga/2018/12/section/157",
+        "https://www.legislation.gov.uk/eur/2016/679/article/8",
+        "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+        "https://www.gov.uk/government/publications/data-use-and-access-act-2025-factsheets/data-use-and-access-act-factsheet-pec-regulations",
+        "https://www.gov.uk/government/news/information-commission-succeeds-the-ico-as-uks-data-protection-regulator",
+        "https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/",
+        "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/06/new-data-protection-complaints-law-now-in-force/",
+        "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/recognised-legitimate-interest/",
+        "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/subject-access-requests/a-guide-to-subject-access/",
+        "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/",
+        "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/adequacy-regulations/is-the-restricted-transfer-covered-by-adequacy-regulations",
+        "https://www.bdo.co.uk/en-gb/insights/advisory/risk-and-advisory-services/trends-in-recent-ico-enforcement-action"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Information Commission (ICO; succeeded the Information Commissioner's Office on 2026-09-30)",
+      "regulator_url": "https://ico.org.uk/",
+      "consent_model": "opt-in",
+      "lawful_bases_required": true,
+      "dsar_sla_days": 30,
+      "dsar_notes": "One month, starting when the request is received or, if later, when ID or a permitted fee arrives; extendable by two further months for complex or numerous requests. The clock stops while the controller waits for clarification it reasonably needs (e.g. large volumes of data). Only a reasonable and proportionate search is required (DUAA s.78, in force since Royal Assent and treated as effective from 2024-01-01). The statutory timing rules (DUAA s.76) apply to requests received from 2026-02-05.",
+      "breach_notification_hours": 72,
+      "breach_notes": "Controller notifies the ICO without undue delay and, where feasible, within 72 hours unless the breach is unlikely to result in a risk (UK GDPR Art. 33); individuals are told without undue delay when the risk is high (Art. 34). Processors tell the controller without undue delay. Public telecoms providers' PECR breach deadline moved from 24 to 72 hours under the DUAA.",
+      "dpo_mandatory_conditions": [
+        "public_authority",
+        "large_scale_monitoring",
+        "large_scale_special_category"
+      ],
+      "mandatory_disclosures": [
+        "Controller identity and contact details (and representative, if any)",
+        "DPO contact details, where appointed",
+        "Purposes and lawful basis for each processing purpose",
+        "Legitimate interests pursued, where relied on",
+        "Recipients or categories of recipients",
+        "Third-country transfers and the safeguard used, and how to get a copy",
+        "Retention period or the criteria used to set it",
+        "Data subject rights (access, rectification, erasure, restriction, objection, portability)",
+        "Right to withdraw consent at any time, where consent is the basis",
+        "Right to complain to a supervisory authority",
+        "Whether providing data is a statutory/contractual requirement and the consequences of not providing it",
+        "Existence of automated decision-making incl. profiling, the logic involved and its consequences",
+        "Categories and source of data not obtained from the data subject",
+        "How to complain to the controller (DPA 2018 s.164A)"
+      ],
+      "mandatory_ui_controls": [
+        "Consent mechanism before non-exempt cookies or device storage/access (PECR reg. 6)",
+        "Simple, free way to object to exempt analytics and functionality cookies (PECR Sch. A1 paras 5-6)",
+        "Way to withdraw consent that is as easy as giving it (UK GDPR Art. 7(3))",
+        "Data protection complaint route, e.g. an electronic complaint form (DPA 2018 s.164A, from 2026-06-19)"
+      ],
+      "sensitive_data_consent": "explicit-opt-in",
+      "sensitive_data_notes": "Same Art. 9 special categories as the EU GDPR; processing needs an Art. 9 condition plus, for several conditions, a DPA 2018 Schedule 1 condition and an appropriate policy document. Criminal-offence data need a Schedule 1 condition. Solely automated significant decisions based on special category data remain tightly restricted (Arts 22A-22D). DPIA for large-scale processing.",
+      "children_age_threshold": 13,
+      "children_notes": "UK GDPR Art. 8: parental consent below 13 for information society services offered directly to a child when consent is the basis. The Age Appropriate Design Code (Children's code) applies to online services likely to be accessed by under-18s, and since 2026-02-05 providers must take children's higher protection needs into account when designing such services (DUAA s.81).",
+      "max_penalty": "Up to GBP 17,500,000 or 4% of total annual worldwide turnover in the preceding financial year, whichever is higher (DPA 2018 s.157 'higher maximum amount'); standard maximum GBP 8,700,000 or 2%. Since 2026-02-05 PECR breaches are fined under the same DPA 2018 regime (previously capped at GBP 500,000). Not inflation-indexed.",
+      "consent": {
+        "profile": "gdpr_eprivacy",
+        "honor_gpc_signal": false,
+        "gpc_notes": "No duty to honour GPC. PECR Sch. A1 para 2 allows consent to be given through browser or app settings, but no universal opt-out signal is mandated.",
+        "tracking": {
+          "analytics": {
+            "opt_in_required": false,
+            "opt_out_link_required": true,
+            "notes": "Since 2026-02-05 (PECR Sch. A1 para 5) no consent is needed for storage/access whose sole purpose is the service provider's statistics to improve its own service, if users get clear information and a simple, free way to object, and the data are shared only to help improve that service. Third-party analytics that use the data for their own purposes still need consent. A parallel opt-out exemption covers appearance/functionality preferences (para 6)."
+          }
+        }
+      },
+      "transfer": {
+        "adequate": [
+          "@EEA",
+          "AD",
+          "AR",
+          "CH",
+          "FO",
+          "GG",
+          "GI",
+          "IL",
+          "IM",
+          "JE",
+          "KR",
+          "NZ",
+          "UY"
+        ],
+        "conditional": {
+          "US": {
+            "mechanism": "UK Extension to the EU-US Data Privacy Framework (UK-US data bridge)",
+            "note": "Only to US organisations certified under the DPF that have opted into the UK Extension; otherwise IDTA or UK Addendum plus a transfer risk assessment."
+          },
+          "CA": {
+            "mechanism": "UK adequacy regulations (partial)",
+            "note": "Only where the recipient is subject to PIPEDA (private-sector commercial activity)."
+          },
+          "JP": {
+            "mechanism": "UK adequacy regulations (partial)",
+            "note": "Only private-sector recipients that are personal information handling business operators under the APPI."
+          }
+        },
+        "mechanisms": [
+          "International Data Transfer Agreement (IDTA)",
+          "UK Addendum to the EU Standard Contractual Clauses (Decision 2021/914)",
+          "UK Binding Corporate Rules",
+          "Approved codes of conduct or certification",
+          "Exceptions (derogations) for specific situations"
+        ],
+        "restricted_risk": "medium",
+        "notes": "Since 2026-02-05 the DUAA replaced 'adequacy' with a 'data protection test': a transfer is allowed if protection in the destination is not materially lower than in the UK. The Secretary of State designates destinations by regulations ('data bridges'); EEA states and EU institutions remain covered. Exporters relying on safeguards must carry out a transfer risk assessment that is reasonable and proportionate. ICO list checked 2026-12-02: no new data bridges since Korea (2022) and the US Extension (2023). The EU renewed its UK adequacy decisions on 2025-12-19 until 2031-12-27."
+      },
+      "notes": "DUAA 2025 data protection changes are all in force: most on 2026-02-05 (SI 2026/82), the complaints duty on 2026-06-19 (acknowledge within 30 days). New: recognised legitimate interests (Annex 1: public-task disclosure requests, national security, emergencies, crime, safeguarding; no balancing test), wider room for solely automated decisions, charity soft opt-in, PECR fines at UK GDPR level. The regulator became the Information Commission on 2026-09-30."
+    }
+  ],
+  "open_questions": [
+    "EU.transfer.conditional.US: Court of Justice appeal C-703/25 P (Latombe) is pending; no hearing date, AG opinion or judgment found as of 2026-12-02. Recheck before relying on the DPF long term.",
+    "EU.notes: the April 2027 application date of the GDPR Procedural Regulation (EU) 2025/2518 comes from a law-firm source (Arthur Cox, 2 April 2027); the EUR-Lex text could not be loaded to confirm the exact day.",
+    "GB.max_penalty: the move of PECR fines to the DPA 2018 s.157 regime is confirmed by DUAA Sch. 13 (in force 2026-02-05), but which PECR breaches get the higher (GBP 17.5m/4%) versus standard (GBP 8.7m/2%) maximum was not visible in the extracted text; secondary sources say the higher maximum.",
+    "GB.regulator: the legal body has been the Information Commission since 2026-09-30; gov.uk did not say whether the 'ICO' name and ico.org.uk are kept (press reports say they are).",
+    "GB.transfer.adequate: the ICO adequacy list shows no new data bridges but has no last-updated date.",
+    "CH.transfer.adequate: list taken from the FOJ reproduction of Annex 1 DPO (table 'updated to 15 Sept 2024'); the fedlex consolidated text could not be loaded to rule out a 2025-2026 amendment.",
+    "CH.sensitive_data_consent: the FADP has no general consent requirement for sensitive data; express consent is needed only when consent is the justification relied on (e.g. disclosure to third parties, high-risk profiling). 'explicit-opt-in' is the conservative choice.",
+    "CH.dsar_notes: the duty to announce a delay within the 30 days comes from the DPO via secondary commentary; fedlex text could not be loaded.",
+    "CH.dpo_mandatory_conditions: the duty of federal bodies to appoint a data protection advisor (DPO) was not checked against fedlex.",
+    "CH.transfer.mechanisms: the FDPIC page lists the EU SCCs as recognised but did not detail the required Swiss adjustments."
+  ]
+}

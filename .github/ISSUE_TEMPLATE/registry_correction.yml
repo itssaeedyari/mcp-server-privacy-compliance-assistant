@@ -1,0 +1,39 @@
+name: Registry correction
+description: A deadline, threshold, penalty, adequacy decision or other legal value is wrong or out of date
+labels: [registry]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Corrections need an official source (legislation portal, official gazette or regulator). Describe the rule in your own words; do not paste long passages.
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: Jurisdiction code
+      placeholder: e.g. US-CA, BR, CN
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Field
+      placeholder: e.g. breach_notification_hours
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Current value and correct value
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL
+    validations:
+      required: true
+  - type: input
+    id: effective
+    attributes:
+      label: Date the change takes effect
+      placeholder: YYYY-MM-DD

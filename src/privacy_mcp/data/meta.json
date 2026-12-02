@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2026-12-02",
+  "baseline": "EU",
+  "groups": {
+    "EU": ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU",
+           "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE"],
+    "EEA": ["@EU", "IS", "LI", "NO"],
+    "US_COUNTRIES_OF_CONCERN": ["CN", "HK", "MO", "CU", "IR", "KP", "RU", "VE"]
+  },
+  "fragmented": {
+    "US": {
+      "federal": "US-FEDERAL",
+      "message": "The United States has no comprehensive federal privacy law: obligations depend on the state. Pass a state code such as US-CA for its consumer privacy law. US-FEDERAL holds the federal sectoral rules (HIPAA, COPPA, GLBA, FTC Act) that apply in every state."
+    }
+  },
+  "consent_profiles": {
+    "gdpr_eprivacy": {
+      "description": "GDPR lawful basis plus ePrivacy prior consent for non-essential storage of or access to information on a device.",
+      "tracking": {
+        "essential": {"opt_in_required": false, "opt_out_link_required": false,
+                      "notes": "Strictly necessary storage or access (session, security, load balancing, remembering the consent choice) needs no consent. Explain it in the cookie notice."},
+        "analytics": {"opt_in_required": true, "opt_out_link_required": false,
+                      "notes": "Analytics cookies and similar device access need prior consent. Some authorities exempt tightly limited first-party audience measurement."},
+        "advertising": {"opt_in_required": true, "opt_out_link_required": false,
+                        "notes": "Targeted advertising, cross-site tracking and sharing data with ad partners need prior consent that is freely given, specific, informed and unambiguous."},
+        "ai_training": {"opt_in_required": false, "opt_out_link_required": true,
+                        "notes": "Needs a lawful basis: legitimate interests (documented balancing test, transparency and an easy, unconditional way to object) or consent. Special category data needs explicit consent or another Art. 9 condition. Data read from a device still needs ePrivacy consent."}
+      },
+      "banner_elements": [
+        "Accept and reject options with equal prominence on the first layer",
+        "Separate choice for each purpose (analytics, advertising, personalisation)",
+        "No pre-ticked boxes and no consent by scrolling or continued browsing",
+        "Names of the third parties or vendors that receive data",
+        "Link to the privacy and cookie notice",
+        "Withdrawing consent as easy as giving it (a persistent settings link)",
+        "A record of each consent kept as proof"
+      ]
+    },
+    "opt_in_consent": {
+      "description": "Consent-based regime: consent (or another basis the law lists) before non-essential processing.",
+      "tracking": {
+        "essential": {"opt_in_required": false, "opt_out_link_required": false,
+                      "notes": "Processing strictly needed to provide the service needs no consent. Explain it in the privacy notice."},
+        "analytics": {"opt_in_required": true, "opt_out_link_required": false,
+                      "notes": "Ask for consent before collecting analytics data that identifies or tracks a person, unless another lawful basis clearly applies."},
+        "advertising": {"opt_in_required": true, "opt_out_link_required": false,
+                        "notes": "Ask for consent before tracking for advertising or sharing data with ad partners."},
+        "ai_training": {"opt_in_required": true, "opt_out_link_required": false,
+                        "notes": "Get specific consent, or rely on another basis the law allows, before using personal data to train AI models."}
+      },
+      "banner_elements": [
+        "Ask before non-essential tracking starts",
+        "State each purpose and who receives the data",
+        "Let people refuse without losing access to the core service",
+        "Link to the privacy notice",
+        "An easy way to withdraw consent later"
+      ]
+    },
+    "us_state_opt_out": {
+      "description": "US state consumer privacy model: notice at collection and opt-out rights for sale, targeted advertising and profiling.",
+      "tracking": {
+        "essential": {"opt_in_required": false, "opt_out_link_required": false,
+                      "notes": "No consent needed. Describe it in the privacy notice."},
+        "analytics": {"opt_in_required": false, "opt_out_link_required": false,
+                      "notes": "First-party analytics needs no consent or opt-out link. Sharing the data with third parties for their own purposes can make it a sale or targeted advertising, which then needs the opt-out."},
+        "advertising": {"opt_in_required": false, "opt_out_link_required": true,
+                        "notes": "Stop targeted advertising and the sale of personal data when a person opts out, and give a clear opt-out link."},
+        "ai_training": {"opt_in_required": false, "opt_out_link_required": false,
+                        "notes": "Disclose it in the privacy notice. Sensitive data needs consent where the state requires opt-in, and handing data to a third party for its own training can be a sale."}
+      },
+      "banner_elements": [
+        "Notice at collection: the categories collected and why",
+        "A clear opt-out link for sale and targeted advertising",
+        "Link to the privacy policy",
+        "Treat a universal opt-out signal as an opt-out where the state requires it"
+      ]
+    },
+    "notice_opt_out": {
+      "description": "Notice-based regime: tell people what happens to their data; offer opt-outs for direct marketing.",
+      "tracking": {
+        "essential": {"opt_in_required": false, "opt_out_link_required": false,
+                      "notes": "No consent needed. Describe it in the privacy notice."},
+        "analytics": {"opt_in_required": false, "opt_out_link_required": false,
+                      "notes": "Describe it in the privacy notice."},
+        "advertising": {"opt_in_required": false, "opt_out_link_required": true,
+                        "notes": "Direct marketing and ad targeting need an easy way to opt out."},
+        "ai_training": {"opt_in_required": false, "opt_out_link_required": false,
+                        "notes": "Describe it in the privacy notice. Sensitive data may need consent."}
+      },
+      "banner_elements": [
+        "A privacy notice that explains collection, purposes and disclosures",
+        "An easy opt-out from direct marketing"
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "privacy": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-privacy-compliance-assistant"
+      ]
+    }
+  }
+}

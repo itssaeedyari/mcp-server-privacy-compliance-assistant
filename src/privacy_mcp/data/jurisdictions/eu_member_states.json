@@ -1,0 +1,694 @@
+{
+  "jurisdictions": [
+    {
+      "code": "AT",
+      "name": "Austria",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Datenschutzgesetz (DSG)",
+      "effective_date": "2018-05-25",
+      "source_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597",
+      "sources": [
+        "https://www.ris.bka.gv.at/eli/bgbl/i/1999/165/A2P4/NOR40113702",
+        "https://dsb.gv.at/ueber-die-datenschutzbehoerde/teens-kids",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Datenschutzbehörde (DSB)",
+      "regulator_url": "https://www.dsb.gv.at/",
+      "children_age_threshold": 14,
+      "children_notes": "DSG §4(4): children aged 14+ can consent to information society services themselves; below 14 a parent or guardian must give or approve consent. The DSB links the threshold to the civil-law split between younger and older minors."
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Law of 30 July 2018 on the protection of natural persons with regard to the processing of personal data",
+      "effective_date": "2018-09-05",
+      "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel",
+      "sources": [
+        "https://www.ejustice.just.fgov.be/eli/loi/2018/07/30/2018040581/justel",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Autorité de protection des données / Gegevensbeschermingsautoriteit (APD/GBA)",
+      "regulator_url": "https://www.autoriteprotectiondonnees.be/",
+      "children_age_threshold": 13,
+      "children_notes": "Art. 7 of the 2018 Law: consent-based processing for information society services offered directly to children is lawful from 13; under 13 the legal representative must consent."
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Personal Data Protection Act (ZZLD)",
+      "effective_date": "2019-03-02",
+      "source_url": "https://pernik-adms.justice.bg/upload/35731/ZZLD.pdf",
+      "sources": [
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://pernik-adms.justice.bg/upload/35731/ZZLD.pdf"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Commission for Personal Data Protection (CPDP)",
+      "regulator_url": "https://www.cpdp.bg/",
+      "children_age_threshold": 14,
+      "children_notes": "ZZLD Art. 25c (added by the 2019 GDPR-alignment amendments): children aged 14+ may consent to information society services; below 14 a parent or guardian must consent. Not re-verified against the official text (see open_questions)."
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Law 125(I)/2018",
+      "effective_date": "2018-07-31",
+      "source_url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/AA10F5D22FF2D69BC22584A9004496E8/$file/%CE%9D%CF%8C%CE%BC%CE%BF%CF%82%20125(%CE%99)_2018.pdf",
+      "sources": [
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/cyprus"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Office of the Commissioner for Personal Data Protection (Cyprus DPA)",
+      "regulator_url": "https://www.gov.cy/dataprotection/",
+      "children_age_threshold": 14,
+      "children_notes": "Section 8 of Law 125(I)/2018: children aged 14+ may consent to information society services; below 14 the holder(s) of parental responsibility must consent (both parents where care is shared)."
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Act No. 110/2019 Coll. on Personal Data Processing",
+      "effective_date": "2019-04-24",
+      "source_url": "https://e-sbirka.gov.cz/sb/2019/110",
+      "sources": [
+        "https://uoou.gov.cz/pravni-ramec/ochrana-osobnich-udaju",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/czech-republic"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Office for Personal Data Protection (ÚOOÚ)",
+      "regulator_url": "https://uoou.gov.cz/",
+      "children_age_threshold": 15,
+      "children_notes": "Act 110/2019 §7: children aged 15+ may consent to information society services; below 15 a parent must consent or approve."
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Bundesdatenschutzgesetz (BDSG)",
+      "effective_date": "2018-05-25",
+      "source_url": "https://www.gesetze-im-internet.de/bdsg_2018/",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bdsg_2018/BJNR209710017.html",
+        "https://www.gesetze-im-internet.de/bdsg_2018/__38.html",
+        "https://www.gesetze-im-internet.de/ttdsg/__25.html",
+        "https://www.gesetze-im-internet.de/einwv/BJNR0200B0025.html",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://www.bfdi.bund.de/EN/Service/Anschriften/Laender/Laender-node.html",
+        "https://www.dr-datenschutz.de/faellt-die-pflicht-zum-datenschutzbeauftragten-bis-ende-2026/"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Federal Commissioner for Data Protection and Freedom of Information (BfDI) and the Länder data protection authorities",
+      "regulator_url": "https://www.bfdi.bund.de/",
+      "children_age_threshold": 16,
+      "children_notes": "Germany made no Art. 8 derogation, so the GDPR default of 16 applies. BDSG §37a (scoring) bars probability scores about minors.",
+      "dpo_mandatory_conditions": [
+        "public_authority",
+        "large_scale_monitoring",
+        "large_scale_special_category",
+        "20_plus_persons_regularly_processing_personal_data_automatically",
+        "processing_requiring_dpia",
+        "commercial_processing_for_transfer_or_market_research"
+      ],
+      "max_penalty": "GDPR Art. 83 applies: up to EUR 20,000,000 or 4% of worldwide annual turnover (lower tier EUR 10,000,000 or 2%), whichever is higher; no inflation indexation. No fines on federal public bodies (BDSG §43(3)); separate BDSG administrative offences (§43(1), consumer-credit information duties) up to EUR 50,000.",
+      "notes": "Private-sector supervision lies with the Länder DPAs (BDSG §40); BfDI supervises federal public bodies. Cookies and device access: TDDDG §25 (consent, same model as ePrivacy); the EinwV of 6 Feb 2025 sets up recognised consent-management services. BDSG §26 covers employee data; §37a restricts scoring (no special-category, name, age, sex, social-media or address data; no minors). A Dec 2025 federal-state pledge to repeal the §38(1) DPO triggers by end-2026 was not enacted as of 2026-12-02."
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Databeskyttelsesloven (Danish Data Protection Act)",
+      "effective_date": "2018-05-25",
+      "source_url": "https://www.retsinformation.dk/eli/lta/2018/502",
+      "sources": [
+        "https://www.datatilsynet.dk/Media/638501550348383386/Brev%20til%20b%C3%B8rns%20vilk%C3%A5r.pdf",
+        "https://www.ft.dk/samling/20231/lovforslag/l79a/index.htm",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/denmark",
+        "https://plesner.com/en/news/new-draft-bill-social-media-age-limits-denmark",
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Danish Data Protection Agency (Datatilsynet)",
+      "regulator_url": "https://www.datatilsynet.dk/",
+      "children_age_threshold": 15,
+      "children_notes": "§6(2) was raised from 13 to 15 by an amendment (bill L 79 A, adopted Dec 2023) effective 1 January 2024; consents given earlier by 13-14 year olds stay valid until renewed. Datatilsynet confirmed 15 in May 2024. Separately, a draft bill (consultation Sept-Oct 2026, planned start 1 July 2027) would bar under-15s from certain social media with no parental-consent exception; it does not change the Art. 8 age.",
+      "max_penalty": "GDPR maximum amounts (up to EUR 20,000,000 or 4% of worldwide annual turnover), but imposed by the national courts: this legal system has no administrative fines, so the authority initiates proceedings and a court sets the fine (GDPR Art. 83(9), Recital 151)."
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Isikuandmete kaitse seadus (IKS, Personal Data Protection Act)",
+      "effective_date": "2019-01-15",
+      "source_url": "https://www.riigiteataja.ee/akt/106032026010",
+      "sources": [
+        "https://www.riigiteataja.ee/akt/106032026010",
+        "https://www.aki.ee/isikuandmed/kkk/haridus-ja-lapsed",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Estonian Data Protection Inspectorate (Andmekaitse Inspektsioon, AKI)",
+      "regulator_url": "https://www.aki.ee/",
+      "children_age_threshold": 13,
+      "children_notes": "IKS §8: children aged 13+ may consent to information society services; below 13 the legal representative must consent. AKI applies this to social media sign-up.",
+      "max_penalty": "GDPR maximum amounts (up to EUR 20,000,000 or 4% of worldwide annual turnover), but imposed by the national courts: this legal system has no administrative fines, so the authority initiates proceedings and a court sets the fine (GDPR Art. 83(9), Recital 151)."
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & LOPDGDD (Ley Orgánica 3/2018)",
+      "effective_date": "2018-12-07",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
+      "sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
+        "https://www.congreso.es/es/proyectos-de-ley?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=121%2F000052",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Agencia Española de Protección de Datos (AEPD)",
+      "regulator_url": "https://www.aepd.es/",
+      "children_age_threshold": 14,
+      "children_notes": "LOPDGDD Art. 7: minors may consent from 14; below 14 parental or guardian consent is needed. The 2025 bill on protecting minors in digital environments (121/000052) would have raised this to 16, but it lapsed (caducado) when the Cortes were dissolved; the Congreso record closed it on 4 Nov 2026. The age stays 14.",
+      "dpo_mandatory_conditions": [
+        "public_authority",
+        "large_scale_monitoring",
+        "large_scale_special_category",
+        "professional_associations",
+        "schools_and_universities",
+        "electronic_communications_operators_large_scale",
+        "information_society_services_large_scale_profiling",
+        "credit_institutions",
+        "financial_credit_establishments",
+        "insurers_and_reinsurers",
+        "investment_firms",
+        "electricity_and_gas_distributors_and_suppliers",
+        "solvency_or_fraud_prevention_files",
+        "advertising_and_market_research_with_profiling",
+        "healthcare_centres_keeping_patient_records",
+        "commercial_reports_on_individuals",
+        "online_gambling_operators",
+        "private_security_companies",
+        "sports_federations_processing_minors_data"
+      ],
+      "notes": "LOPDGDD Art. 34: DPO appointments and removals must be notified to the AEPD (or the competent regional authority) within 10 days. LOPDGDD also presumes lawful the processing of business contact data (Art. 19) and data in corporate transactions (Art. 21), and caps video-surveillance retention at one month (Art. 22)."
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Tietosuojalaki (Data Protection Act 1050/2018)",
+      "effective_date": "2019-01-01",
+      "source_url": "https://www.finlex.fi/fi/lainsaadanto/2018/1050",
+      "sources": [
+        "https://www.finlex.fi/fi/lainsaadanto/2018/1050",
+        "https://tietosuoja.fi/en/legislation",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/finland"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Office of the Data Protection Ombudsman (Tietosuojavaltuutetun toimisto)",
+      "regulator_url": "https://tietosuoja.fi/en/",
+      "children_age_threshold": 13,
+      "children_notes": "Data Protection Act §5: children aged 13+ may consent to information society services offered directly to them; below 13 a guardian must consent."
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Loi Informatique et Libertés (Loi n° 78-17 of 6 January 1978, as amended in 2018)",
+      "effective_date": "2018-06-21",
+      "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000886460",
+      "sources": [
+        "https://www.cnil.fr/fr/la-loi-informatique-et-libertes",
+        "https://www.cnil.fr/en/sheet-ndeg16-use-analytics-your-websites-and-applications",
+        "https://www.cnil.fr/fr/cookies-solutions-pour-les-outils-de-mesure-daudience",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/france",
+        "https://www.touteleurope.eu/societe/les-deputes-et-senateurs-francais-approuvent-l-interdiction-de-l-acces-aux-reseaux-sociaux-pour-les-moins-de-15-ans-une-premiere-en-europe/"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Commission Nationale de l'Informatique et des Libertés (CNIL)",
+      "regulator_url": "https://www.cnil.fr/",
+      "children_age_threshold": 15,
+      "children_notes": "Art. 45: a minor can consent alone from 15. Below 15, consent-based processing needs joint consent of the child and the holder(s) of parental authority, and the information must be written so the child can understand it. The 2023 'majorité numérique' Act (social networks, under 15) is not in force pending EU clearance; a 2026 under-15 social media ban was adopted but reportedly struck down by the Conseil constitutionnel. Neither changes Art. 45.",
+      "consent": {
+        "profile": "gdpr_eprivacy",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "analytics": {
+            "opt_in_required": false,
+            "opt_out_link_required": true,
+            "notes": "CNIL exempts audience-measurement trackers from consent when used only for the publisher's own audience measurement, producing anonymous statistics, not combined with other processing, not passed to third parties and not tracking across sites. Users must be informed and able to object; CNIL also asks for IP truncation and a 13-month tracker lifetime. Other analytics need opt-in (Art. 82 LIL)."
+          }
+        }
+      },
+      "notes": "Cookies and other device access are governed by Art. 82 of the Loi Informatique et Libertés, enforced by the CNIL through its cookie guidelines and recommendation. Many commercial analytics tools fall outside the audience-measurement exemption unless configured and contractually barred from reusing the data."
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Law 4624/2019",
+      "effective_date": "2019-08-29",
+      "source_url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf",
+      "sources": [
+        "https://www.dpa.gr/el/enimerwtiko/nomothesia/proswpikon_dedomenon",
+        "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2019/20190100137.pdf",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/greece",
+        "https://www.aljazeera.com/news/2026/10/23/greece-joins-push-to-ban-social-media-for-minors"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Hellenic Data Protection Authority (HDPA)",
+      "regulator_url": "https://www.dpa.gr/",
+      "children_age_threshold": 15,
+      "children_notes": "Art. 21 of Law 4624/2019: minors aged 15+ may consent to information society services; below 15 the legal representative must consent. Separately, Parliament passed a ban on social media use by under-15s in October 2026, reported to apply from 1 January 2027; it does not amend Art. 21."
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Act on the Implementation of the GDPR (Zakon o provedbi Opće uredbe o zaštiti podataka, NN 42/2018)",
+      "effective_date": "2018-05-25",
+      "source_url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2018_05_42_805.html",
+      "sources": [
+        "https://narodne-novine.nn.hr/clanci/sluzbeni/2018_05_42_805.html",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Croatian Personal Data Protection Agency (AZOP)",
+      "regulator_url": "https://azop.hr/",
+      "children_age_threshold": 16,
+      "children_notes": "Art. 19: Croatia kept 16. The rule applies to children resident in Croatia, and breaches are treated as GDPR Art. 8 infringements fined under Art. 83.",
+      "notes": "Art. 20 bans processing genetic data to estimate disease likelihood or other health aspects when concluding or performing life-insurance contracts (including survival clauses); the data subject's consent cannot lift the ban. It covers contracts concluded in Croatia with controllers established in or serving Croatia."
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Infotv. (Act CXII of 2011 on informational self-determination and freedom of information)",
+      "effective_date": "2018-07-26",
+      "source_url": "https://njt.jog.gov.hu/jogszabaly/2011-112-00-00",
+      "sources": [
+        "https://njt.jog.gov.hu/jogszabaly/2011-112-00-00",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/hungary"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Hungarian National Authority for Data Protection and Freedom of Information (NAIH)",
+      "regulator_url": "https://www.naih.hu/",
+      "children_age_threshold": 16,
+      "children_notes": "Hungary made no Art. 8 derogation, so 16 applies. Act XLIX of 2024 (minors' access to pornographic content, parental controls) does not change the consent age."
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Data Protection Act 2018",
+      "effective_date": "2018-05-25",
+      "source_url": "https://www.irishstatutebook.ie/eli/2018/act/7/enacted/en/html",
+      "sources": [
+        "https://www.irishstatutebook.ie/eli/2018/act/7/section/31/enacted/en/html",
+        "https://www.irishstatutebook.ie/eli/2018/act/7/section/141/enacted/en/html",
+        "https://www.irishstatutebook.ie/eli/2018/act/7/section/30/enacted/en/html",
+        "https://www.irishstatutebook.ie/eli/2018/si/174/made/en/print",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/ireland"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Data Protection Commission (DPC)",
+      "regulator_url": "https://www.dataprotection.ie/",
+      "children_age_threshold": 16,
+      "children_notes": "DPA 2018 s.31 sets 16 and excludes preventive or counselling services from 'information society services'. s.30 would make profiling, micro-targeting or direct marketing of children's data an offence for companies, but it was left out of the 2018 commencement order (S.I. 174/2018).",
+      "max_penalty": "GDPR Art. 83 applies: up to EUR 20,000,000 or 4% of worldwide annual turnover (lower tier EUR 10,000,000 or 2%), whichever is higher; no inflation indexation. Fines on public authorities or bodies that do not act as undertakings are capped at EUR 1,000,000 (DPA 2018 s.141(4))."
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Codice in materia di protezione dei dati personali (D.Lgs. 196/2003 as amended by D.Lgs. 101/2018)",
+      "effective_date": "2018-09-19",
+      "source_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196",
+      "sources": [
+        "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2018-08-10;101",
+        "https://www.normattiva.it/eli/id/2025/09/25/25G00143/ORIGINAL",
+        "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9677876",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/italy"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Garante per la protezione dei dati personali (Garante)",
+      "regulator_url": "https://www.garanteprivacy.it/",
+      "children_age_threshold": 14,
+      "children_notes": "Codice Art. 2-quinquies: minors aged 14+ may consent to information society services and must get notices in clear, child-friendly language; below 14 parental consent is needed. Law 132/2025 (AI law, in force 10 Oct 2025) also requires parental consent for under-14s to use AI systems. Senate bills to raise the age to 15 or 16 are pending.",
+      "consent": {
+        "profile": "gdpr_eprivacy",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "analytics": {
+            "opt_in_required": false,
+            "opt_out_link_required": false,
+            "notes": "Garante cookie guidelines (10 June 2021): analytics cookies count as technical (notice only) if used solely for aggregate statistics on a single site or app, with at least the last IP octet masked for third-party tools and no combining or onward sharing by the provider. Otherwise consent is required."
+          }
+        }
+      }
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Law on Legal Protection of Personal Data (ADTAĮ)",
+      "effective_date": "2018-07-16",
+      "source_url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.5368B592234C/asr",
+      "sources": [
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/lithuania"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "State Data Protection Inspectorate (VDAI)",
+      "regulator_url": "https://vdai.lrv.lt/",
+      "children_age_threshold": 14,
+      "children_notes": "The Law on Legal Protection of Personal Data sets 14 for consent to information society services offered directly to children; below 14 parental consent is needed."
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Law of 1 August 2018 on the organisation of the CNPD and the general data protection framework",
+      "effective_date": "2018-08-20",
+      "source_url": "https://legilux.public.lu/eli/etat/leg/loi/2018/08/01/a686/jo",
+      "sources": [
+        "https://cnpd.public.lu/fr/legislation.html",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/luxembourg"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Commission nationale pour la protection des données (CNPD)",
+      "regulator_url": "https://cnpd.public.lu/",
+      "children_age_threshold": 16,
+      "children_notes": "Luxembourg made no Art. 8 derogation, so 16 applies. CNPD guidance also expects parental consent for e-mail or SMS direct marketing to under-16s (ePrivacy Law of 30 May 2005)."
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Personal Data Processing Law (Fizisko personu datu apstrādes likums)",
+      "effective_date": "2018-07-05",
+      "source_url": "https://likumi.lv/ta/id/300099-fizisko-personu-datu-apstrades-likums",
+      "sources": [
+        "https://likumi.lv/ta/en/en/id/300099-personal-data-processing-law",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Data State Inspectorate (Datu valsts inspekcija, DVI)",
+      "regulator_url": "https://www.dvi.gov.lv/",
+      "children_age_threshold": 13,
+      "children_notes": "Section 33: children aged 13+ may consent to information society services; below 13 a parent or legal guardian must consent."
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Data Protection Act (Cap. 586)",
+      "effective_date": "2018-05-28",
+      "source_url": "https://legislation.mt/eli/cap/586/eng",
+      "sources": [
+        "https://idpc.org.mt/our-office/legislation/",
+        "https://legislation.mt/eli/sl/586.11/eng",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Office of the Information and Data Protection Commissioner (IDPC)",
+      "regulator_url": "https://idpc.org.mt/",
+      "children_age_threshold": 13,
+      "children_notes": "S.L. 586.11 (Legal Notice 179 of 2018): processing a child's data for information society services is lawful without parental consent where the child is 13."
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Uitvoeringswet AVG (UAVG)",
+      "effective_date": "2018-05-25",
+      "source_url": "https://zoek.officielebekendmakingen.nl/stb-2018-144.html",
+      "sources": [
+        "https://zoek.officielebekendmakingen.nl/stb-2018-144.html",
+        "https://zoek.officielebekendmakingen.nl/stb-2018-145.html",
+        "https://www.acm.nl/nl/verkoop-aan-consumenten/reclame-en-verleiden/online-beinvloeden/cookies-plaatsen",
+        "https://www.autoriteitpersoonsgegevens.nl/en/themes/internet-and-smart-devices/cookies",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/netherlands"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Autoriteit Persoonsgegevens (AP)",
+      "regulator_url": "https://autoriteitpersoonsgegevens.nl/",
+      "children_age_threshold": 16,
+      "children_notes": "UAVG Art. 5: below 16 the legal representative's consent replaces the child's (Art. 8 GDPR age kept at 16).",
+      "consent": {
+        "profile": "gdpr_eprivacy",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "analytics": {
+            "opt_in_required": false,
+            "opt_out_link_required": true,
+            "notes": "Telecommunicatiewet Art. 11.7a exempts analytics cookies with little or no privacy impact from consent. Visitors must still be told, and the AP expects an easy way to object (legitimate interest basis). Analytics combined with advertising or shared for ad use needs consent."
+          }
+        }
+      },
+      "notes": "UAVG Art. 46: a legally prescribed ID number such as the BSN may be used only to carry out the law that prescribes it or for purposes set by law. The cookie rule (Telecommunicatiewet 11.7a) is enforced by ACM; the AP supervises the GDPR side."
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Act of 10 May 2018 on the Protection of Personal Data",
+      "effective_date": "2018-05-25",
+      "source_url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180001000",
+      "sources": [
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/poland"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Personal Data Protection Office (Urząd Ochrony Danych Osobowych, UODO)",
+      "regulator_url": "https://uodo.gov.pl/",
+      "children_age_threshold": 16,
+      "children_notes": "Poland made no Art. 8 derogation, so 16 applies. Government work on age verification and minors' online safety (2024-2025) has not changed the consent age."
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Lei n.º 58/2019",
+      "effective_date": "2019-08-09",
+      "source_url": "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+      "sources": [
+        "https://www.pgdlisboa.pt/leis/lei_mostra_estrutura.php?tabela=leis&artigo_id=3118A0002&nid=3118&nversao=&tabela=leis&so_miolo=",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/portugal",
+        "https://www.apdc.pt/noticias/atualidade-nacional/parlamento-aprova-limite-de-16-anos-para-acesso-autonomo-as-redes-sociais"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Comissão Nacional de Proteção de Dados (CNPD)",
+      "regulator_url": "https://www.cnpd.pt/",
+      "children_age_threshold": 13,
+      "children_notes": "Lei 58/2019 Art. 16: children aged 13+ may consent to information society services; below 13 legal representatives must consent, preferably via secure authentication. Bill 398/XVII (autonomous social media access only from 16, verified parental consent for 13-15) passed its general vote in Feb 2026; final adoption not confirmed."
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Law No. 190/2018",
+      "effective_date": "2018-07-31",
+      "source_url": "https://www.dataprotection.ro/servlet/ViewDocument?id=1520",
+      "sources": [
+        "https://www.dataprotection.ro/?page=legislatie_primara&lang=ro",
+        "https://www.dataprotection.ro/servlet/ViewDocument?id=1520",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en",
+        "https://childreninthedigitalworld.twobirds.com/home/romania",
+        "https://hotnews.ro/legea-majoratului-online-adoptata-de-senat-conturile-personale-pentru-minorii-sub-16-ani-vor-fi-posibile-doar-cu-acordul-parintilor-2080707"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "National Supervisory Authority for Personal Data Processing (ANSPDCP)",
+      "regulator_url": "https://www.dataprotection.ro/",
+      "children_age_threshold": 16,
+      "children_notes": "Law 190/2018 sets no Art. 8 age, so 16 applies. A 'digital majority' bill (PL-x 356/2025: verifiable parental consent for under-16 accounts, no targeted ads to children) passed the Senate in Oct 2025; final adoption not confirmed.",
+      "dpo_mandatory_conditions": [
+        "public_authority",
+        "large_scale_monitoring",
+        "large_scale_special_category",
+        "national_id_number_processed_on_legitimate_interests"
+      ],
+      "max_penalty": "GDPR Art. 83 applies: up to EUR 20,000,000 or 4% of worldwide annual turnover (lower tier EUR 10,000,000 or 2%), whichever is higher; no inflation indexation. Public authorities/bodies first receive a warning with a remediation plan; if they do not remedy, fines of RON 10,000-100,000 or RON 10,000-200,000 depending on the breach (Law 190/2018 Arts. 13-14).",
+      "notes": "Law 190/2018: processing a national ID number on legitimate interests requires safeguards including a DPO (Art. 4). Genetic, biometric or health data may feed automated decisions or profiling only with explicit consent or an express legal basis (Art. 3). Workplace electronic or video monitoring on legitimate interests is allowed only under strict conditions (Art. 5)."
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Dataskyddslagen (SFS 2018:218)",
+      "effective_date": "2018-05-25",
+      "source_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2018218-med-kompletterande-bestammelser_sfs-2018-218/",
+      "sources": [
+        "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2018218-med-kompletterande-bestammelser_sfs-2018-218/",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Integritetsskyddsmyndigheten (IMY)",
+      "regulator_url": "https://www.imy.se/",
+      "children_age_threshold": 13,
+      "children_notes": "Dataskyddslagen ch. 2 §4: children aged 13+ may consent to information society services; below 13 the holder of parental responsibility must give or approve consent."
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & ZVOP-2 (Zakon o varstvu osebnih podatkov)",
+      "effective_date": "2023-01-26",
+      "source_url": "https://pisrs.si/pregledPredpisa?id=ZAKO7959",
+      "sources": [
+        "https://pisrs.si/Pis.web/pregledPredpisa?id=ZAKO7959",
+        "https://www.uradni-list.si/novice/pogled/zvop-2-je-zacel-veljati-26--januarja-2023---kaksne-pomembne-novosti-prinasa",
+        "https://www.ip-rs.si/varstvo-osebnih-podatkov/klju%C4%8Dna-podro%C4%8Dja-uredbe/privolitev",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Information Commissioner of the Republic of Slovenia (Informacijski pooblaščenec, IP)",
+      "regulator_url": "https://www.ip-rs.si/",
+      "children_age_threshold": 15,
+      "children_notes": "ZVOP-2 Art. 8 (since 26 Jan 2023; 16 applied before): children aged 15+ may consent to information society services; below 15 a parent or guardian must give or approve consent (for free services also a foster carer or institution). A higher minimum age in the provider's terms prevails."
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "region": "Europe",
+      "phase": 1,
+      "status": "in_force",
+      "inherits": "EU",
+      "framework": "GDPR & Act No. 18/2018 Coll. on Personal Data Protection",
+      "effective_date": "2018-05-25",
+      "source_url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/",
+      "sources": [
+        "https://static.slov-lex.sk/static/SK/ZZ/2018/18/20220330.html",
+        "https://dataprotection.gov.sk/sk/legislativa-metodiky/legislativa-judikatura/narodna-legislativa/",
+        "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Office for Personal Data Protection of the Slovak Republic (ÚOOÚ SR)",
+      "regulator_url": "https://dataprotection.gov.sk/",
+      "children_age_threshold": 16,
+      "children_notes": "Act 18/2018 §15(1): consent-based processing for information society services is lawful from 16; below 16 a legal representative must give or approve consent, and the controller must make reasonable efforts to verify this."
+    }
+  ],
+  "open_questions": [
+    "AT.effective_date: RIS blocked automated access; 2018-05-25 (DSG as amended by the Datenschutz-Anpassungsgesetz 2018) not re-checked today.",
+    "BG.children_age_threshold: official sources (cpdp.bg, State Gazette) unreachable (TLS failures) and the web-search budget ran out; 14 (ZZLD Art. 25c) is not re-verified.",
+    "BG.effective_date: 2019-03-02 (entry into force of the 2019 GDPR-alignment amendments) not verified.",
+    "BG.source_url: only a court-hosted PDF copy of the ZZLD was reachable and its version could not be read; replace with the official State Gazette or parliament URL.",
+    "CY.effective_date: 2018-07-31 (Gazette publication of Law 125(I)/2018) not verified against the Gazette.",
+    "CY.source_url: government-hosted (Ministry of Finance) copy seen in search results but it did not load; no official legislation portal reached.",
+    "CZ.effective_date: e-Sbírka renders only with JavaScript; 2019-04-24 not verified.",
+    "DK.effective_date: Retsinformation renders only with JavaScript; 2018-05-25 not verified.",
+    "DK.children_notes: the Act number of the 2024 amendment (reported as Act no. 1783 of 28 Dec 2023) is from a search summary of the Folketinget page, which blocked direct access; the age of 15 itself is confirmed by Datatilsynet's May 2024 letter.",
+    "EE.effective_date: Riigi Teataja renders only with JavaScript; 2019-01-15 not verified.",
+    "FI.effective_date: Finlex renders only with JavaScript; 2019-01-01 not verified.",
+    "FR.effective_date: Legifrance blocked automated access; 2018-06-21 is the publication of Loi n° 2018-493. The rewritten LIL text (Ordonnance 2018-1125) applies from 2019-06-01. Confirm which date the registry wants.",
+    "FR.children_notes: the July 2026 under-15 social media law and its partial censure by the Conseil constitutionnel (14 Aug 2026) come from press sources only.",
+    "GR.children_notes: the October 2026 under-15 social media law (effective 2027-01-01) comes from press reports; the gazette citation was not checked.",
+    "IE.children_notes: whether DPA 2018 s.30 was commenced after 2018 was not verified (it was excluded from S.I. 174/2018).",
+    "LT.effective_date: e-TAR and VDAI blocked automated access; 2018-07-16 not verified.",
+    "LT.source_url: e-TAR page could not be loaded to confirm it is the current ADTAĮ text.",
+    "LU.effective_date: Legilux renders only with JavaScript; 2018-08-20 (Mémorial A 686) not verified.",
+    "PL.effective_date: ISAP and UODO unreachable (bot protection/TLS); 2018-05-25 not verified, nor is the source_url content.",
+    "PT.children_notes: final vote on bill 398/XVII not confirmed.",
+    "RO.effective_date: the law enters into force 5 days after Monitorul Oficial publication (verified); the publication date (26 July 2018) was not verified because legislatie.just.ro was unreachable. source_url is the ANSPDCP-hosted copy.",
+    "RO.children_notes: final status of the digital-majority bill PL-x 356/2025 in the Chamber of Deputies not confirmed.",
+    "DE.notes: the Dec 2025 pledge to repeal BDSG §38(1) comes from secondary sources (the Modernisierungsagenda text was not read); §38 is confirmed unchanged in the current BDSG text.",
+    "GENERAL: the shared web-search budget ran out mid-task, so the remaining checks used direct page fetches only."
+  ]
+}
