@@ -7,6 +7,7 @@
 [![License](https://img.shields.io/github/license/itssaeedyari/mcp-server-privacy-compliance-assistant)](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/blob/main/LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Status](https://img.shields.io/badge/status-experimental-yellow)
+[![Glama MCP server](https://glama.ai/mcp/servers/itssaeedyari/mcp-server-privacy-compliance-assistant/badges/score.svg)](https://glama.ai/mcp/servers/itssaeedyari/mcp-server-privacy-compliance-assistant)
 
 An **independent, community-maintained open-source [MCP](https://modelcontextprotocol.io) server** that gives your AI assistant the data privacy rules of 70 jurisdictions. It answers by where people live and where their data goes: what a law requires, what a consent banner must do, whether a cross-border transfer is allowed and how, and what the strictest common bar is when you launch in several places at once. It doesn't assume GDPR everywhere. Each answer comes from the regional law that applies: EU GDPR and each member state, UK GDPR, Swiss FADP, CCPA/CPRA and the other US state laws, PIPEDA and Quebec Law 25, LGPD, PIPL, DPDP, APPI, PIPA, PDPA, the Australian Privacy Act, POPIA, UAE PDPL, DIFC, ADGM and Saudi PDPL.
 
