@@ -56,7 +56,7 @@ Records live in `src/privacy_mcp/data/jurisdictions/`, one file per region group
 
 **Correcting a record:** change the value, add the official source to `sources`, set `last_verified` and bump `last_updated` in `meta.json`. If the change is not in force yet, say so in the notes with its date rather than changing the value early.
 
-**Adding a jurisdiction:** add a record with every field (see an existing record in the same file), add it to the phase sets in `tests/test_registry_data.py` if it belongs to the roadmap, and to the coverage table in the README. Sub-national records must be listed in their country's `sub_jurisdictions`.
+**Adding a jurisdiction:** add a record with every field (see an existing record in the same file), add it to the phase sets in `tests/test_registry_data.py` if it belongs to the roadmap, and to the coverage table on the wiki's [Jurisdictions and Coverage](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/wiki/Jurisdictions-and-Coverage) page. Sub-national records must be listed in their country's `sub_jurisdictions`.
 
 `tests/test_registry_data.py` checks every record: required fields and types, enums, https URLs, dates, consent profiles and overrides, transfer references and groups, inheritance, and phase coverage.
 
