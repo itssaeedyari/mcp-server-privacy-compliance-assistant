@@ -177,7 +177,7 @@ In a client config, run it with `"command": "uv", "args": ["run", "--directory",
 }
 ```
 
-The image needs no network, no writable filesystem and no mounted folders. Pin a version tag (for example `:0.1.0`) instead of `latest` for reproducible setups.
+The image needs no network, no writable filesystem and no mounted folders. Pin a version tag (for example `:0.1.1`) instead of `latest` for reproducible setups.
 
 ### Configuration
 
