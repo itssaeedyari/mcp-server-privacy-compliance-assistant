@@ -1,0 +1,16 @@
+mcp-server-privacy-compliance-assistant
+Copyright 2026 Saeed Yari
+
+This product is an independent, community-maintained developer tool. It is not
+affiliated with, endorsed, sponsored, or certified by any data protection
+authority, legislature, government, or standards body named in it, including
+the European Commission, the European Data Protection Board, the UK
+Information Commissioner's Office, the California Privacy Protection Agency,
+the ANPD, the Cyberspace Administration of China, or the Data Protection Board
+of India.
+
+The jurisdiction registry in src/privacy_mcp/data/ summarizes public laws and
+regulator guidance in the maintainers' own words, with links to the official
+sources. It is operational guidance, not legal advice, and may be incomplete
+or out of date: check each record's source_url and last_verified date, and
+confirm with qualified counsel before relying on it.

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.itssaeedyari/mcp-server-privacy-compliance-assistant",
+  "title": "Privacy Compliance Assistant",
+  "description": "Multi-region privacy law lookups: GDPR, UK GDPR, CCPA, LGPD, PIPL, DPDP, US states, transfers",
+  "repository": {
+    "url": "https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "mcp-server-privacy-compliance-assistant",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "PRIVACY_MCP_AUDIT_LOG",
+          "description": "Set to 1 to log tool-call metadata (never inputs or results) to stderr",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}

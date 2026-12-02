@@ -1,0 +1,464 @@
+{
+  "jurisdictions": [
+    {
+      "code": "AU",
+      "name": "Australia",
+      "region": "APAC",
+      "phase": 2,
+      "status": "in_force",
+      "framework": "Privacy Act 1988 (Australian Privacy Principles), as amended by the Privacy and Other Legislation Amendment Act 2024",
+      "effective_date": "1989-01-01",
+      "source_url": "https://legislation.gov.au/C2004A03712/latest/text",
+      "sources": [
+        "https://legislation.gov.au/C2004A03712/latest/text",
+        "https://www.legislation.gov.au/C2004A03712/2026-06-04/2026-06-04/text/original/epub/OEBPS/document_1/document_1.html",
+        "https://www.oaic.gov.au/privacy/notifiable-data-breaches/preventing-preparing-for-and-responding-to-data-breaches/data-breach-preparation-and-response/part-4-notifiable-data-breach-ndb-scheme",
+        "https://www.oaic.gov.au/privacy/privacy-registers/privacy-codes/childrens-online-privacy-code",
+        "https://www.oaic.gov.au/privacy/your-privacy-rights/more-privacy-rights/statutory-tort-for-serious-invasions-of-privacy",
+        "https://www.oaic.gov.au/news/media-centre/new-resources-on-transparency-for-use-of-ai-and-automated-decision-making",
+        "https://www.oaic.gov.au/__data/assets/pdf_file/0036/256959/APP-Guidelines-Chapter-8-Cross-border-disclosure-of-personal-information-October-2025-v1.3.PDF",
+        "https://www.legislation.gov.au/F2026N00424",
+        "https://consultations.ag.gov.au/rights-and-protections/privacy-reform/user_uploads/exposure-draft-bill-2026.pdf",
+        "https://privacymatters.dlapiper.com/2026/09/australia-privacy-reform-consultation-draft-outlines-proposed-next-steps/"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Office of the Australian Information Commissioner (OAIC)",
+      "regulator_url": "https://www.oaic.gov.au/",
+      "consent_model": "notice",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 30,
+      "dsar_notes": "APP 12: agencies must respond within 30 calendar days; organisations within a reasonable period (OAIC guidance: generally no more than 30 calendar days). Give access in the form requested where reasonable. Organisations may charge a non-excessive fee for giving access (not for making the request); agencies may not charge. Refusals need written reasons and complaint options. APP 13 correction requests follow the same timing.",
+      "breach_notification_hours": null,
+      "breach_notes": "Notifiable Data Breaches scheme (Part IIIC): an eligible data breach is unauthorised access, disclosure or loss of personal information likely to cause serious harm that remedial action has not prevented. An entity that suspects one must take reasonable steps to assess it within 30 calendar days. Once it has reasonable grounds to believe one has occurred, it must give the OAIC a statement and notify affected individuals (directly, or by publication if that is impracticable) as soon as practicable. No fixed hour deadline.",
+      "dpo_mandatory_conditions": [
+        "australian_government_agency"
+      ],
+      "mandatory_disclosures": [
+        "Kinds of personal information collected and held",
+        "How it is collected and held",
+        "Purposes of collection, use and disclosure",
+        "How to access and correct it",
+        "How to complain and how complaints are handled",
+        "Whether it is likely to go overseas and, if practicable, to which countries",
+        "From 2026-12-10: the kinds of personal information used, and kinds of decisions made, where a computer program makes or substantially informs decisions that significantly affect individuals",
+        "APP 5 collection notice at or before collection (identity, purpose, consequences, usual disclosures)"
+      ],
+      "mandatory_ui_controls": [
+        "Simple way to opt out of direct marketing (APP 7)",
+        "Functional unsubscribe in commercial electronic messages (Spam Act 2003)"
+      ],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive information: racial or ethnic origin, political opinions or memberships, religious or philosophical beliefs, trade union membership, sexual orientation or practices, criminal record, health and genetic information, and biometric information and templates. Collection needs consent and must be reasonably necessary (APP 3.3), subject to listed exceptions; secondary use only for directly related purposes the person would expect; direct marketing with it needs consent.",
+      "children_age_threshold": 15,
+      "children_notes": "The Act sets no age. OAIC guidance: assess capacity case by case, but where that is impractical an entity may presume a person aged 15 or over can consent. The Children's Online Privacy Code required by the 2024 amendments (for social media, electronic and designated internet services likely to be accessed by children) must be registered by 2026-12-10; in the latest sources it was still a draft (exposure draft consulted 31 March-5 June 2026).",
+      "max_penalty": "Serious interference (s. 13G): for a body corporate the greatest of AUD 50 million, 3 times the benefit obtained, or 30% of adjusted turnover in the breach turnover period (at least 12 months); AUD 2.5 million for individuals. Interference with privacy (s. 13H): 2,000 penalty units (10,000 for bodies corporate). Administrative breaches (s. 13K): 200 penalty units (1,000 for bodies corporate) in court, or OAIC infringement notices (60 units per contravention for a body corporate, 200 for listed corporations). A penalty unit is AUD 364 for contraventions from 2026-07-01 (indexed every 3 years).",
+      "consent": {
+        "profile": "notice_opt_out",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "advertising": {
+            "opt_in_required": false,
+            "opt_out_link_required": true,
+            "notes": "APP 7: direct marketing is allowed with a simple opt-out; sensitive information needs consent. Commercial emails and SMS need consent under the Spam Act 2003."
+          },
+          "ai_training": {
+            "opt_in_required": false,
+            "opt_out_link_required": false,
+            "notes": "Training AI on personal information must fit APP 6: the primary purpose of collection, a related secondary purpose the person would reasonably expect, or consent; sensitive information needs consent. ADM transparency duties apply from 2026-12-10."
+          }
+        }
+      },
+      "transfer": {
+        "adequate": [],
+        "mechanisms": [
+          "APP 8.1 accountability: take reasonable steps (usually a contract) so the overseas recipient does not breach the APPs; the discloser stays liable for the recipient's acts (s. 16C)",
+          "Reasonable belief the recipient is bound by a law or binding scheme substantially similar to the APPs with enforceable remedies (APP 8.2(a))",
+          "Informed consent after being expressly told APP 8.1 will not apply (APP 8.2(b))",
+          "Other APP 8.2 exceptions: required or authorised by Australian law, permitted general situations, international agreements, enforcement bodies"
+        ],
+        "restricted_risk": "low",
+        "notes": "Since December 2024 the government can prescribe countries and binding schemes as substantially similar, but no country had been prescribed in the sources checked (2026), so there is no whitelist. APP 8 is triggered by a disclosure; storage with an overseas provider that stays under the entity's control may be a use instead."
+      },
+      "notes": "POLA Act 2024 (assent 2024-12-10): new penalty tiers and OAIC notices, statutory tort for serious invasions of privacy (Schedule 2, conduct from 2025-06-10, no proof of damage needed), ADM transparency from 2026-12-10, Children's Online Privacy Code. Tranche 2 exposure draft (Privacy Amendment (Personal Data Protection) Bill 2026, released 2026-08-31: fair-and-reasonable test, controller/processor roles) is not yet law. Most small businesses (turnover AUD 3M or less) are exempt."
+    },
+    {
+      "code": "CN",
+      "name": "China",
+      "region": "APAC",
+      "phase": 2,
+      "status": "in_force",
+      "framework": "Personal Information Protection Law (PIPL), Data Security Law (DSL) & Cybersecurity Law (CSL, amended 2025)",
+      "effective_date": "2021-11-01",
+      "source_url": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+      "sources": [
+        "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+        "https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm",
+        "https://www.cac.gov.cn/2025-07/18/c_1754553420421538.htm",
+        "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+        "https://www.cac.gov.cn/2025-10/17/c_1762449728518762.htm",
+        "https://www.news.cn/politics/20251029/2ec381412f8a4b2381f350ba5d664f30/c.html",
+        "https://www.news.cn/tech/20260828/42886ceda47a4bb39387ae401198fd8e/c.html",
+        "https://www.mayerbrown.com/es/insights/publications/2025/12/chinas-cybersecurity-incident-reporting-measures-come-into-effect",
+        "https://www.arnoldporter.com/en/perspectives/advisories/2026/02/china-data-privacy-and-cybersecurity-2025-year-in-review",
+        "https://www.hunton.com/privacy-and-cybersecurity-law-blog/china-cac-issues-guidance-on-cbdt-security-management",
+        "https://www.china-briefing.com/news/sensitive-personal-data-in-china-guidelines/",
+        "https://www.morganlewis.com/pubs/2025/09/chinas-new-standard-on-sensitive-personal-information-goes-into-effect-november-1"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Cyberspace Administration of China (CAC)",
+      "regulator_url": "https://www.cac.gov.cn/",
+      "consent_model": "opt-in",
+      "lawful_bases_required": true,
+      "dsar_sla_days": null,
+      "dsar_notes": "PIPL Arts. 44-50 give rights to know, access, copy, port, correct, delete and get an explanation. Art. 50 requires a convenient request channel and written reasons for refusals but sets no deadline. Recommended (non-binding) national standards fill the gap: GB/T 35273-2020 says answer within 30 days; GB/T 45574-2025 (sensitive PI, effective 2025-11-01) sets 15 working days for requests about children under 14; GB/T 46901-2025 on portability requests applies from 2026-07-01. A CAC draft for processors of 10M+ people (Aug 2026) proposes 15 working days for deletion replies and complaints and 30 working days for portability.",
+      "breach_notification_hours": 1,
+      "breach_notes": "Shortest deadline: under the CAC Administrative Measures for Reporting National Cybersecurity Incidents (in force 2025-11-01), a critical information infrastructure operator (CIIO) must report an incident graded 'relatively major' or above within 1 hour to its protection department and public security; other network operators must report such incidents to the provincial CAC within 4 hours. A leak of PI of over 1 million people is at least 'relatively major' (over 10 million 'major', over 100 million 'particularly major'); loss of important data also qualifies. A review report is due within 30 days after the incident is handled. Separately, PIPL Art. 57 requires immediate remediation and notice to the regulator and affected individuals for any leak, tampering or loss of PI (no hour limit); notice to individuals may be skipped if the measures effectively prevent harm, unless the regulator requires it.",
+      "dpo_mandatory_conditions": [
+        "processing_over_1m_individuals",
+        "important_data_processor"
+      ],
+      "mandatory_disclosures": [
+        "Processor name and contact details",
+        "Purposes and methods of processing",
+        "Categories of personal information",
+        "Retention period",
+        "How to exercise rights",
+        "For sensitive PI: why it is necessary and the impact on the individual",
+        "For provision to another processor: recipient name, contact, purpose, method and categories",
+        "For cross-border transfer: overseas recipient name, contact, purpose, method, categories and how to exercise rights against it",
+        "Contact details of the personal information protection officer (where one is required)"
+      ],
+      "mandatory_ui_controls": [
+        "Easy way to withdraw consent (PIPL Art. 15)",
+        "Option not to be targeted on personal characteristics, or an easy way to refuse, for automated marketing and push content (PIPL Art. 24)",
+        "Separate consent prompts for sensitive PI, provision to other processors, public disclosure and cross-border transfer"
+      ],
+      "sensitive_data_consent": "explicit-opt-in",
+      "sensitive_data_notes": "Sensitive PI is data whose leak or misuse could easily harm a person's dignity, safety or property: biometrics, religious belief, specific identity, medical and health data, financial accounts, location tracks, and all PI of children under 14. It needs a specific purpose, strict protection, separate consent (written where other laws require), notice of necessity and impact, and a personal information protection impact assessment (PIPIA). Separate consent is also needed to provide PI to another processor, publicly disclose PI, use public-space camera images for other purposes, and transfer PI abroad. GB/T 45574-2025 (recommended) details handling rules.",
+      "children_age_threshold": 14,
+      "children_notes": "Children under 14: all their PI is sensitive; guardian consent and dedicated processing rules are required (PIPL Art. 31). The CAC Provisions on Children's Personal Information Online and the Regulations on the Protection of Minors Online add a dedicated user agreement, a designated person for children's PI and periodic compliance audits. GB/T 45574-2025 suggests handling requests about children within 15 working days.",
+      "max_penalty": "PIPL Art. 66: serious violations up to RMB 50 million or 5% of the previous year's turnover, plus confiscation of illegal gains, business suspension or licence revocation; directly responsible managers RMB 100,000-1,000,000 and possible bans from senior roles. Other violations up to RMB 1 million. The amended Cybersecurity Law (in force 2026-01-01) raises its own fines (general cases up to RMB 500,000; severe cases up to RMB 10 million); the Data Security Law allows up to RMB 10 million for core or important data violations.",
+      "consent": {
+        "profile": "opt_in_consent",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "advertising": {
+            "opt_in_required": true,
+            "opt_out_link_required": true,
+            "notes": "Consent is needed to collect PI for targeting, and PIPL Art. 24 also requires an option not to be targeted on personal characteristics (or an easy way to refuse) for automated marketing and information push."
+          }
+        }
+      },
+      "transfer": {
+        "adequate": [],
+        "mechanisms": [
+          "Check exemptions first (2024 Provisions on Promoting and Regulating Cross-Border Data Flows, Arts. 3-6): contract performance with the individual (e.g. cross-border shopping, payments, bookings, visas), cross-border HR management, emergencies, non-CIIO transfers of non-sensitive PI of under 100,000 people since 1 January, PI collected abroad and re-exported, data outside a free-trade-zone negative list",
+          "PI standard contract filed with the provincial CAC (non-CIIO; non-sensitive PI of 100,000 to under 1 million people, or sensitive PI of under 10,000 people, since 1 January)",
+          "PI protection certification by an accredited body (same thresholds; CAC/SAMR Certification Measures in force 2026-01-01; certificate valid 3 years)",
+          "CAC security assessment (mandatory for CIIOs, any important data, and non-sensitive PI of 1 million+ people or sensitive PI of 10,000+ people since 1 January; result valid 3 years, renewable)"
+        ],
+        "restricted_risk": "high",
+        "localization": "CIIOs, and processors whose PI volume reaches CAC thresholds, must store PI collected in China inside China (PIPL Art. 40; CSL); CIIO data and important data may leave only after a CAC security assessment. Providing data to foreign judicial or law-enforcement bodies needs Chinese government approval (PIPL Art. 41; DSL Art. 36).",
+        "notes": "Every transfer also needs full notice, separate consent (where consent is the basis) and a PIPIA. Volumes count cumulatively from 1 January each year and splitting to stay under thresholds is banned; the CAC's Jan 2026 Q&A says a processor that crosses the security-assessment threshold mid-year must apply for an assessment covering all that year's transfers. GB/T 46068-2025 (certification requirements) applies from 2026-03-01. The CAC can list foreign recipients that may not receive PI (PIPL Art. 42)."
+      },
+      "notes": "CSL amendment adopted 2025-10-28, in force 2026-01-01 (higher fines, AI clause, cross-reference to PIPL). CAC Compliance Audit Measures (from 2025-05-01): processors of PI of 10M+ people must audit at least every 2 years. PIPO details for processors of 1M+ people had to be filed with the city-level CAC by 2025-08-29; new processors crossing the threshold file within 30 working days. Overseas processors targeting China need a local representative (PIPL Art. 53). A CAC draft (Aug 2026) would add duties for processors of 10M+ people."
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "region": "APAC",
+      "phase": 2,
+      "status": "enacted_not_yet_effective",
+      "framework": "Digital Personal Data Protection Act 2023 (DPDP Act) & DPDP Rules 2025",
+      "effective_date": "2027-05-13",
+      "source_url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+      "sources": [
+        "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+        "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf",
+        "https://dpdpa.com/DPDP_Rules_2025_English_only.pdf",
+        "https://teamleaseregtech.com/updates/article/49364/meity-issued-a-notification-regarding-the-commencement-of-the-dpdp-act-2023/",
+        "https://ssrana.in/articles/meity-plans-to-cut-short-dpdp-compliance-timeline-and-notify-cross-border-restrictions-for-sdfs/",
+        "https://www.livelaw.in/articles/india-data-protection-board-established-law-543751",
+        "https://www.taxmann.com/post/blog/data-localisation-cross-border-transfer-dpdp"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Data Protection Board of India (DPB)",
+      "regulator_url": "https://www.dpbi.gov.in/",
+      "consent_model": "opt-in",
+      "lawful_bases_required": true,
+      "dsar_sla_days": 90,
+      "dsar_notes": "Rights to a summary of data and processing, correction, completion, updating, erasure, grievance redress and nomination (ss. 11-14). Rule 14 requires each data fiduciary (and consent manager) to publish how to make requests and a grievance response period of no more than 90 days; the government's explainer reads this as covering access, correction, updating and erasure requests. A person must use the fiduciary's grievance route before complaining to the Board. Applies from 2027-05-13.",
+      "breach_notification_hours": 72,
+      "breach_notes": "Every personal data breach is notifiable; there is no harm or size threshold. Rule 7: tell each affected person without delay (what happened, likely consequences, mitigation, steps they can take, a contact), and tell the Board without delay with a short description, then send a detailed report (updated facts, causes, mitigation, who caused it, prevention, and the notices sent to people) within 72 hours of becoming aware, or longer if the Board allows on written request. Applies from 2027-05-13. Separately, CERT-In directions under the IT Act already require cyber incidents, including data breaches, to be reported to CERT-In within 6 hours.",
+      "dpo_mandatory_conditions": [
+        "significant_data_fiduciary"
+      ],
+      "mandatory_disclosures": [
+        "Itemised description of the personal data collected",
+        "Specific purpose(s) and the goods, services or uses they enable",
+        "How to withdraw consent (as easy as giving it)",
+        "How to exercise rights and use the grievance mechanism",
+        "How to complain to the Data Protection Board",
+        "Business contact of the DPO (significant data fiduciaries) or of a person who can answer questions",
+        "Notice available in English or any Eighth Schedule language on request"
+      ],
+      "mandatory_ui_controls": [
+        "Consent withdrawal as easy as giving consent (s. 6(4))",
+        "Published means to make rights requests and grievances (Rule 14)"
+      ],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "The DPDP Act has no special category; all personal data needs consent or a listed legitimate use (s. 7). Until s. 44(2) takes effect on 2027-05-13, IT Act s. 43A and the SPDI Rules 2011 still govern sensitive personal data (passwords, financial, health, biometric, sexual orientation data), which needs written consent. Significant data fiduciaries must run a DPIA and an audit every 12 months and check that their algorithms do not put people's rights at risk (Rule 13).",
+      "children_age_threshold": 18,
+      "children_notes": "A child is anyone under 18. Verifiable consent of a parent or lawful guardian is required before processing (s. 9; Rule 10). No tracking, behavioural monitoring or targeted advertising directed at children, and no processing likely to harm a child's well-being. The Fourth Schedule exempts some classes of fiduciaries (e.g. healthcare, education, child care) and purposes. Penalty up to INR 200 crore. Applies from 2027-05-13.",
+      "max_penalty": "Schedule to the Act, per instance: up to INR 250 crore for failing to take reasonable security safeguards; up to INR 200 crore for failing to notify a breach or breaching children's obligations; up to INR 150 crore for breaching significant data fiduciary obligations; up to INR 50 crore for any other breach of the Act or Rules; up to INR 10,000 for a data principal breaching their duties. Imposed by the Board from 2027-05-13.",
+      "consent": {
+        "profile": "opt_in_consent",
+        "honor_gpc_signal": false
+      },
+      "transfer": {
+        "adequate": [
+          "*"
+        ],
+        "mechanisms": [
+          "Comply with any Central Government order under Rule 15 on making personal data available to a foreign state or its agencies",
+          "Stricter sector rules prevail (s. 16(2)), e.g. RBI payment data storage"
+        ],
+        "restricted_risk": "low",
+        "localization": "RBI's 2018 directive on storage of payment system data requires payment system operators to store the full payment data only in India. Rule 13(4) lets the government require significant data fiduciaries to keep specified personal data and its traffic data in India, on a committee's recommendation.",
+        "notes": "Negative-list model: s. 16 and Rule 15 take effect 2027-05-13. MeitY floated in Jan 2026 bringing Rule 15 into force early and notifying transfer limits for significant data fiduciaries; no such notification has been found."
+      },
+      "notes": "Phased start (Gazette 2025-11-13): definitions, the Board and appeals (Act ss. 1(2), 2, 18-26, 35, 38-43, 44(1),(3); Rules 1, 2, 17-21) since 2025-11-13; consent-manager rules (s. 6(9), s. 27(1)(d); Rule 4) since 2026-11-13; all substantive duties (notice, consent, security, breach, children, SDFs, rights, transfers, penalties; Rules 3, 5-16, 22, 23) from 2027-05-13. A MeitY proposal to cut the window to 12 months was not notified. Late-2026 reports say no Board members have been appointed."
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "region": "APAC",
+      "phase": 2,
+      "status": "in_force",
+      "framework": "Act on the Protection of Personal Information (APPI), as amended in 2020-2021 (in force 2022-04-01)",
+      "effective_date": "2005-04-01",
+      "source_url": "https://laws.e-gov.go.jp/law/415AC0000000057",
+      "sources": [
+        "https://laws.e-gov.go.jp/law/415AC0000000057",
+        "https://www.ppc.go.jp/en/legal/",
+        "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou",
+        "https://www.ppc.go.jp/files/pdf/260717_kaiseihounitsuite.pdf",
+        "https://www.ppc.go.jp/files/pdf/260731_shiryou-1.pdf",
+        "https://www.businesslawyers.jp/articles/1521"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Personal Information Protection Commission (PPC)",
+      "regulator_url": "https://www.ppc.go.jp/en/",
+      "consent_model": "notice",
+      "lawful_bases_required": false,
+      "dsar_sla_days": null,
+      "dsar_notes": "Requests to disclose retained personal data, correct it, stop using or erase it, and to see third-party provision records must be handled without delay; no fixed number of days. Since 2022 people can ask for electronic disclosure. Operators must publish request procedures and may charge a reasonable fee for disclosure. The 2026 amendment (not yet in force) makes stop-use requests easier for under-16s and facial feature data.",
+      "breach_notification_hours": null,
+      "breach_notes": "Report to the PPC (or a delegated ministry) and notify affected people when a leak, loss or damage of personal data, or a risk of it, involves special care-required data, data whose misuse could cause financial loss, an unlawful purpose such as a cyberattack, or more than 1,000 people. A preliminary report is due promptly (PPC guidance: about 3-5 days after becoming aware) and a final report within 30 days, or 60 days for unlawful-purpose cases. People must be told promptly. The 2026 amendment (not yet in force) allows alternative measures instead of individual notice where risk is low, waives some preliminary reports, lets single-person misdelivery final reports be batched, and makes unlawful third-party provision reportable.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Purpose of use (published, or notified at collection)",
+        "Business name, address and representative",
+        "Purposes of use of retained personal data",
+        "Procedures and fees for disclosure, correction and stop-use requests",
+        "Complaint contact",
+        "Security control measures taken (unless disclosure would impair security)",
+        "For joint use or opt-out third-party provision: the items required by Art. 27",
+        "For consent-based transfers abroad: destination country, its data protection system and the recipient's measures"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Special care-required personal information (race, creed, social status, medical history, criminal record, having been a crime victim, disabilities, health check results and similar) needs prior consent to acquire (with narrow exceptions) and cannot be provided to third parties through the opt-out route. The 2026 amendment (not yet in force) adds notice duties and easier stop-use requests for facial feature data, bans opt-out provision of it, and allows acquiring publicly available sensitive data without consent when used only to create statistics, including AI development.",
+      "children_age_threshold": 16,
+      "children_notes": "Current law sets no age. 16 reflects the upper end of the PPC Q&A guidance, which says consent from a legal representative is generally needed for children aged about 12-15 and under. The 2026 amendment (enacted 2026-07-17, in force on a cabinet-order date within 2 years) fixes the line at under 16: consent and notices go to the legal representative (exceptions include where the operator reasonably did not know the age or the child lied about it), stop-use requests become easier, and operators must give priority to the child's best interests.",
+      "max_penalty": "No administrative fines yet. Criminal: breaching a PPC order up to 1 year's imprisonment or JPY 1 million for individuals and up to JPY 100 million for the company; providing or stealing a personal information database for illicit gain up to 1 year or JPY 500,000 (company up to JPY 100 million); false reports to the PPC up to JPY 500,000. The 2026 amendment (not yet in force) adds an administrative surcharge equal to the gain from serious violations (improper use, improper acquisition, unlawful third-party provision, misuse of the statistics exception), generally where 1,000+ people are affected, and raises the database offence to 2 years or JPY 1 million.",
+      "consent": {
+        "profile": "notice_opt_out",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "advertising": {
+            "opt_in_required": false,
+            "opt_out_link_required": false,
+            "notes": "No general opt-out link duty. The Telecommunications Business Act requires notice/publication, consent or an opt-out route when tags send user data to third parties; under APPI Art. 31 a recipient that will link cookie-type 'personally referable information' to identify someone must confirm the person consented. Marketing email needs prior opt-in under the Specified Electronic Mail Act."
+          },
+          "ai_training": {
+            "opt_in_required": false,
+            "opt_out_link_required": false,
+            "notes": "Allowed within the published purpose of use; use beyond it needs consent. The 2026 amendment (not yet in force) drops consent for third-party provision and for acquiring public sensitive data used only to create statistics, including AI development treated as statistics."
+          }
+        }
+      },
+      "transfer": {
+        "adequate": [
+          "@EEA",
+          "GB"
+        ],
+        "mechanisms": [
+          "Prior consent after telling the person the destination country, its data protection system and the recipient's measures (Art. 28(1)-(2))",
+          "Recipient has a system meeting PPC standards: contract or group rules ensuring APPI-equivalent measures, or the recipient's APEC CBPR certification; the exporter must monitor and give information on request (Art. 28(3))",
+          "Statutory exceptions listed in Art. 27(1) (required by law, protection of life or property, public health, etc.)"
+        ],
+        "restricted_risk": "low",
+        "notes": "EEA countries and the UK are designated as having equivalent systems (mutual adequacy with the EU since 2019). Personal data received from the EU or UK under adequacy must also follow the PPC Supplementary Rules. Japan backs the Global CBPR system."
+      },
+      "notes": "The 2026 amendment act passed 2026-07-10 and was promulgated 2026-07-17; most provisions take effect on a cabinet-order date within 2 years (PPC roadmap points to roughly spring-summer 2028). Main changes: administrative surcharges, under-16 rules, facial feature data, a statistics/AI consent exception, lighter breach notices, stricter opt-out filings and higher criminal penalties. Cabinet orders and PPC rules were still being drafted in Nov 2026."
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "region": "APAC",
+      "phase": 2,
+      "status": "in_force",
+      "framework": "Personal Information Protection Act (PIPA), as amended in 2023 and 2026",
+      "effective_date": "2011-09-30",
+      "source_url": "https://www.law.go.kr/법령/개인정보보호법",
+      "sources": [
+        "https://www.law.go.kr/법령/개인정보보호법",
+        "https://www.pipc.go.kr/eng/index.do",
+        "https://www.pipc.go.kr/eng/user/ltn/new/noticeDetail.do?nttId=3171",
+        "https://pipc.go.kr/eng/user/ltn/new/noticeDetail.do?nttId=3194",
+        "https://www.bkl.co.kr/en/law/insight/newsletter/6459",
+        "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=226414",
+        "https://www.hunton.com/privacy-and-cybersecurity-law-blog/south-korea-amends-privacy-law-to-authorize-fines-of-up-to-10-of-total-revenue"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Personal Information Protection Commission (PIPC)",
+      "regulator_url": "https://www.pipc.go.kr/eng/index.do",
+      "consent_model": "opt-in",
+      "lawful_bases_required": true,
+      "dsar_sla_days": 10,
+      "dsar_notes": "Access requests must be answered within 10 days under the Enforcement Decree; if access is limited, refused or delayed for a valid reason, the person is told why within that period. Correction, deletion and suspension requests follow the same 10-day timing. Since 2024 people can also ask for an explanation of, or refuse, fully automated decisions that significantly affect them (Art. 37-2).",
+      "breach_notification_hours": 72,
+      "breach_notes": "Tell affected people within 72 hours of learning of a breach (website posting for at least 30 days if contact details are unknown), and report to the PIPC or KISA within 72 hours when 1,000+ people are affected, sensitive or unique identifying information is involved, or the breach came from unauthorised outside access (any number of people). Since 2026-09-11 a 'breach' also covers forgery, alteration and damage (e.g. ransomware), and people must be notified within 72 hours of learning of a possible breach, before it is confirmed, with a follow-up once it is confirmed or ruled out.",
+      "dpo_mandatory_conditions": [
+        "all_personal_information_controllers"
+      ],
+      "mandatory_disclosures": [
+        "Purposes of processing",
+        "Items of personal information processed",
+        "Retention periods",
+        "Third-party provision details",
+        "Outsourcing (entrustment) details",
+        "Destruction procedures and methods",
+        "Data subject rights and how to exercise them",
+        "CPO name or department and contact",
+        "Installation, operation and refusal of automatic collection devices such as cookies",
+        "Security measures",
+        "Overseas transfer details (items, country, timing and method, recipient, purpose, retention, how to refuse)",
+        "Criteria and procedures for automated decisions, where used"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "explicit-opt-in",
+      "sensitive_data_notes": "Sensitive information (ideology, beliefs, union or party membership, political views, health, sex life, genetic and criminal-record data, biometric data used to identify someone, race or ethnicity) and unique identifiers (passport, driver's licence and alien registration numbers) need separate consent or a specific legal basis plus extra security. Resident registration numbers may be processed only where a law expressly allows it.",
+      "children_age_threshold": 14,
+      "children_notes": "Children under 14: consent from the legal representative is required (Art. 22-2); only the minimum data needed to reach the representative may be collected without that consent. Notices aimed at children must be in clear, easy language.",
+      "max_penalty": "Administrative surcharge up to 3% of total revenue (revenue unrelated to the violation excluded). From 2026-09-11, up to 10% of total revenue where a violation is intentional or grossly negligent and repeated within 3 years, harms 10 million+ people, or a breach follows failure to obey a corrective order; up to KRW 5 billion where revenue is absent or hard to calculate. Surcharges can be cut by up to 40% for proven prevention investment. Criminal penalties and administrative fines also apply.",
+      "consent": {
+        "profile": "opt_in_consent",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "ai_training": {
+            "opt_in_required": false,
+            "opt_out_link_required": false,
+            "notes": "Pseudonymised data may be used without consent for statistics and scientific research (Art. 28-2), which the PIPC reads as covering AI development. An amendment passed on 2026-08-20 (in force 6 months after promulgation; decree draft out for comment Nov 2026) adds a PIPC-approved route to use lawfully collected data for AI development beyond its original purpose. Otherwise consent or another Art. 15 basis."
+          }
+        }
+      },
+      "transfer": {
+        "adequate": [
+          "@EU"
+        ],
+        "mechanisms": [
+          "Separate consent after telling the person the items, destination country, timing and method, recipient, purpose, retention and how to refuse",
+          "Special provision in a law or treaty",
+          "Outsourcing or storage needed to conclude or perform a contract with the person, with the details disclosed in the privacy policy or notified",
+          "Recipient holds a PIPC-designated privacy certification",
+          "Recipient country recognised by the PIPC as equivalent"
+        ],
+        "restricted_risk": "medium",
+        "notes": "PIPA Art. 28-8. The EU became the first recognised jurisdiction in September 2025; a UK review began in October 2026. The PIPC can order transfers suspended where they breach the Act or risk serious harm (Art. 28-9), and onward transfers follow the same rules."
+      },
+      "notes": "2026 overhaul (Act No. 21445, promulgated 2026-03-10, in force 2026-09-11): the CEO bears ultimate responsibility for data protection; large controllers (e.g. revenue over KRW 180 billion with 1M+ people's data or 50,000+ people's sensitive/unique-ID data, big universities and hospitals) need a board resolution to appoint or replace the CPO and must report it to the PIPC; mandatory privacy certification for large controllers from 2027-07-01. Every controller must designate a CPO (Art. 31). Sector laws such as the Credit Information Act may also apply."
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "region": "APAC",
+      "phase": 2,
+      "status": "in_force",
+      "framework": "Personal Data Protection Act 2012 (PDPA)",
+      "effective_date": "2014-07-02",
+      "source_url": "https://sso.agc.gov.sg/Act/PDPA2012?WholeDoc=1",
+      "sources": [
+        "https://sso.agc.gov.sg/Act/PDPA2012?WholeDoc=1",
+        "https://www.pdpc.gov.sg/",
+        "https://www.imda.gov.sg/how-we-can-help/globalcbpr",
+        "https://chambers.com/practice-guides/guides/data-protection-privacy-2026/singapore/law-and-practice",
+        "https://www.linklaters.com/en/insights/data-protected/data-protected---singapore"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Personal Data Protection Commission (PDPC)",
+      "regulator_url": "https://www.pdpc.gov.sg/",
+      "consent_model": "opt-in",
+      "lawful_bases_required": true,
+      "dsar_sla_days": 30,
+      "dsar_notes": "Respond to access and correction requests as soon as reasonably possible. If the organisation cannot respond within 30 days of the request, it must tell the person in writing within those 30 days when it will be able to (Personal Data Protection Regulations 2021). A reasonable fee may be charged for access, with a written estimate first. Access covers the data held and how it was used or disclosed in the past year.",
+      "breach_notification_hours": 72,
+      "breach_notes": "A breach is notifiable if it is likely to cause significant harm (prescribed classes of data) or affects 500 or more people. Assess it reasonably and quickly (PDPC expects within 30 days of becoming aware); then notify the PDPC as soon as practicable and no later than 3 calendar days after deciding it is notifiable. Where significant harm is likely, notify affected individuals as soon as practicable, at the same time as or after notifying the PDPC (exceptions for effective remedial action or law-enforcement instructions). Data intermediaries must alert the organisation without undue delay.",
+      "dpo_mandatory_conditions": [
+        "all_organisations"
+      ],
+      "mandatory_disclosures": [
+        "Purposes of collection, use and disclosure, given on or before collection",
+        "Business contact information of the DPO (publicly available)",
+        "Data protection policies and complaint process (available on request)",
+        "For deemed consent by notification: the purpose, the opt-out period and how to opt out",
+        "For the legitimate interests exception: that it is relied on, and a contact for questions"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "No statutory special category. PDPC guidance and decisions treat NRIC and other national ID numbers, financial, health, insurance and children's data as sensitive and expect stronger protection; these overlap with the prescribed classes for 'significant harm' breach notification. Relying on deemed consent by notification or the legitimate interests exception requires a prior assessment of adverse effects. NRIC numbers may be collected only where required by law or needed to verify identity to a high degree of fidelity.",
+      "children_age_threshold": 13,
+      "children_notes": "The PDPA sets no age. PDPC guidance treats children under 13 as generally unable to give valid consent, so a parent or guardian consents for them; those aged 13-17 may consent if they understand the nature and consequences. The PDPC's advisory guidelines on children's data in the digital environment expect higher protection, DPIAs and child-friendly notices.",
+      "max_penalty": "Financial penalty up to 10% of the organisation's annual turnover in Singapore where that turnover exceeds SGD 10 million, otherwise up to SGD 1 million (s. 48J, in force 2022-10-01). Individuals face fines and imprisonment for offences such as egregious mishandling of personal data; Do Not Call breaches carry separate penalties.",
+      "consent": {
+        "profile": "notice_opt_out",
+        "honor_gpc_signal": false
+      },
+      "transfer": {
+        "adequate": [],
+        "mechanisms": [
+          "Legally enforceable obligations giving comparable protection: law, contract, binding corporate rules or another binding instrument",
+          "Recipient holds a specified certification: APEC/Global CBPR (organisations) or APEC/Global PRP (processors)",
+          "Consent after a written summary of the protection in the destination (not a condition of service)",
+          "Other exceptions in the Regulations (e.g. necessary to perform a contract with the person, publicly available data, data in transit)"
+        ],
+        "restricted_risk": "low",
+        "notes": "Transfer Limitation Obligation (s. 26; Part 3 of the PDP Regulations 2021): the transferring organisation must make sure the recipient protects the data to a standard comparable to the PDPA before the transfer. IMDA states Singapore recognises Global CBPR and PRP certifications for this. No country whitelist."
+      },
+      "notes": "Data protection duties in force since 2014-07-02; the 2020 amendment (mostly in force 2021-02-01) added mandatory breach notification, deemed consent by notification and the legitimate interests and business improvement exceptions. Cookies that collect personal data need consent, which may be deemed. The data portability obligation is enacted but not yet in force. Do Not Call rules (Part 9) and the Spam Control Act govern marketing messages. Public agencies are outside the PDPA."
+    }
+  ],
+  "open_questions": [
+    "CN.dsar_sla_days: PIPL sets no deadline; 30 days (GB/T 35273-2020) and 15 working days (GB/T 45574-2025, children only) come from recommended standards, read via secondary summaries, not the standard texts.",
+    "CN.breach_notification_hours: 1 hour applies only to CIIOs for 'relatively major' or worse incidents; other network operators have 4 hours; below the thresholds only PIPL Art. 57 'immediately' applies. Grading thresholds taken from a Mayer Brown summary, not the CAC annex.",
+    "CN.max_penalty: amended CSL fine tiers (RMB 500,000 general, RMB 10 million severe) come from secondary summaries; renumbered CSL articles not checked.",
+    "IN.effective_date: 18 months from Gazette date 2025-11-13 gives 2027-05-13; PIB says the Rules were notified 2025-11-14, and some trackers use 2027-05-14.",
+    "IN.status: the Jan 2026 MeitY proposal to compress the timeline to 12 months had not been notified per Oct-Nov 2026 trackers; MeitY gazette not checked directly for a later notification.",
+    "IN.regulator_url: dpbi.gov.in returned HTTP 403 and is cited only by Wikipedia; not confirmed as the Board's official site.",
+    "IN.transfer.localization: no official confirmation found on whether any data has yet been specified for SDF localisation under Rule 13(4); RBI 2018 directive cited from knowledge, not re-read.",
+    "JP.breach_notification_hours: preliminary report has no fixed statutory deadline (PPC guidance about 3-5 days); the fixed deadline is the final report at 30 days (720 h), or 60 days (1440 h) for unlawful-purpose cases. Current PPC Rules Arts. 7-8 not re-read (English rules on the PPC site are the 2016 version).",
+    "JP.children_age_threshold: 16 comes from the 2026 amendment, which is not yet in force; until then only PPC Q&A guidance (about 12-15) applies.",
+    "JP.max_penalty: current criminal penalties for order breaches and false reports are from knowledge of APPI Arts. 178-184; only the database offence and JPY 100M corporate fine were confirmed in the PPC amendment table (English statute page returned 403).",
+    "JP.source_url: e-Gov page rendered only its header via fetch; law ID 415AC0000000057 (Act No. 57 of 2003) not confirmed from page text.",
+    "KR.max_penalty: KRW 5 billion revenue-absent cap and 40% reduction come from BKL and Law Times summaries, not the statute text.",
+    "KR.dsar_sla_days: 10-day deadline is in the Enforcement Decree; not re-read today (law.go.kr page showed no article text).",
+    "KR.transfer.adequate: PIPC notice names the EU as recognised (Sept 2025); unclear whether Iceland, Liechtenstein and Norway are covered.",
+    "SG.children_age_threshold: 13 is PDPC guidance, not statute; guidance text not re-read today.",
+    "SG.dsar_notes: 30-day rule from the PDP Regulations 2021 and the 3-day/500-person breach rules not re-read from SSO today (web search budget ran out).",
+    "AU.children_age_threshold: 15 is an OAIC guidance presumption; the Children's Online Privacy Code is due to be registered by 2026-12-10 and its final age and consent rules were not available.",
+    "AU.transfer.adequate: no prescribed countries found in secondary sources (2026); Privacy Regulations 2013 not checked directly.",
+    "AU.max_penalty: body-corporate figures for ss. 13H and 13K apply the standard 5x multiplier; OAIC pages returned 403, so this was not confirmed against OAIC guidance.",
+    "AU.dsar_sla_days: 30 days is statutory only for agencies; for organisations it is OAIC guidance on a 'reasonable period'."
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "jurisdictions": [
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "region": "MEA",
+      "phase": 2,
+      "status": "in_force",
+      "framework": "Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (PDPL)",
+      "effective_date": "2022-01-02",
+      "source_url": "https://uaelegislation.gov.ae/en/legislations/1972/download",
+      "sources": [
+        "https://uaelegislation.gov.ae/en/legislations/1972/download",
+        "https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws",
+        "https://www.dlapiperdataprotection.com/countries/uae-general/law.html",
+        "https://cms.law/en/are/legal-updates/uae-legal-reforms-new-uae-data-protection-law",
+        "https://www.clydeco.com/en/insights/2021/11/uae-issues-landmark-personal-data-protection-law",
+        "https://www.eversheds-sutherland.com/en/global/insights/uae-establishesthe-federal-artificial-intelligence-and-data-authority-june-2026",
+        "https://business-ciso.com/blog/uae-pdpl-executive-regulations-status",
+        "https://www.businessdubai.ae/blogs/uae-pdpl-data-protection",
+        "https://www.addleshawgoddard.com/en/insights/insights-briefings/2026/data-protection/new-era-cross-border-data-flows-across-qfc-difc-adgm/"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "UAE Data Office (UDO), being merged into the Artificial Intelligence and Data Authority approved by the Cabinet on 14 June 2026",
+      "regulator_url": "https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws",
+      "consent_model": "opt-in",
+      "lawful_bases_required": true,
+      "dsar_sla_days": null,
+      "dsar_notes": "The PDPL gives rights to information, portability, correction, erasure, restriction, objection and to object to automated decisions, and requires a channel for requests, but sets no response deadline; timing is left to the executive regulations, which have not been issued.",
+      "breach_notification_hours": null,
+      "breach_notes": "Art. 9: the controller must report to the UAE Data Office as soon as it becomes aware of a breach that would prejudice the privacy, confidentiality or security of personal data, with its investigation findings; the period and procedure are to be set by the executive regulations (not issued), so no fixed hour count applies yet. Affected data subjects must also be informed where the breach is reportable. Sector rules apply in parallel (e.g. Central Bank-licensed firms report significant breaches to the CBUAE).",
+      "dpo_mandatory_conditions": [
+        "high_risk_processing_new_technology_or_volume",
+        "systematic_comprehensive_evaluation_of_sensitive_data_incl_profiling",
+        "large_volume_sensitive_data"
+      ],
+      "mandatory_disclosures": [
+        "Purposes of processing",
+        "Recipients or sectors the data is shared with, inside or outside the UAE",
+        "Protection measures for cross-border transfers"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Sensitive data covers family and racial origin, political or philosophical opinions, religious beliefs, criminal records, biometric data and health data (physical, mental, genetic, sexual). It follows the general consent-or-exception rule. Large-scale or systematic processing of sensitive data triggers a DPIA (Art. 21) and a DPO.",
+      "children_age_threshold": null,
+      "children_notes": "The PDPL sets no child-specific consent age. Capacity follows general UAE civil law; check sector and child-safety rules before relying on a child's own consent.",
+      "max_penalty": "No PDPL fine yet: administrative penalties are to be set by a Cabinet decision (Art. 26) that has not been issued. Other laws can apply meanwhile, e.g. Federal Decree-Law No. 34 of 2021 (rumours and cybercrime) punishes unlawful collection or processing of personal data with detention and/or AED 50,000 to 500,000, and the Penal Code covers disclosure of secrets.",
+      "consent": {
+        "profile": "opt_in_consent",
+        "honor_gpc_signal": false
+      },
+      "transfer": {
+        "adequate": [],
+        "mechanisms": [
+          "Destination with adequate data protection law approved by the Data Office, or a bilateral/multilateral agreement with the UAE (Art. 22)",
+          "Contract requiring the recipient to apply PDPL-level protection and accepting a competent authority's jurisdiction (Art. 23)",
+          "Express consent of the data subject, if not against UAE public or security interests (Art. 23)",
+          "Necessary to perform or conclude a contract with, or in the interest of, the data subject (Art. 23)",
+          "Necessary for obligations or claims before judicial authorities, or international judicial cooperation (Art. 23)",
+          "Necessary to protect the public interest (Art. 23)"
+        ],
+        "restricted_risk": "medium",
+        "localization": "Health data: Federal Law No. 2 of 2019 on ICT in health fields requires health information to be stored and processed in the UAE except in cases set by ministerial decision (Ministerial Decision No. 51 of 2021).",
+        "notes": "No adequacy list has been published because the executive regulations are pending, so Art. 23 grounds (mainly contract or express consent) carry most transfers."
+      },
+      "sub_jurisdictions": [
+        "AE-DIFC",
+        "AE-ADGM"
+      ],
+      "notes": "In force since 2 January 2022, but the executive regulations and penalty decision were still unpublished as of late 2026; organisations get six months to comply once they issue (Art. 29). No legitimate-interests basis. Excludes government data, health data under the ICT Health Law, banking/credit data under its own laws, and free zones with their own laws (DIFC, ADGM, Dubai Healthcare City). The AI and Data Authority announced on 14 June 2026 absorbs the Data Office."
+    },
+    {
+      "code": "AE-ADGM",
+      "name": "Abu Dhabi Global Market (UAE)",
+      "region": "MEA",
+      "phase": 2,
+      "status": "in_force",
+      "framework": "ADGM Data Protection Regulations 2021 (with the Fees, Fines and Substantial Public Interest Conditions Rules)",
+      "effective_date": "2021-02-14",
+      "source_url": "https://adgm.com/operating-in-adgm/office-of-data-protection/resources",
+      "sources": [
+        "https://assets.adgm.com/download/assets/Overview+of+the+ADGM+Data+Protection+Regulations+2021+Brochure.pdf/b131764858a111efb6605e7c57113ad4",
+        "https://assets.adgm.com/download/assets/ADGM+DPR+2021+Guidance+Part+2.pdf/4dfcd0f4595511ef8933e27828504259",
+        "https://assets.adgm.com/download/assets/ADGM+Penalties+of+Non-compliance+Infographic.pdf/07c1a10858a811efb9d15e7c57113ad4",
+        "https://www.adgm.com/operating-in-adgm/office-of-data-protection/jurisdictions",
+        "https://www.adgm.com/media/announcements/adgm-enacts-new-substantial-public-interest-rules-under-data-protection-regulations-2021",
+        "https://assets.adgm.com/download/assets/ADGM+Data+Protection+Regulations+2021+Updated.pdf/146aa34858b011efb99a36e29b0f3a63",
+        "https://www.dlapiperdataprotection.com/countries/uae-abu-dhabi-global-market-free-zone/law.html",
+        "https://www.addleshawgoddard.com/en/insights/insights-briefings/2026/data-protection/new-era-cross-border-data-flows-across-qfc-difc-adgm/"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Office of Data Protection (ODP), headed by the Commissioner of Data Protection",
+      "regulator_url": "https://adgm.com/operating-in-adgm/office-of-data-protection",
+      "consent_model": "opt-in",
+      "lawful_bases_required": true,
+      "dsar_sla_days": 60,
+      "dsar_notes": "Respond without undue delay and within two months of receipt; the clock starts once requested identity verification arrives. Extendable by one further month (three in total) for complex or numerous requests, if the data subject is told within the first two months with reasons.",
+      "breach_notification_hours": 72,
+      "breach_notes": "Controllers notify the Commissioner of Data Protection without undue delay and, where feasible, within 72 hours of becoming aware, unless the breach is unlikely to result in a risk to individuals; late notices must explain the delay. Processors notify controllers without undue delay. Affected data subjects are told without undue delay where the breach is likely to result in a high risk.",
+      "dpo_mandatory_conditions": [
+        "public_authority",
+        "large_scale_regular_systematic_monitoring",
+        "large_scale_special_category"
+      ],
+      "mandatory_disclosures": [
+        "Identity and contact details of the controller and DPO",
+        "Purposes and legal bases, including legitimate interests relied on",
+        "Categories of personal data (when not collected from the data subject)",
+        "Recipients or categories of recipients",
+        "International transfers, whether the destination has an ADGM adequacy decision, and the safeguards used",
+        "Retention period or criteria",
+        "Data subject rights, including withdrawing consent",
+        "Right to complain to the Commissioner of Data Protection"
+      ],
+      "mandatory_ui_controls": [
+        "Option to object to electronic marketing at collection and in every message when relying on legitimate interests"
+      ],
+      "sensitive_data_consent": "explicit-opt-in",
+      "sensitive_data_notes": "Special categories: racial or ethnic origin, political opinions, religious or philosophical beliefs, genetic data, biometric data for identification, health, sex life or sexual orientation; criminal data has its own conditions. Processing needs explicit consent or another listed condition. The Substantial Public Interest Conditions Rules 2025 (announced 16 September 2025) add conditions for insurance purposes and for safeguarding children and adults at risk.",
+      "children_age_threshold": null,
+      "children_notes": "No age of consent is set. Being a child weighs against relying on legitimate interests, and notices aimed at children must be written for them.",
+      "max_penalty": "Administrative fines up to USD 28 million imposed by the Commissioner; failing to pay the data protection or renewal fee can attract fines up to 150% of the fee.",
+      "consent": {
+        "profile": "notice_opt_out",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "ai_training": {
+            "opt_in_required": false,
+            "opt_out_link_required": false,
+            "notes": "Needs a lawful basis (legitimate interests with a balancing test, or consent); people can object; special category data needs explicit consent or another listed condition."
+          }
+        }
+      },
+      "transfer": {
+        "adequate": [
+          "@EEA",
+          "AD",
+          "AR",
+          "CH",
+          "FO",
+          "GB",
+          "GG",
+          "IL",
+          "IM",
+          "JE",
+          "JP",
+          "KR",
+          "NZ",
+          "UY",
+          "AE-DIFC"
+        ],
+        "conditional": {
+          "CA": {
+            "mechanism": "ADGM adequacy for Canada",
+            "note": "Only where the recipient is subject to PIPEDA"
+          },
+          "US": {
+            "mechanism": "ADGM adequacy via the EU-US Data Privacy Framework",
+            "note": "Only to commercial organisations certified under the DPF; otherwise use SCCs"
+          },
+          "QA": {
+            "mechanism": "ADGM adequacy for the Qatar Financial Centre",
+            "note": "Only recipients in the QFC"
+          }
+        },
+        "mechanisms": [
+          "ADGM Standard Contractual Clauses",
+          "Binding Corporate Rules",
+          "Legally binding instrument between public authorities",
+          "Approved code of conduct or certification",
+          "Contractual clauses or administrative arrangements authorised by the Commissioner",
+          "Derogations (explicit informed consent, contract, public interest, legal claims, vital interests, UAE law enforcement requests, certain regulatory requirements)"
+        ],
+        "restricted_risk": "low",
+        "notes": "The Commissioner's adequacy list tracks the European Commission's decisions plus DIFC and QFC. Making data available to recipients onshore in the UAE outside ADGM counts as a transfer.",
+        "domestic_free": false
+      },
+      "notes": "Regulations enacted 11 February 2021 and published 14 February 2021; they applied from 14 August 2021 to entities set up after publication and from 14 February 2022 to existing entities. Controllers pay an annual data protection fee and keep records of processing. Covers ADGM's expanded area, including Al Reem Island. Enforcement is active (e.g. a 2024 penalty for failing to answer an access request)."
+    },
+    {
+      "code": "AE-DIFC",
+      "name": "Dubai International Financial Centre (UAE)",
+      "region": "MEA",
+      "phase": 2,
+      "status": "in_force",
+      "framework": "DIFC Data Protection Law No. 5 of 2020 (as amended by DIFC Law No. 2 of 2022 and DIFC Laws Amendment Law No. 1 of 2025) & DIFC Data Protection Regulations",
+      "effective_date": "2020-07-01",
+      "source_url": "https://assets.difc.com/v1/media/edge/images/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/data-protection-law.pdf",
+      "sources": [
+        "https://assets.difc.com/v1/media/edge/images/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/data-protection-law.pdf",
+        "https://assets.difc.com/v1/media/edge/images/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/data-protection-regulation.pdf",
+        "https://www.difc.com/business/registrars-and-commissioners/commissioner-of-data-protection",
+        "https://www.mediaoffice.ae/en/news/2025/july/16-07/difc-announces-enactment-of-amendments-to-select-difc-legislation-through-difc-law-amendment-law",
+        "https://www.addleshawgoddard.com/en/insights/insights-briefings/2026/data-protection/new-era-cross-border-data-flows-across-qfc-difc-adgm/"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Commissioner of Data Protection (DIFC Commissioner)",
+      "regulator_url": "https://www.difc.com/business/registrars-and-commissioners/commissioner-of-data-protection",
+      "consent_model": "opt-in",
+      "lawful_bases_required": true,
+      "dsar_sla_days": 30,
+      "dsar_notes": "Free of charge within one month, and the law defines a month as 30 days (Art. 33(1)). For complex or numerous requests the controller may, by notice within the first month, extend by two further months with reasons (Art. 33(7)). Manifestly unfounded or excessive requests may be refused or charged a reasonable fee.",
+      "breach_notification_hours": null,
+      "breach_notes": "Art. 41: a controller must notify the Commissioner as soon as practicable of any breach that compromises a data subject's confidentiality, security or privacy (Regulations: without undue delay, by email or the DIFC breach form). Processors notify controllers without undue delay. Art. 42: affected data subjects are told as soon as practicable where the breach is likely to pose a high risk, and promptly if harm is imminent; the Commissioner can direct notice. Failing either duty: fine up to USD 50,000 each.",
+      "dpo_mandatory_conditions": [
+        "difc_bodies",
+        "high_risk_processing_systematic_or_regular",
+        "commissioner_direction"
+      ],
+      "mandatory_disclosures": [
+        "Identity and contact details of the controller and DPO",
+        "Purposes and legal basis, including legitimate interests relied on",
+        "Recipients or categories of recipients",
+        "Transfers out of the DIFC and the safeguards used",
+        "Retention period or criteria",
+        "Data subject rights, including withdrawing consent and complaining to the Commissioner",
+        "Automated decision-making and profiling",
+        "Whether data will be used for digital communications and behavioural advertising (Reg. 9.2.1)"
+      ],
+      "mandatory_ui_controls": [
+        "Chance to refuse or opt out of digital communications and behavioural advertising (cookies, pixels, cross-app tracking) the first time data is collected (Reg. 9.2.2)",
+        "Privacy settings that default to the minimum data needed, offered with colour-neutral choice boxes or buttons and plain-language explanations (Reg. 9.2.3)",
+        "Easily reachable preferences link or dashboard to change privacy settings later (Reg. 9.2.3(c))",
+        "Unticked box or similar affirmative action where consent is relied on (Reg. 9.3.2)"
+      ],
+      "sensitive_data_consent": "explicit-opt-in",
+      "sensitive_data_notes": "Special categories: racial, ethnic or communal origin, political affiliations or opinions, religious or philosophical beliefs, criminal record, trade-union membership, health or sex life, and genetic or biometric data used to identify a person. Processing needs explicit consent or an Art. 11 condition. Processing a material amount of special category data is High Risk Processing, which triggers a DPIA (Art. 20) and, if systematic or regular, a DPO.",
+      "children_age_threshold": null,
+      "children_notes": "No age of digital consent is set. Minors (by UAE age of majority) cannot be subject to solely automated decisions under the Art. 38(2) exceptions; otherwise consent rules in Art. 12 apply generally.",
+      "max_penalty": "Administrative fines per contravention up to the Schedule 2 caps (highest USD 100,000, e.g. data subject rights under Arts. 33-38), plus a general fine with no fixed cap for any contravention, set by seriousness and risk of harm (Art. 62(3)). Courts can order compensation, and since 15 July 2025 data subjects have a private right of action for damages, including distress (Art. 64A).",
+      "consent": {
+        "profile": "gdpr_eprivacy",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "analytics": {
+            "opt_in_required": true,
+            "opt_out_link_required": true,
+            "notes": "Reg. 9 treats cookies for personalisation or analytics as behavioural advertising: settings must default to minimum data and a preferences link or dashboard must stay available."
+          }
+        },
+        "banner_elements": [
+          "Notice that data will be used for digital communications or behavioural advertising",
+          "Choice to refuse at first collection",
+          "Colour-neutral buttons that do not nudge",
+          "Plain-language explanation of each setting",
+          "Persistent preferences link or dashboard"
+        ]
+      },
+      "transfer": {
+        "adequate": [
+          "@EEA",
+          "AD",
+          "AR",
+          "CA",
+          "CH",
+          "CO",
+          "FO",
+          "GB",
+          "GG",
+          "IM",
+          "JE",
+          "JP",
+          "KR",
+          "NZ",
+          "SG",
+          "UY",
+          "US-CA",
+          "AE-ADGM"
+        ],
+        "conditional": {
+          "QA": {
+            "mechanism": "DIFC adequacy decision for the Qatar Financial Centre (mutual recognition announced January 2026)",
+            "note": "Only recipients regulated in the QFC; the rest of Qatar needs an Art. 27 mechanism"
+          }
+        },
+        "mechanisms": [
+          "DIFC Standard Contractual Clauses (Art. 27(2)(c))",
+          "Binding Corporate Rules approved by the Commissioner (Art. 27(2)(b))",
+          "Approved code of conduct or certification with binding commitments (Art. 27(2)(d)-(e))",
+          "Legally binding instrument between public authorities (Art. 27(2)(a))",
+          "Art. 27(3) derogations (explicit informed consent, contract, legal claims, AML/CTF, regulator requests, and others)",
+          "Art. 27(4) one-off transfer for compelling legitimate interests after a documented assessment, notified to the Commissioner"
+        ],
+        "restricted_risk": "low",
+        "notes": "Adequate list is Appendix 3 of the Regulations (in force 1 September 2023) plus the QFC decision; the Commissioner keeps the current list on the DIFC website. Singapore and South Korea entries include APEC CBPR (and PRP for Singapore); US coverage is California only.",
+        "domestic_free": false
+      },
+      "notes": "Applies to controllers and processors incorporated in the DIFC wherever they process, and to anyone processing in the DIFC as part of stable arrangements. Controllers must file a processing notification with the Commissioner (Art. 14(7)) and complete an annual assessment of whether a DPO is needed (Art. 19). Amendment Law No. 1 of 2025 (in force 15 July 2025) added the private right of action and raised several fines. Regulation 10 sets duties for AI and autonomous systems."
+    },
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "region": "MEA",
+      "phase": 2,
+      "status": "in_force",
+      "framework": "Personal Data Protection Law (Royal Decree M/19, amended by Royal Decree M/148), its Implementing Regulations & Regulation on Personal Data Transfer Outside the Kingdom",
+      "effective_date": "2023-09-14",
+      "source_url": "https://laws.boe.gov.sa/boelaws/laws/lawdetails/b7cfae89-828e-4994-b167-adaa00e37188/1",
+      "sources": [
+        "https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter/details/PDPL2/!ut/p/z1/jZBNb4JAEIZ_Sw8cZYbdQGlvWzURCg2NhdK9mCXhK1GWLKvV_no39mLEauc2k-fJzDvAIQfeiV1bC93KTqxN_8W9VcDm3sJZInGyFxc9Gr-57isl-PEInxdAmj0Z4J3EIQsoJhT4f3z8oxje88N7gElAVDyNa-C90M2k7SoJeTJLImKW85u6T0fAON8JuBHAXFivZfH7TNYV1DenqLIqVansrTLjRut-eLbQwnLfK2nXcmcPwsJrQiMHDfk5B_0mzX-iahlMeHH4Zg9Hp-E68g!!/dz/d5/L0lDUmlTUSEhL3dHa0FKRnNBLzROV3FpQSEhL2Vu/",
+        "https://dgp.sdaia.gov.sa/wps/wcm/connect/e5bbede0-1119-4f70-b4ef-f043ce58d780/Regulation+on+Personal+Data+Transfer+Outside+the+Kingdom..pdf?MOD=AJPERES&CONVERT_TO=url&CACHEID=ROOTWORKSPACE-e5bbede0-1119-4f70-b4ef-f043ce58d780-p6OMj1M",
+        "https://dgp.sdaia.gov.sa/wps/portal/pdp/home",
+        "https://misa.gov.sa/app/uploads/2025/08/PersonalDataProtectionLaw.pdf",
+        "https://www.clydeco.com/en/insights/2026/10/sdaia-publishes-draft-amendments-to-the-pdpl",
+        "https://www.clydeco.com/es/insights/2026/03/enforcement-of-the-saudi-pdp-law"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Saudi Data and Artificial Intelligence Authority (SDAIA)",
+      "regulator_url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/home",
+      "consent_model": "opt-in",
+      "lawful_bases_required": true,
+      "dsar_sla_days": 30,
+      "dsar_notes": "Act on requests without delay and within 30 days; extendable by up to 30 more days where the request needs disproportionate effort or many requests arrive, with advance reasoned notice (Implementing Regulations Art. 3). Repetitive, manifestly unfounded or disproportionate requests may be refused with notice. A draft amendment (consultation closed 5 November 2026) would treat silence after the deadline as a refusal open to complaint.",
+      "breach_notification_hours": 72,
+      "breach_notes": "PDPL Art. 20 and Implementing Regulations Art. 24: notify SDAIA within 72 hours of becoming aware of an incident that may harm personal data, data subjects or their rights; details not yet known follow as soon as possible with reasons for delay. Notice is filed through the 'personal data breach notification' e-service on SDAIA's National Data Governance Platform. Data subjects are told without undue delay, in plain language, if the breach may damage their data or affect their rights or interests. A draft amendment would drop the harm threshold for notifying SDAIA.",
+      "dpo_mandatory_conditions": [
+        "public_entity_large_scale_processing",
+        "core_activities_regular_systematic_monitoring",
+        "core_activities_sensitive_data"
+      ],
+      "mandatory_disclosures": [
+        "Controller identity and contact details",
+        "DPO contact details where one is appointed",
+        "Legal basis and specific purpose",
+        "Retention period or the criteria for it",
+        "Data subject rights and how to exercise them",
+        "How to withdraw consent",
+        "Whether providing the data is mandatory or optional"
+      ],
+      "mandatory_ui_controls": [
+        "Simple opt-out mechanism in every direct marketing communication, with the sender clearly identified (Implementing Regulations Art. 29)"
+      ],
+      "sensitive_data_consent": "explicit-opt-in",
+      "sensitive_data_notes": "Sensitive data includes racial or ethnic origin; religious, intellectual or political belief; security and criminal data; biometric or genetic data for identification; health data; and data showing one or both parents are unknown. Explicit consent is required for sensitive data, credit data and solely automated decisions (Reg. Art. 11(2)). Legitimate interests cannot be used for sensitive data. A written DPIA is required (Reg. Art. 25).",
+      "children_age_threshold": null,
+      "children_notes": "The PDPL fixes no age. For anyone lacking full or partial legal capacity, a legal guardian exercises rights and gives consent in the person's best interest after the controller checks the guardianship (Reg. Arts. 3 and 13); the person may exercise their own rights on reaching capacity. Large-scale processing of such persons' data requires a DPIA (Reg. Art. 25).",
+      "max_penalty": "Warning or fine up to SAR 5 million per violation, doubled for repeat violations up to SAR 10 million (Art. 36). Criminal: disclosing or publishing sensitive data with intent to harm or for personal gain is punishable by up to 2 years' imprisonment and/or a fine up to SAR 3 million, which a court may double for repeat offenders (Art. 35).",
+      "consent": {
+        "profile": "gdpr_eprivacy",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "analytics": {
+            "opt_in_required": false,
+            "opt_out_link_required": false,
+            "notes": "Non-public entities may rely on legitimate interests for non-sensitive data after a documented balancing assessment and within people's reasonable expectations (Reg. Art. 16); otherwise consent is needed. There is no cookie-specific law."
+          }
+        }
+      },
+      "transfer": {
+        "adequate": [],
+        "mechanisms": [
+          "Permitted purpose (Art. 29(1)) plus conditions: no harm to national security, adequate protection in the destination as assessed by SDAIA, and minimum necessary data (Art. 29(2))",
+          "SDAIA Standard Contractual Clauses (four role-based modules) where an Art. 4 Transfer Regulation exemption applies",
+          "Binding Common Rules for intra-group central processing",
+          "Certificate of accreditation from a body licensed by SDAIA (non-sensitive data)",
+          "Extreme necessity to protect life or vital interests or to prevent, examine or treat disease (Art. 29(3))"
+        ],
+        "restricted_risk": "medium",
+        "notes": "SDAIA must publish an adequacy list (reviewed every four years) but none had been published by the latest sources checked. A transfer risk assessment is required before any transfer relying on an Art. 4 exemption and before continuous or large-scale transfers of sensitive data (Transfer Regulation v2.0, August 2024, Art. 7). SDAIA can suspend transfers."
+      },
+      "notes": "In force 14 September 2023; grace period ended 14 September 2024. SDAIA enforces through violations committees (48 decisions announced by mid-January 2026). The law kept open a possible handover of supervision to the National Data Management Office, but SDAIA remains the regulator. Saudi Central Bank powers are preserved. Controllers keep processing records for 5 years after processing ends. Draft amendments to the Implementing Regulations (consultation 6 October-5 November 2026) would add localisation and wider DPO and registration duties."
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "region": "MEA",
+      "phase": 2,
+      "status": "in_force",
+      "framework": "Protection of Personal Information Act 4 of 2013 (POPIA) & Promotion of Access to Information Act 2 of 2000 (PAIA)",
+      "effective_date": "2020-07-01",
+      "source_url": "https://www.gov.za/documents/protection-personal-information-act",
+      "sources": [
+        "https://www.gov.za/documents/protection-personal-information-act",
+        "https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf",
+        "https://inforegulator.org.za/2025/08/19/fact-sheet-handling-of-security-compromises/",
+        "https://inforegulator.org.za/wp-content/uploads/2025/08/Fact-Sheet-on-security-compromises-2.pdf",
+        "https://www.gov.za/sites/default/files/gcis_document/202603/54268gon7198.pdf",
+        "https://www.gov.za/sites/default/files/gcis_document/202504/52523gon6126.pdf",
+        "https://www.acts.co.za/protection-of-personal-information-/109__administrative_fines",
+        "https://www.insideprivacy.com/data-security/data-breaches/south-africa-introduces-mandatory-e-portal-reporting-for-data-breaches/"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Information Regulator (South Africa) (IRSA)",
+      "regulator_url": "https://inforegulator.org.za/popia/",
+      "consent_model": "opt-in",
+      "lawful_bases_required": true,
+      "dsar_sla_days": 30,
+      "dsar_notes": "POPIA s.23 only says access must be given within a reasonable time; the request procedure is PAIA's (s.25 POPIA), under which a private body must decide within 30 days, extendable once by up to 30 more days with notice. Confirming whether information is held is free; access to the record may carry a prescribed fee.",
+      "breach_notification_hours": null,
+      "breach_notes": "s.22: where there are reasonable grounds to believe personal information was accessed or acquired by an unauthorised person, the responsible party must notify the Information Regulator and the affected data subjects as soon as reasonably possible after discovery (time for law-enforcement needs and containment is allowed; reasons for delay must be given). Notices to the Regulator must be lodged online through the Regulator's eServices portal (mandatory since April 2025), using the prescribed security compromise form (SCN1) content. Data subjects are told in writing (post, email, website, news media or as the Regulator directs) with consequences, measures taken and steps they can take. Notice to data subjects may be delayed only if a law-enforcement body or the Regulator decides it would impede a criminal investigation. Operators must tell the responsible party immediately (s.21).",
+      "dpo_mandatory_conditions": [
+        "all_public_and_private_bodies_information_officer",
+        "information_officer_registered_with_regulator"
+      ],
+      "mandatory_disclosures": [
+        "Information collected and its source if not collected from the data subject",
+        "Name and address of the responsible party",
+        "Purpose of collection",
+        "Whether supplying the information is voluntary or mandatory and the consequences of not supplying it",
+        "Any law authorising or requiring the collection",
+        "Intended cross-border transfer and the recipient country's level of protection",
+        "Recipients or categories of recipients",
+        "Rights of access, correction and objection",
+        "Right to complain to the Information Regulator and its contact details"
+      ],
+      "mandatory_ui_controls": [
+        "Sender identity and a contact address to request that marketing stop, in every direct marketing communication (s.69(4))",
+        "Free, simple opportunity to object to electronic marketing at collection and in each message for existing customers (s.69(3))"
+      ],
+      "sensitive_data_consent": "opt-in",
+      "sensitive_data_notes": "Special personal information (s.26): religious or philosophical beliefs, race or ethnic origin, trade union membership, political persuasion, health, sex life, biometrics, and criminal behaviour or proceedings. Processing is prohibited unless a s.27 general authorisation (e.g. consent, legal claims, legal obligation, research, information made public by the data subject) or a category-specific exception (ss.28-33) applies. Prior authorisation from the Regulator is needed for some processing (s.57). Regulations published 6 March 2026 govern health information processed by insurers, medical schemes and administrators, managed-care organisations, pension funds and employers under s.32(6).",
+      "children_age_threshold": 18,
+      "children_notes": "A child is anyone under 18. Processing a child's personal information is prohibited unless a s.35 exception applies, mainly prior consent of a competent person (parent or guardian). Sending children's information to a country without adequate protection needs the Regulator's prior authorisation (s.57(1)(d)).",
+      "max_penalty": "Administrative fine up to ZAR 10 million per infringement notice (s.109; the Minister may adjust the cap for CPI by Gazette notice). Criminal offences: fine and/or up to 10 years' imprisonment for the s.107(a) offences (e.g. obstructing the Regulator, unlawful acts with account numbers) and up to 12 months for the s.107(b) offences. Data subjects can also claim civil damages (s.99).",
+      "consent": {
+        "profile": "notice_opt_out",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "advertising": {
+            "opt_in_required": false,
+            "opt_out_link_required": true,
+            "notes": "Cookie-based targeted ads need a lawful basis (often legitimate interests) and people can object (s.11(3)). Direct marketing by email, SMS, automated calls or fax needs prior opt-in consent unless the person is an existing customer (s.69); the 2025 amended Regulations say an opt-out mechanism is not consent, and consent may be requested only once."
+          }
+        }
+      },
+      "transfer": {
+        "adequate": [],
+        "mechanisms": [
+          "Recipient bound by a law, binding corporate rules or binding agreement giving adequate protection, including onward-transfer rules (s.72(1)(a))",
+          "Data subject consent (s.72(1)(b))",
+          "Necessary to perform a contract with the data subject or pre-contract steps (s.72(1)(c))",
+          "Necessary for a contract concluded in the data subject's interest with a third party (s.72(1)(d))",
+          "For the data subject's benefit where consent is impractical and would likely be given (s.72(1)(e))"
+        ],
+        "restricted_risk": "low",
+        "notes": "The Regulator publishes no adequacy list; the exporter assesses whether the recipient's law, BCRs or contract give substantially similar protection. Special personal information or children's information going to a non-adequate country needs the Regulator's prior authorisation (s.57(1)(d)), unless a sector code of conduct applies."
+      },
+      "notes": "Most of POPIA commenced on 1 July 2020 with a 12-month grace period; full compliance was due from 1 July 2021. Every public and private body has an Information Officer (the head of a private body by default) who may act only after being registered with the Regulator (s.55(2)). Amended POPIA Regulations took effect on publication on 17 April 2025 (direct marketing consent, free objections, fine instalment plans)."
+    }
+  ],
+  "open_questions": [
+    "ZA.dsar_sla_days: the PAIA 30-day decision period and single 30-day extension come from known PAIA ss.56-57; the PAIA text itself was not reopened today.",
+    "ZA.breach_notes: unclear whether Form SCN1 is still separately required now that eServices portal reporting is mandatory; the date the portal became the only accepted channel was not confirmed (announced 7 April 2025).",
+    "ZA.notes: the description of the 17 April 2025 amended Regulations comes from law-firm summaries; the Gazette PDF (GN 6126) was seen but not read.",
+    "AE.status: executive regulations and the Cabinet penalties decision reported as unpublished by sources dated up to 19 November 2026; the UAE legislation portal blocked automated access, so a December 2026 issuance could not be ruled out. A few low-quality sites claim issuance and a 1 January 2027 deadline; not corroborated.",
+    "AE.regulator: the AI and Data Authority was approved by the Cabinet on 14 June 2026, but no establishing decree or gazette instrument was found; whether it now formally holds the Data Office's PDPL powers is unconfirmed. No official Data Office website URL was found, so regulator_url points to the u.ae data protection laws page.",
+    "AE.children_notes: a Federal Decree-Law No. 26 of 2025 on child digital safety was mentioned by one source; its age thresholds and data rules were not verified.",
+    "AE.dsar_sla_days: DLA Piper's UAE page states one month extendable by two months, but other sources (CMS) say the PDPL sets no timescale; left null pending executive regulations.",
+    "AE.mandatory_disclosures: built from law-firm summaries; the official English text could not be fetched.",
+    "AE-DIFC.transfer.adequate: taken from Appendix 3 of the Regulations (Consolidated Version No. 2, in force 1 Sept 2023) plus the January 2026 QFC decision; the live DIFC adequacy page was not opened, so later additions (if any) are missing.",
+    "AE-DIFC.framework: DIFC consulted on amending the Data Protection Regulations (Consultation Paper No. 3 of 2026, closing 18 July 2026; reported by search results only); whether amended Regulations have been enacted is unconfirmed.",
+    "AE-DIFC.consent: Reg. 9.2.2 speaks of an opportunity to refuse or opt out while Reg. 9.2.3 requires minimum-data defaults; treating analytics and advertising cookies as opt-in is an interpretation.",
+    "AE-ADGM.source_url: the official consolidated text of the Data Protection Regulations 2021 was not located; the URL points to the ODP resources page. Section numbers for breach (ss.31-32) and fines (s.55) come from secondary sources.",
+    "AE-ADGM.transfer.conditional: on the ADGM jurisdictions page the footnote markers sit next to Argentina and Uruguay but describe PIPEDA and the DPF; mapped to CA and US by matching the EU adequacy scope.",
+    "AE-ADGM.framework: draft Data Protection Regulations (Amendment No. 1) 2025 from Consultation Paper No. 6 of 2025 appears to have been enacted with the Substantial Public Interest Rules in September 2025, but the enacted amendment text was not seen.",
+    "SA.children_age_threshold: the PDPL and Implementing Regulations refer to legal capacity, not an age; the age of full capacity under Saudi civil law (commonly 18) was not verified, so null.",
+    "SA.transfer.adequate: no SDAIA adequacy list found; the newest explicit statement seen is from late 2025, so a 2026 publication cannot be fully excluded.",
+    "SA.regulator: no decision moving PDPL supervision to the National Data Management Office was found; SDAIA is still named as enforcer in 2026 sources.",
+    "SA.source_url: the Bureau of Experts (laws.boe.gov.sa) page was seen in a law-firm citation but not opened; text was verified against the SDAIA platform and the MISA-hosted English PDF.",
+    "AE-ADGM.sensitive_data_notes: special category list taken from DLA Piper's summary (no trade union membership listed); not checked against the Regulations' definition."
+  ]
+}

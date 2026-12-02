@@ -1,0 +1,405 @@
+{
+  "jurisdictions": [
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "region": "LATAM",
+      "phase": 1,
+      "status": "in_force",
+      "framework": "Lei Geral de Proteção de Dados Pessoais (LGPD, Lei 13.709/2018)",
+      "effective_date": "2020-09-18",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+      "sources": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+        "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+        "https://www.gov.br/anpd/pt-br/assuntos/assuntos-internacionais/transferencia-internacional-de-dados",
+        "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/resolucao-no-32-decisao-de-adequacao-uniao-europeia-em-lingua-inglesa.pdf/@@display-file/file",
+        "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022",
+        "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-se-prepara-para-assumir-competencias-do-eca-digital",
+        "https://www.gov.br/mj/pt-br/assuntos/noticias/sancionado-projeto-que-fortalece-a-anpd-e-fixa-inicio-da-vigencia-do-eca-digital",
+        "https://commission.europa.eu/news-and-media/news/joint-press-statement-michael-mcgrath-and-waldemar-goncalves-ortunho-junior-director-president-2026-01-28_pt",
+        "https://www.gov.br/mcti/pt-br/acesso-a-informacao/lei-geral-de-protecao-de-dados-pessoais-lgpd/publicacoes-defeso-2026/resposta-a-incidentes.pdf"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Agência Nacional de Proteção de Dados (ANPD)",
+      "regulator_url": "https://www.gov.br/anpd/",
+      "consent_model": "opt-in",
+      "lawful_bases_required": true,
+      "dsar_sla_days": 15,
+      "dsar_notes": "Confirmation of processing or access: in simplified form immediately, or as a clear and complete statement within 15 days of the data subject's request (Art. 19, II). The complete statement covers origin, absence of records, criteria used and purposes.",
+      "breach_notification_hours": 72,
+      "breach_notes": "Resolution CD/ANPD 15/2024: when a security incident may cause relevant risk or damage to data subjects, the controller notifies the ANPD and the affected data subjects within 3 business days of learning that personal data were affected (stored here as 72 h; business days make the real window longer). Missing details may be added within 20 business days. Keep an incident record for at least 5 years.",
+      "dpo_mandatory_conditions": [
+        "controller_not_small_processing_agent",
+        "small_processing_agent_with_high_risk_processing"
+      ],
+      "mandatory_disclosures": [
+        "Specific purpose of processing",
+        "Form and duration of processing",
+        "Controller identity and contact details",
+        "Shared data and the purpose of sharing",
+        "Responsibilities of the processing agents",
+        "Data subject rights (Art. 18)",
+        "Identity and contact of the encarregado (DPO), published clearly"
+      ],
+      "mandatory_ui_controls": [
+        "Communication channel for data subject requests (required even where the encarregado is waived)"
+      ],
+      "sensitive_data_consent": "explicit-opt-in",
+      "sensitive_data_notes": "Sensitive data: racial or ethnic origin, religious belief, political opinion, union or religious, philosophical or political organization membership, health or sex life, genetic or biometric data. Needs specific and highlighted consent for specific purposes, or one of the narrower Art. 11 bases; legitimate interest cannot be used. ANPD can require a data protection impact report.",
+      "children_age_threshold": 12,
+      "children_notes": "Children (under 12 under Brazil's child statute) need specific, highlighted consent from at least one parent or legal guardian (Art. 14, s.1); all processing of children's and adolescents' data must be in their best interest. ECA Digital (Lei 15.211/2025), in force 2026-03-17 and enforced by the ANPD, adds age assurance, parental supervision and advertising duties for digital services used by minors.",
+      "max_penalty": "Simple fine up to 2% of the revenue of the private legal entity, group or conglomerate in Brazil in the prior fiscal year, net of taxes, capped at BRL 50,000,000 per infraction; daily fines subject to the same cap; also publicization, blocking or deletion of data, and partial or total suspension or ban of processing (Art. 52). Sanctions in force since 2021-08-01.",
+      "consent": {
+        "profile": "gdpr_eprivacy",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "analytics": {
+            "opt_in_required": false,
+            "opt_out_link_required": true,
+            "notes": "No ePrivacy-style cookie law; analytics can rest on legitimate interest with a balancing test and an easy opt-out, otherwise consent."
+          }
+        }
+      },
+      "transfer": {
+        "adequate": [
+          "@EEA"
+        ],
+        "mechanisms": [
+          "ANPD standard contractual clauses (Resolution CD/ANPD 19/2024, Annex II), used without changes",
+          "Specific contractual clauses approved by the ANPD",
+          "Binding corporate rules approved by the ANPD",
+          "Other Art. 33 bases (e.g., specific and highlighted consent, international cooperation, contract performance)"
+        ],
+        "restricted_risk": "medium",
+        "notes": "Resolution CD/ANPD 32/2026 (2026-01-26) recognizes the EU (all member states, Iceland, Liechtenstein, Norway and EU bodies) as adequate; it excludes public-security, defense and criminal-enforcement transfers and is reviewed within 4 years. The EU adopted its own adequacy decision for Brazil at the same time, making it mutual. Contracts in force had 12 months from publication of Resolution 19/2024 to adopt the ANPD SCCs (2025-08-23). No other adequacy decisions, equivalent SCCs or BCR approvals exist yet."
+      },
+      "notes": "The ANPD became a regulatory agency (Lei 15.352/2026, converting MP 1.317/2025) linked to the Ministry of Justice, and it also enforces ECA Digital. An encarregado (DPO) is required for controllers; small processing agents (Resolution 2/2022) may skip it but must offer a channel for data subjects, unless they carry out high-risk processing. LGPD applies to processing in Brazil, offering goods or services to people in Brazil, or data collected in Brazil."
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "region": "North America",
+      "phase": 1,
+      "status": "in_force",
+      "framework": "Personal Information Protection and Electronic Documents Act (PIPEDA), Part 1",
+      "effective_date": "2001-01-01",
+      "source_url": "https://laws-lois.justice.gc.ca/eng/acts/P-8.6/FullText.html",
+      "sources": [
+        "https://laws-lois.justice.gc.ca/eng/acts/P-8.6/FullText.html",
+        "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2018-64/FullText.html",
+        "https://www.priv.gc.ca/en/privacy-topics/business-privacy/breaches-and-safeguards/privacy-breaches-at-your-business/gd_pb_201810/",
+        "https://www.parl.ca/legisinfo/en/bill/45-1/C-36",
+        "https://www.dlapiper.com/en/insights/publications/2026/06/canada-tables-bill-c36-the-protecting-privacy-and-consumer-data-act",
+        "https://oipc.ab.ca/resources/privacy-breaches/",
+        "https://www.alberta.ca/modernizing-albertas-personal-information-protection-act-albertan-survey",
+        "https://gowlingwlg.com/en/insights-resources/articles/2024/alberta-and-british-columbia-privacy-law-2024-year-in-review"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Office of the Privacy Commissioner of Canada (OPC)",
+      "regulator_url": "https://www.priv.gc.ca/",
+      "consent_model": "opt-in",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 30,
+      "dsar_notes": "Respond with due diligence and within 30 days of receipt (s. 8(3)). Extension of up to 30 more days if meeting the limit would unreasonably interfere with operations or consultations are needed, or longer to convert to an alternative format; the extension notice must go out within the first 30 days (s. 8(4)). No answer in time is a deemed refusal.",
+      "breach_notification_hours": null,
+      "breach_notes": "Breach of security safeguards creating a real risk of significant harm (RROSH): report to the OPC as soon as feasible after determining the breach occurred (s. 10.1), notify affected individuals directly as soon as feasible, and notify other organizations or government institutions that can reduce the harm. Keep a record of every breach, reportable or not, for 24 months from the day the breach is determined (Breach of Security Safeguards Regulations s. 6). Knowingly failing to report, notify or keep records is an offence.",
+      "dpo_mandatory_conditions": [
+        "all_organizations"
+      ],
+      "mandatory_disclosures": [
+        "Purposes identified at or before collection",
+        "Name or title and contact of the individual accountable for compliance",
+        "How to request access to personal information",
+        "Types of personal information held and general account of its use",
+        "What information is shared with related organizations and third parties"
+      ],
+      "mandatory_ui_controls": [],
+      "sensitive_data_consent": "explicit-opt-in",
+      "sensitive_data_notes": "PIPEDA has no closed list; sensitivity depends on context, with health and financial data generally sensitive. Express consent is generally required for sensitive information, and sensitivity raises the safeguards required and weighs toward a real risk of significant harm in breach assessments.",
+      "children_age_threshold": 13,
+      "children_notes": "PIPEDA sets no age. The OPC's position is that children under 13 generally cannot give meaningful consent, so a parent or guardian consents; older minors' capacity depends on context. Quebec sets 14 by statute (see CA-QC).",
+      "max_penalty": "Fines up to CAD 100,000 (indictable) or CAD 10,000 (summary conviction) per offence for knowingly breaching breach-reporting, notification or record-keeping duties, obstructing the Commissioner, or retaliating against whistleblowers (PIPEDA s. 28). The OPC cannot impose administrative penalties; it investigates, makes findings, and refers offences to the Attorney General.",
+      "consent": {
+        "profile": "notice_opt_out",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "advertising": {
+            "opt_in_required": false,
+            "opt_out_link_required": true,
+            "notes": "OPC guidance accepts opt-out consent for online behavioural advertising only for non-sensitive data, with clear notice at collection, an easy and persistent opt-out, and no tracking of children; otherwise express consent."
+          },
+          "ai_training": {
+            "opt_in_required": true,
+            "opt_out_link_required": false,
+            "notes": "Using personal information for a new purpose such as model training needs consent for that purpose; implied consent may suffice only for non-sensitive data within reasonable expectations, express consent for sensitive data."
+          }
+        }
+      },
+      "transfer": {
+        "adequate": [],
+        "mechanisms": [
+          "Accountability: contract or other means ensuring comparable protection by the foreign processor",
+          "Transparency: tell individuals their data may be processed abroad and be accessible to foreign authorities"
+        ],
+        "restricted_risk": "low",
+        "notes": "PIPEDA has no adequacy list or transfer approval. The transferring organization stays accountable for information sent to third parties for processing, in Canada or abroad. Quebec adds a privacy impact assessment and written agreement for transfers outside Quebec (see CA-QC). The EU recognizes Canada (PIPEDA-covered commercial organizations) as adequate."
+      },
+      "sub_jurisdictions": [
+        "CA-QC",
+        "CA-AB",
+        "CA-BC"
+      ],
+      "notes": "Alberta and BC private-sector PIPAs are deemed substantially similar and replace PIPEDA Part 1 for in-province activity; PIPEDA still governs federal works and cross-border flows. Alberta PIPA has mandatory breach notice to its Commissioner (RROSH) and is under review. Bill C-27 died on prorogation in January 2025. Its successor, Bill C-36 (Protecting Privacy and Consumer Data Act), tabled 2026-06-15, would replace PIPEDA Part 1 and create a Digital Safety and Data Protection Commission; it is at second reading (debated 2026-11-30)."
+    },
+    {
+      "code": "CA-QC",
+      "name": "Quebec",
+      "region": "North America",
+      "phase": 1,
+      "status": "in_force",
+      "framework": "Act respecting the protection of personal information in the private sector (CQLR c. P-39.1), as amended by Law 25 (2021, c. 25)",
+      "effective_date": "2023-09-22",
+      "source_url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1",
+      "sources": [
+        "https://www.cai.gouv.qc.ca/uploads/pdfs/CAI_LSP_Version_ADMIN.pdf",
+        "https://www.cai.gouv.qc.ca/protection-renseignements-personnels/information-entreprises-privees/incidents-confidentialite-mesures-securite-entreprises",
+        "https://www.cai.gouv.qc.ca/uploads/pdfs/CAI_GU_EFVP.pdf",
+        "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1",
+        "https://gowlingwlg.com/en/insights-resources/articles/2022/law-25-the-cost-of-a-privacy-breach-just-went-up"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Commission d'accès à l'information du Québec (CAI)",
+      "regulator_url": "https://www.cai.gouv.qc.ca/",
+      "consent_model": "opt-in",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 30,
+      "dsar_notes": "The person in charge of protection of personal information must answer access or rectification requests in writing within 30 days of receipt; no answer in time is a deemed refusal (s. 32). No extension is provided. Since 2024-09-22, computerized data collected from the person must on request be released in a structured, commonly used technological format.",
+      "breach_notification_hours": null,
+      "breach_notes": "Confidentiality incident (unauthorized access, use or disclosure, loss, or other breach of protection): take reasonable steps to reduce the risk. If there is a risk of serious injury, notify the CAI promptly using its form, and notify each person whose information is involved (s. 3.5). Notice to individuals may be withheld only while it could hamper a criminal or regulatory investigation. Keep a register of every incident, including non-serious ones, for at least 5 years after the business became aware of it; give the CAI a copy on request.",
+      "dpo_mandatory_conditions": [
+        "all_enterprises"
+      ],
+      "mandatory_disclosures": [
+        "Purposes and means of collection",
+        "Rights of access, rectification and consent withdrawal",
+        "Third parties or categories of third parties receiving the information",
+        "Possibility of communication outside Quebec",
+        "Use of technology that can identify, locate or profile the person, and how to activate those functions",
+        "Governance policy in plain language published on the website",
+        "Title and contact details of the person in charge of protection of personal information",
+        "Notice when a decision is based exclusively on automated processing, with factors on request"
+      ],
+      "mandatory_ui_controls": [
+        "Highest-privacy settings by default for technological products or services (s. 9.1; cookie settings excluded)",
+        "Identification, location and profiling functions off until the person activates them (s. 8.1)"
+      ],
+      "sensitive_data_consent": "explicit-opt-in",
+      "sensitive_data_notes": "Sensitive information is information that, by its nature (medical, biometric or otherwise intimate) or the context of its use, carries a high reasonable expectation of privacy. Consent for it must be express (s. 12). A privacy impact assessment is required for information-system projects and transfers outside Quebec, and its depth scales with sensitivity.",
+      "children_age_threshold": 14,
+      "children_notes": "Information about a minor under 14 may not be collected from the minor without consent of the parent or tutor unless the collection is clearly in the minor's interest (s. 4.1). Consent for under-14s is given by the parent or tutor; minors 14 and over can consent themselves (s. 14).",
+      "max_penalty": "Administrative monetary penalties up to CAD 10,000,000 or 2% of prior-year worldwide turnover, whichever is greater (CAD 50,000 for individuals) (s. 90.12). Penal fines CAD 15,000 to 25,000,000 or 4% of worldwide turnover, whichever is greater (CAD 5,000-100,000 for individuals), doubled for repeat offences (s. 91, 92.1). Punitive damages of at least CAD 1,000 for intentional or grossly negligent violations (s. 93.1).",
+      "consent": {
+        "profile": "opt_in_consent",
+        "honor_gpc_signal": false,
+        "tracking": {
+          "analytics": {
+            "opt_in_required": true,
+            "opt_out_link_required": false,
+            "notes": "Treated as opt-in because s. 8.1 requires identification, location and profiling functions to be off until activated; purely aggregate measurement without those functions may fall outside s. 8.1."
+          }
+        }
+      },
+      "transfer": {
+        "adequate": [],
+        "mechanisms": [
+          "Privacy impact assessment before communicating outside Quebec, showing adequate protection (s. 17)",
+          "Written agreement reflecting the assessment results and agreed risk-mitigation terms"
+        ],
+        "restricted_risk": "medium",
+        "notes": "Applies to any communication outside Quebec, including other Canadian provinces, and to outsourcing collection, use, communication or storage to a body outside Quebec. The assessment weighs sensitivity, purpose, safeguards incl. contractual ones, and the destination's legal regime. If protection would not be adequate, the transfer may not proceed. There is no whitelist.",
+        "domestic_free": false
+      },
+      "notes": "Law 25 phased in on 2022-09-22 (person in charge, incident notice), 2023-09-22 (most obligations, penalties) and 2024-09-22 (portability). The person with the highest authority in the enterprise is the person in charge of protection of personal information by default and may delegate in writing; the title and contact details must be published on the website. The CAI can bring penal proceedings within 5 years of an offence."
+    },
+    {
+      "code": "US-CA",
+      "name": "California",
+      "region": "North America",
+      "phase": 1,
+      "status": "in_force",
+      "framework": "California Consumer Privacy Act (CCPA) as amended by the California Privacy Rights Act (CPRA); CCPA Regulations (Cal. Code Regs. tit. 11, s.7000 et seq.)",
+      "effective_date": "2020-01-01",
+      "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CIV&division=3.&title=1.81.5.&part=4.&chapter=&article=",
+      "sources": [
+        "https://cppa.ca.gov/regulations/cpi_adjustment.html",
+        "https://www.cppa.ca.gov/announcements/2025/20250923.html",
+        "https://cppa.ca.gov/regulations/ccpa_updates.html",
+        "https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf",
+        "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=1798.120&lawCode=CIV",
+        "https://oag.ca.gov/privacy/databreach/reporting",
+        "https://privacy.ca.gov/drop/",
+        "https://privacy.ca.gov/2026/07/drop-data-broker-deletions-how-do-they-work/",
+        "https://cppa.ca.gov/announcements/2025/20251008_2.html",
+        "https://www.hunton.com/privacy-and-cybersecurity-law-blog/california-updates-data-breach-notification-timeline-requirements",
+        "https://www.dataprotectionreport.com/2025/11/california-tightens-data-breach-notification-timelines-imposes-30-day-notice-requirement/",
+        "https://www.hklaw.com/en/insights/publications/2026/10/the-privacy-bills-that-are-becoming-law-in-california"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "California Privacy Protection Agency (CPPA); California Attorney General (AG) also enforces",
+      "regulator_url": "https://cppa.ca.gov/",
+      "consent_model": "opt-out",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 45,
+      "dsar_notes": "Requests to know, delete and correct: respond within 45 calendar days, extendable once by 45 more days (90 total) if the consumer is told within the first 45. Confirm receipt within 10 business days; act on opt-out of sale/sharing and limit requests within 15 business days. From 2027-01-01 (SB 923) deletion also covers personal information obtained from other sources, and online-only businesses must offer an online request method.",
+      "breach_notification_hours": 1080,
+      "breach_notes": "Separate statute: Cal. Civ. Code 1798.82 (businesses; 1798.29 for agencies), amended by SB 446 (signed 2025-10-03, effective 2026-01-01). Notify affected California residents within 30 calendar days of discovering or being told of the breach, subject to delay for legitimate law-enforcement needs. If more than 500 residents are notified, send a sample copy of the notice to the Attorney General within 15 calendar days of notifying residents. 1080 h = 30 + 15 days, the latest AG deadline counted from discovery. CCPA 1798.150 private right of action for breaches caused by unreasonable security: USD 107-799 per consumer per incident or actual damages.",
+      "dpo_mandatory_conditions": [],
+      "mandatory_disclosures": [
+        "Notice at collection: categories of personal and sensitive personal information, purposes, whether sold or shared, retention period per category",
+        "Privacy policy updated at least every 12 months: sources, purposes, categories disclosed, sold or shared and to whom",
+        "Consumer rights and how to exercise them, incl. authorized agents",
+        "Notice of right to opt out of sale/sharing and right to limit use of sensitive personal information",
+        "Notice of financial incentive (where offered)",
+        "Pre-use notice for ADMT used for significant decisions (from 2027-01-01)"
+      ],
+      "mandatory_ui_controls": [
+        "\"Do Not Sell or Share My Personal Information\" link (or the alternative opt-out link)",
+        "\"Limit the Use of My Sensitive Personal Information\" link (when sensitive data is used beyond permitted purposes)",
+        "Honor opt-out preference signals such as Global Privacy Control",
+        "Two or more methods to submit requests (online method required for online-only businesses from 2027-01-01)",
+        "ADMT opt-out and access for significant decisions (from 2027-01-01, with exceptions)"
+      ],
+      "sensitive_data_consent": "opt-out",
+      "sensitive_data_notes": "Sensitive personal information includes government IDs, account log-ins, financial account data with credentials, precise geolocation, racial or ethnic origin, citizenship or immigration status, religious or philosophical beliefs, union membership, contents of mail, email and texts, genetic data, biometric data used for identification, health, sex life or sexual orientation, and neural data. Consumers can limit its use to permitted purposes. Under the 2025 regulations, processing sensitive personal information requires a risk assessment from 2026-01-01.",
+      "children_age_threshold": 16,
+      "children_notes": "A business with actual knowledge (wilful disregard counts) may not sell or share data of consumers under 16 without opt-in: the consumer's own at 13-15, a parent's or guardian's under 13. After a refusal, wait 12 months before asking again. Violations involving minors under 16 carry the higher USD 7,988 penalty. AB 2246 (2026) replaces the Age-Appropriate Design Code with duties for services likely accessed by under-18s from 2027-01-01.",
+      "max_penalty": "Administrative fines and civil penalties up to USD 2,663 per violation, or USD 7,988 per intentional violation or violation involving a consumer under 16 (Civ. Code 1798.155 and 1798.199.90; CPI-adjusted 2025-01-01, adjusted every odd-numbered year, next 2027-01-01). Data-breach private actions: USD 107-799 per consumer per incident or actual damages (1798.150).",
+      "consent": {
+        "profile": "us_state_opt_out",
+        "honor_gpc_signal": true,
+        "gpc_notes": "CCPA regulations (s.7025) require treating opt-out preference signals such as GPC as a valid request to opt out of sale/sharing. AB 566 (Opt Me Out Act) requires browsers to offer such a signal from 2027-01-01.",
+        "tracking": {
+          "advertising": {
+            "opt_in_required": false,
+            "opt_out_link_required": true,
+            "notes": "Cross-context behavioral advertising is 'sharing'. Opt-out link plus GPC honoring; opt-in required where the business knows the consumer is under 16."
+          },
+          "ai_training": {
+            "opt_in_required": false,
+            "opt_out_link_required": false,
+            "notes": "2025 regulations: a risk assessment is required before processing personal information to train ADMT for significant decisions or facial, emotion or identity-verification technology. Using ADMT for significant decisions needs a pre-use notice and opt-out from 2027-01-01."
+          }
+        }
+      },
+      "transfer": {
+        "same_as": "US-FEDERAL"
+      },
+      "notes": "Applies to for-profit businesses doing business in CA with revenue over USD 26,625,000 (2025 CPI figure), or that buy, sell or share data of 100,000+ consumers or households, or earn 50%+ of revenue from selling or sharing it. 2025 CPPA rules (in force 2026-01-01): risk assessments from 2026 (attestation due 2028-04-01), ADMT from 2027-01-01, cybersecurity audit certifications due 1 April 2028/2029/2030 by revenue tier. Delete Act: registered data brokers must process DROP deletion requests at least every 45 days since 2026-08-01."
+    },
+    {
+      "code": "US-FEDERAL",
+      "name": "United States (federal)",
+      "region": "North America",
+      "phase": 1,
+      "status": "in_force",
+      "framework": "Federal sectoral baseline: HIPAA Privacy, Security & Breach Notification Rules; COPPA & COPPA Rule; GLBA (Privacy & Safeguards Rules); FERPA; FTC Act s.5; DOJ Data Security Program (28 CFR Part 202); PADFA 2024",
+      "effective_date": "2003-04-14",
+      "source_url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164",
+      "sources": [
+        "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.524",
+        "https://public-inspection.federalregister.gov/2026-23429.pdf",
+        "https://www.hhs.gov/hipaa/for-professionals/breach-notification/breach-reporting/index.html",
+        "https://www.govinfo.gov/content/pkg/FR-2026-01-28/html/2026-01688.htm",
+        "https://public-inspection.federalregister.gov/2026-21524.pdf",
+        "https://www.govinfo.gov/content/pkg/FR-2025-01-17/html/2025-01361.htm",
+        "https://public-inspection.federalregister.gov/2026-18853.pdf",
+        "https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule",
+        "https://www.ftc.gov/business-guidance/blog/2024/05/safeguards-rule-notification-requirement-now-effect",
+        "https://www.justice.gov/nsd/media/1415006/dl",
+        "https://www.ftc.gov/news-events/news/press-releases/2026/02/ftc-reminds-data-brokers-their-obligations-comply-padfaa",
+        "https://www.ftc.gov/legal-library/browse/statutes/protecting-americans-data-foreign-adversaries-act-2024-padfaa",
+        "https://www.law.cornell.edu/cfr/text/28/202.205",
+        "https://www.law.cornell.edu/cfr/text/28/202.401",
+        "https://www.faegredrinker.com/en/insights/publications/2026/11/hhs-office-of-civil-rights-revises-the-hipaa-privacy-rule",
+        "https://www.hklaw.com/en/insights/publications/2026/11/at-last-final-hipaa-rules-to-promote-coordinated-care",
+        "https://www.alston.com/en/insights/publications/2026/07/hhs-delays-hipaa-security-rule-2027"
+      ],
+      "last_verified": "2026-12-02",
+      "regulator": "Federal Trade Commission (FTC); HHS Office for Civil Rights (OCR) for HIPAA; DOJ National Security Division (NSD) for the Data Security Program",
+      "regulator_url": "https://www.ftc.gov/",
+      "consent_model": "notice",
+      "lawful_bases_required": false,
+      "dsar_sla_days": 30,
+      "dsar_notes": "No general federal access right. HIPAA right of access (45 CFR 164.524): act within 30 days of the request, with one extension of up to 30 days if the individual gets written reasons within the first 30. A final Privacy Rule published 2026-11-19 (effective 2027-01-18, compliance 2027-07-17) cuts this to as soon as practicable and no later than 15 calendar days, still with one 30-day extension; a shorter state deadline counts as what is practicable, and portal access must be free. FERPA gives parents and eligible students access to education records under its own timeline.",
+      "breach_notification_hours": 1440,
+      "breach_notes": "No general federal breach statute; state laws apply. HIPAA Breach Notification Rule (45 CFR 164.400-414): notify individuals without unreasonable delay and within 60 days of discovery; notify HHS within 60 days if 500+ people are affected, or within 60 days after the end of the calendar year for smaller breaches; notify prominent media when more than 500 residents of one state or jurisdiction are affected. Business associates tell the covered entity. GLBA Safeguards Rule (16 CFR 314.4(j), in force since May 2024): non-bank financial institutions notify the FTC within 30 days of discovering unauthorized acquisition of unencrypted data of 500+ consumers. The 1440 h value is HIPAA's 60-day HHS deadline.",
+      "dpo_mandatory_conditions": [
+        "hipaa_covered_entity_privacy_and_security_official",
+        "glba_financial_institution_qualified_individual"
+      ],
+      "mandatory_disclosures": [
+        "HIPAA Notice of Privacy Practices (covered entities)",
+        "GLBA initial and annual privacy notice, incl. opt-out right where data is shared with nonaffiliated third parties",
+        "COPPA online notice and direct notice to parents",
+        "FTC Act s.5: privacy statements must be accurate and not misleading"
+      ],
+      "mandatory_ui_controls": [
+        "GLBA opt-out method before sharing with nonaffiliated third parties (when such sharing occurs)",
+        "COPPA verifiable parental consent flow and parental review/deletion mechanism (child-directed services)"
+      ],
+      "sensitive_data_consent": "notice",
+      "sensitive_data_notes": "No general federal sensitive-data category. Sector rules: HIPAA requires written authorization for uses of PHI outside treatment, payment and operations, and always for marketing and sale of PHI; COPPA requires parental consent for under-13 data; GLBA gives an opt-out for sharing nonpublic personal information. The FTC treats health, precise location and similar data as sensitive in s.5 enforcement. DSP and PADFA restrict foreign access to sensitive data (see transfer).",
+      "children_age_threshold": 13,
+      "children_notes": "COPPA: operators of child-directed services, or with actual knowledge they collect from children under 13, need verifiable parental consent. Amended COPPA Rule published 2025-04-22, effective 2025-06-23, general compliance date 2026-04-22: separate parental consent for disclosures to third parties (e.g., targeted ads), a written data retention policy and a written information security program. FERPA rights pass to the student at 18 or on entering postsecondary education.",
+      "max_penalty": "HIPAA civil money penalties (45 CFR 160.404, 2025 inflation adjustment published 2026-01-28): USD 145 to 73,011 per violation depending on culpability tier, up to USD 2,190,294 per calendar year for identical violations (uncorrected willful neglect: USD 73,011 minimum). COPPA, PADFA and other FTC rule violations: up to USD 53,088 per violation (16 CFR 1.98). There is no 2026 inflation adjustment: OMB memo M-26-11 cancelled it, so HHS (notice of 2026-10-21) and the FTC (notice of 2026-09-15) keep the 2025 amounts.",
+      "consent": {
+        "profile": "notice_opt_out",
+        "honor_gpc_signal": false,
+        "gpc_notes": "No federal requirement; several state laws (e.g., California) require honoring universal opt-out signals."
+      },
+      "transfer": {
+        "adequate": [
+          "*"
+        ],
+        "mechanisms": [
+          "CISA security requirements, due diligence, audits and records for restricted transactions (vendor, employment, non-passive investment) with countries of concern (28 CFR Part 202)",
+          "Sectoral contracts and safeguards (e.g., HIPAA business associate agreements, GLBA service-provider oversight)",
+          "FTC Act s.5: transfers must match privacy promises"
+        ],
+        "prohibited": {
+          "@US_COUNTRIES_OF_CONCERN": {
+            "note": "DOJ Data Security Program (EO 14117, 28 CFR Part 202; in force 2025-04-08, due diligence/audit/reporting duties from 2025-10-06). Prohibited: data brokerage of government-related data or bulk US sensitive personal data with a country of concern or covered person (and with other foreign persons unless the contract bars onward transfer), and any transaction giving access to bulk human 'omic data or human biospecimens. Restricted (allowed only with CISA security requirements, due diligence, audits and records): vendor, employment and non-passive investment agreements. Bulk = more than, over 12 months: 100 persons (genomic), 1,000 (other 'omic, biometric), 1,000 devices (precise geolocation), 10,000 (health, financial), 100,000 (covered personal identifiers); government-related data has no volume threshold. PADFA 2024 (FTC): data brokers may not make sensitive data of US individuals available to CN, RU, IR, KP or entities they control (Cuba and Venezuela are not covered).",
+            "data_categories": [
+              "sensitive"
+            ]
+          }
+        },
+        "restricted_risk": "low",
+        "notes": "Outside the DSP and PADFA, US federal law does not restrict exporting personal data; obligations come from sector rules, contracts and FTC enforcement of privacy promises. Purely domestic US-to-US transfers are outside the DSP unless the recipient is a designated covered person."
+      },
+      "notes": "No comprehensive federal privacy law; this record is the sectoral floor and state laws add to it (see US-CA). FTC Act s.5 reaches most businesses: privacy statements must be truthful, and the FTC treats material retroactive changes without consent as unfair. HIPAA Security Rule overhaul (NPRM Jan 2025) is still not final; OCR's agenda targets July 2027. The 2024 reproductive-health Privacy Rule was largely vacated in 2025 (Purl v. HHS)."
+    }
+  ],
+  "open_questions": [
+    "US-FEDERAL.effective_date: there is no single main law; 2003-04-14 (HIPAA Privacy Rule compliance date) is from memory and was not re-checked today",
+    "US-FEDERAL.transfer: PADFA's effective date (2024-06-23, 60 days after enactment on 2024-04-24) is not stated on the FTC pages opened; the date is from memory",
+    "US-FEDERAL.transfer: the rule that government-related data has no bulk threshold comes from the DSP's design; the 28 CFR 202.222 definition was not opened today",
+    "US-FEDERAL.max_penalty: amounts are the 45 CFR 160.404 regulatory table; HHS's 2019 enforcement-discretion notice (lower annual caps for tiers 1-3) was not checked",
+    "US-FEDERAL.dsar_notes: the 2026 final rule's dates (effective 2027-01-18, compliance 2027-07-17) are computed from the 2026-11-19 publication and the 60/240-day DATES text; the published 45 CFR 164.524 text was not opened",
+    "US-CA.breach_notification_hours: leginfo blocked automated access, so SB 446's deadlines (30 days to residents, AG sample copy within 15 days of resident notice) come from law-firm summaries. 1080 h (30+15 days) is derived, and it is unclear whether time to determine scope or restore systems extends the 30 days",
+    "US-CA.effective_date: 2020-01-01 (CPRA amendments 2023-01-01) is from memory and was not re-checked today",
+    "US-CA.dsar_notes: the regulatory 10-business-day receipt confirmation and 15-business-day opt-out deadlines were not re-checked today",
+    "US-CA.consent: GPC duty cited to CCPA regs s.7025 from memory; the regulation text was not opened",
+    "CA.effective_date: PIPEDA Part 1 commencement (2001-01-01, fully applicable 2004-01-01) is from memory",
+    "CA.children_age_threshold: 13 rests on OPC guidance, not statute; the guidance page was not opened today",
+    "CA.consent: the OBA opt-out conditions and AI-training consent view come from OPC guidance, not re-checked today",
+    "CA.notes: BC PIPA breach reporting was described as voluntary in an early-2025 source; its 2026 status was not checked (web search budget exhausted)",
+    "CA-QC: no check for 2025-2026 amendments to P-39.1 (web search budget exhausted). LegisQuebec blocked automated access, so provisions were checked against the CAI's administrative consolidation dated 2023-03-14, which has no official value",
+    "CA-QC.consent.tracking.analytics: whether ordinary analytics cookies fall under s. 8.1 (functions off by default) is unsettled; the record treats them as opt-in",
+    "BR.transfer: the SCC adoption deadline of 2025-08-23 assumes Resolution 19/2024 was published on 2024-08-23; the ANPD page states only that the deadline is 12 months from publication",
+    "BR.breach_notes: 5-year incident-record retention (Res. 15/2024 art. 10) was seen only in a government guide, not in the resolution text",
+    "BR.consent.tracking.analytics: ANPD cookie guidance (legitimate interest possible for analytics) was not re-checked today",
+    "BR.effective_date: 2020-09-18 is from memory; only Art. 65's 24-month rule and the 2021-08-01 sanctions date were checked"
+  ]
+}

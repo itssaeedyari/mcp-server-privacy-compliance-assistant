@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "privacy": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-privacy-compliance-assistant"
+      ]
+    },
+    "asvs": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-asvs-security-assistant"
+      ]
+    },
+    "pci-dss": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-pci-dss-compliance-assistant"
+      ]
+    }
+  }
+}

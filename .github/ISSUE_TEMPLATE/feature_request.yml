@@ -1,0 +1,22 @@
+name: Feature or jurisdiction request
+description: Suggest a new jurisdiction, field or tool improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should it do?
+      description: For a new jurisdiction, name the law and its official source.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Before submitting
+      options:
+        - label: This request contains no real personal data, secrets or credentials.
+          required: true
