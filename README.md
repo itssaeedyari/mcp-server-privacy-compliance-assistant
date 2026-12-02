@@ -3,6 +3,7 @@
 <!-- mcp-name: io.github.itssaeedyari/mcp-server-privacy-compliance-assistant -->
 
 [![CI](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/itssaeedyari/mcp-server-privacy-compliance-assistant)](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases)
 [![License](https://img.shields.io/github/license/itssaeedyari/mcp-server-privacy-compliance-assistant)](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/blob/main/LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Status](https://img.shields.io/badge/status-experimental-yellow)
