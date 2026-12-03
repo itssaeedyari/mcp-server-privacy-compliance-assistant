@@ -81,6 +81,8 @@ pip, Docker, installing from source and configuration are covered in [Installati
 
 The [OWASP ASVS](https://github.com/itssaeedyari/mcp-server-asvs-security-assistant) and [PCI DSS](https://github.com/itssaeedyari/mcp-server-pci-dss-compliance-assistant) assistants cover application security and payment card data. Connect all three for a product review that covers privacy law, secure design and card data: see [`examples/all_servers.json`](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/blob/main/examples/all_servers.json) and [Working with the Security Assistants](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/wiki/Working-with-the-Security-Assistants).
 
+For HIPAA, the two servers split the work: this one covers the Privacy and Breach Notification Rules (under `US-FEDERAL`), and the ASVS assistant, from version 0.2.0, maps the Security Rule's safeguards to application security requirements with its `get_hipaa_mapping` tool.
+
 ## Example result
 
 `evaluate_cross_border_transfer("GB", "US")`, shortened:
