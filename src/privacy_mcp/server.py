@@ -172,15 +172,19 @@ def evaluate_cross_border_transfer(origin_code: str, destination_code: str, data
     the answer is not adequate, or the user needs to act on it: it adds the reason, the legal mechanisms required
     (e.g. EU SCCs, UK IDTA, China CAC security assessment), warnings and sources. data_category (standard,
     sensitive or children) matters for some rules, such as the US ban on sending bulk sensitive data to countries
-    of concern. fallback: true means the origin has no record and the EU GDPR baseline was used. Codes as in
-    get_jurisdiction_compliance."""
+    of concern. fallback: true means the origin has no record and the EU GDPR baseline was used.
+    own_law_not_covered: true means the origin is a state or province with its own privacy law, which the registry
+    does not cover: the verdict is its country's, a baseline only. Codes as in get_jurisdiction_compliance."""
     result = get_registry().evaluate_transfer(origin_code, destination_code, data_category)
     if detail:
         return compact(_advisory(result))
     lean = {"id": canonical(result["origin"]["code"], "TRANSFER"), "to": result["destination"]["code"],
             "status": result["adequacy_status"], "risk": result["risk_level"]}
-    if result.get("routing", {}).get("fallback_applied"):
+    routing = result.get("routing", {})
+    if routing.get("fallback_applied"):
         lean["fallback"] = True
+    if routing.get("own_law_not_covered"):  # the only other case where the verdict may not be the law that applies
+        lean["own_law_not_covered"] = True
     return compact(_advisory(lean, full=False))
 
 

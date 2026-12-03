@@ -215,6 +215,16 @@ def test_transfer_fallback_is_flagged():
     assert lean["id"] == "PRIVACY:EU:TRANSFER" and lean["fallback"] is True
 
 
+def test_transfer_from_a_province_with_its_own_law_is_flagged():
+    for origin in ("CA-AB", "CA-BC", "PRIVACY:CA-AB"):
+        lean = json.loads(server.evaluate_cross_border_transfer(origin, "US"))
+        assert lean["id"] == "PRIVACY:CA:TRANSFER" and lean["own_law_not_covered"] is True and "fallback" not in lean
+    # the country's law is the one that applies: nothing to flag
+    for origin in ("CA", "CA-ON", "CA-QC", "US-WY", "US", "DE-BY"):
+        lean = json.loads(server.evaluate_cross_border_transfer(origin, "CN"))
+        assert set(lean) == {"advisory_only", "id", "to", "status", "risk"}, origin
+
+
 def test_unknown_codes_are_refused_not_guessed():
     for bad in ("PRIVACY:", "PRIVACY:CALIFORNIA", "PCI-DSS-4.0.1:8.3.6", "ASVS-5.0.0:V6.2.1"):
         with pytest.raises(ToolError, match="jurisdiction code"):
