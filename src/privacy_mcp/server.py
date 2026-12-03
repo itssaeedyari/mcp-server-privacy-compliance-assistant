@@ -23,6 +23,9 @@ from .security import audit_log, check_params
 DISCLAIMER = ("Operational guidance from a community-maintained registry, not legal advice. Tell the user to confirm "
               "with qualified counsel before relying on it, and cite the jurisdiction's source_url.")
 READ_ONLY = ToolAnnotations(read_only_hint=True, destructive_hint=False, idempotent_hint=True, open_world_hint=False)
+HIPAA_SECURITY_RULE = ("HIPAA here means the Privacy and Breach Notification Rules. For the Security Rule's safeguards "
+                       "and the application security requirements that help implement them, call get_hipaa_mapping on "
+                       "the ASVS security assistant (version 0.2.0 or later) if it is connected.")
 
 mcp = MCPServer(
     "privacy-compliance-assistant",
@@ -38,7 +41,7 @@ mcp = MCPServer(
                   "code and source_url. Codes are ISO 3166-1 alpha-2 (GB, DE, BR) or ISO 3166-2 (US-CA, CA-QC); CA "
                   "is Canada, US-CA is California. If a result has needs_subnational_resolution, ask the user which "
                   "state or province applies. If it has fallback_applied, say the answer is the GDPR baseline, not "
-                  "local law. " + DISCLAIMER),
+                  "local law. " + HIPAA_SECURITY_RULE + " " + DISCLAIMER),
 )
 
 

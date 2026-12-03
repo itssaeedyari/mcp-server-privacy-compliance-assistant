@@ -25,6 +25,12 @@ def test_tools_registered_read_only():
     assert {t.name for t in tools} == TOOLS and all(t.annotations.read_only_hint for t in tools)
 
 
+def test_instructions_point_to_the_asvs_server_for_the_hipaa_security_rule():
+    instructions = server.mcp.instructions
+    assert "get_hipaa_mapping" in instructions and "Security Rule" in instructions
+    assert "Privacy and Breach Notification Rules" in instructions
+
+
 @pytest.mark.parametrize("call", [
     lambda: server.get_jurisdiction_compliance("GB"),
     lambda: server.get_jurisdiction_compliance("US"),
