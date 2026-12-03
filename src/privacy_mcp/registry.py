@@ -28,6 +28,9 @@ ALIASES = {"UK": "GB", "EL": "GR", "USA": "US",
 CODE = re.compile(r"[A-Z]{2}(?:-[A-Z0-9]{1,8})?")
 MIN_SCORE = 0.45
 MAX_MATCHES = 50  # short matches are cheap, and comparing several jurisdictions needs every rule of each
+# What a short search result keeps of a routing note (see Registry.resolve): the note's key, and its name there.
+LEAN_FLAGS = {"fallback_applied": "fallback", "needs_subnational_resolution": "needs_subnational_resolution",
+              "resolved_via": "resolved_via", "own_law_not_covered": "own_law_not_covered"}
 # Rules a search can return, in the order shown when a query names only a jurisdiction:
 # rule ID -> (title, record field with the value, unit, query words that select the rule).
 # TRANSFER has no value of its own: evaluate_transfer answers it for a destination.
@@ -311,7 +314,8 @@ class Registry:
         that names no rule lists the jurisdiction's rules in RULES order. "fallback": true when the answer is the
         EU GDPR baseline because no jurisdiction was named or the one named has no record;
         "needs_subnational_resolution": true when it is the federal baseline of a country named without its state
-        (US). total counts every
+        (US); "resolved_via": "parent" when a state or province without a record is answered with its country's,
+        plus "own_law_not_covered": true when it has a law of its own. total counts every
         match, so a caller sees when limit cut the list. detail: each match also carries its note, source_url and
         last_verified."""
         limit = min(max(1, limit), MAX_MATCHES)
@@ -334,10 +338,8 @@ class Registry:
 
     @staticmethod
     def _found(matches: list[dict], notes: list[dict | None], limit: int) -> dict:
-        flags = {flag: True for flag, key in (("fallback", "fallback_applied"),
-                                              ("needs_subnational_resolution", "needs_subnational_resolution"))
-                 if matches and any(note and note.get(key) for note in notes)}
-        return {"matches": matches[:limit], "total": len(matches), **flags}
+        flags = {LEAN_FLAGS[k]: v for note in notes if note for k, v in note.items() if k in LEAN_FLAGS and v}
+        return {"matches": matches[:limit], "total": len(matches), **(flags if matches else {})}
 
     # ------------------------------------------------------------------ comparison
 
