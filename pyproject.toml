@@ -1,6 +1,6 @@
 [project]
 name = "mcp-server-privacy-compliance-assistant"
-version = "0.2.2"
+version = "0.2.3"
 description = "Independent, community-maintained MCP server for multi-region data privacy compliance: GDPR, UK GDPR, CCPA/CPRA, LGPD, PIPL, DPDP and US state laws."
 readme = "README.md"
 license = "Apache-2.0"

@@ -4,6 +4,17 @@ Notable changes to this project, newest first. Each released version links to it
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-04
+
+One fix. The server, its tools and the registry are otherwise unchanged.
+
+### Fixed
+
+- **`search_privacy_rules` now says when a state or province is answered with its country's record.** A state or province without a record of its own (`US-WY`, `CA-ON`, `DE-BY`) is answered from its country's record, as in the other tools. The short search result now carries `"resolved_via": "parent"` when that happens, the same value the full results give in their `routing` note. Before, "US-WY breach" returned the federal value (60 days, `PRIVACY:US-FEDERAL:BREACH_NOTIFY`) with nothing to say that it is not Wyoming's own rule.
+  - For a US state the values are the federal sectoral rules only, and the state's own breach notification statute also applies. The tool description tells the assistant to say so.
+  - `"own_law_not_covered": true` is added when the state or province has its own privacy law that the registry does not cover yet (`CA-AB`, `CA-BC`): the country's values are then a baseline only.
+  - A state or province with its own record (`US-CA`, `CA-QC`) is not flagged.
+
 ## [0.2.2] - 2026-12-04
 
 One fix. The server, its tools and the registry are otherwise unchanged.
@@ -109,7 +120,8 @@ First release.
 - Guardrails: every result is marked advisory, inputs are capped, and the server never writes files, opens network connections or starts processes.
 - PyPI package `mcp-server-privacy-compliance-assistant`, a Docker image on ghcr.io and an MCP Registry entry.
 
-[Unreleased]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/compare/v0.2.2...develop
+[Unreleased]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/compare/v0.2.3...develop
+[0.2.3]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.2.3
 [0.2.2]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.2.2
 [0.2.1]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.2.1
 [0.2.0]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.2.0

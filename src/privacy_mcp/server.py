@@ -127,7 +127,10 @@ def search_privacy_rules(query: str, limit: int = 3, detail: bool = False) -> st
     for the whole record. fallback: true means no jurisdiction was recognized, or it has no record, and the values
     are the EU GDPR baseline, not local law. needs_subnational_resolution: true means the query named the US
     without a state: the values are the federal sectoral rules only, so ask which state applies and search again
-    with its code (US-CA)."""
+    with its code (US-CA). resolved_via: parent means the state or province named has no record of its own and
+    the values are its country's: say so. For a US state they are the federal sectoral rules only, and the state's
+    own breach notification statute also applies. own_law_not_covered: true means it has its own privacy law,
+    which the registry does not cover."""
     return compact(_advisory(get_registry().search(query, limit, detail=detail), full=detail))
 
 
