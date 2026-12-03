@@ -120,6 +120,14 @@ def test_us_without_a_state_is_flagged():
         assert any(m["id"].startswith("PRIVACY:US-FEDERAL:") for m in result["matches"]), query
     for query in ("US-CA breach", "US-FEDERAL breach", "California", "GB breach", "MX breach"):
         assert "needs_subnational_resolution" not in search(query), query
+    # a state or province without a record is answered with its country's, and says so
+    wy, ab, on = search("US-WY breach"), search("CA-AB breach"), search("PRIVACY:CA-ON:DSAR")
+    assert wy["resolved_via"] == "parent" and wy["matches"][0]["id"] == "PRIVACY:US-FEDERAL:BREACH_NOTIFY"
+    assert ab["resolved_via"] == "parent" and ab["own_law_not_covered"] is True
+    assert on["resolved_via"] == "parent" and on["matches"][0]["id"] == "PRIVACY:CA:DSAR"
+    assert not {"own_law_not_covered", "needs_subnational_resolution", "fallback"} & (set(wy) | set(on))
+    for query in ("US-CA breach", "CA-QC breach", "DE breach", "US breach", "MX breach"):
+        assert "resolved_via" not in search(query) and "own_law_not_covered" not in search(query), query
     # the transfer rules are federal, so the verdict for a 'US' origin holds in every state: no flag, no state to ask for
     assert json.loads(server.evaluate_cross_border_transfer("US", "CN")) == {
         "advisory_only": True, "id": "PRIVACY:US-FEDERAL:TRANSFER", "to": "CN", "status": "restricted", "risk": "high"}
