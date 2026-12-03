@@ -44,8 +44,8 @@ Records live in `src/privacy_mcp/data/jurisdictions/`, one file per region group
 | `status`, `effective_date` | `in_force` or `enacted_not_yet_effective`; the test suite checks they agree with `last_updated` |
 | `source_url`, `sources`, `last_verified` | The official text of the law, every source used to check the record, and when it was checked |
 | `consent_model` | `opt-in`, `opt-out` or `notice` |
-| `dsar_sla_days` | Calendar days to answer an access request; `null` when the law sets no fixed period |
-| `breach_notification_hours` | Deadline to notify the regulator, in hours (30 days = 720); `null` when there is no fixed deadline. `breach_notes` covers individuals and thresholds |
+| `dsar_deadline` | Time to answer an access request, as the law states it: `{"value": 45, "unit": "days"}` or `{"value": 1, "unit": "months"}`; `null` when the law sets no fixed period. Never convert: see the rule below the table |
+| `breach_deadline` | Deadline to report a breach, as the law states it: `{"value": 72, "unit": "hours"}` or `{"value": 3, "unit": "business days"}`; `null` when there is no fixed deadline. `breach_notes` says who must be told and covers thresholds |
 | `dpo_mandatory_conditions` | snake_case conditions under which a DPO or equivalent is mandatory |
 | `mandatory_disclosures`, `mandatory_ui_controls` | Privacy notice contents and the links or controls a UI must show |
 | `sensitive_data_consent` | `explicit-opt-in`, `opt-in`, `opt-out` or `notice` |
@@ -54,11 +54,13 @@ Records live in `src/privacy_mcp/data/jurisdictions/`, one file per region group
 | `transfer` | `adequate`, `conditional` and `prohibited` destinations, `mechanisms` for the rest, `restricted_risk`, `localization`, `notes`. US states use `{"same_as": "US-FEDERAL"}`; `domestic_free: false` marks sub-national regimes (Quebec, DIFC, ADGM) that restrict transfers to the rest of their own country |
 | `inherits` | EU member states inherit every field from `EU` and override only what national law changes |
 
+**Deadlines are recorded as the law states them, never converted.** The unit is `hours`, `days` (calendar days), `business days` or `months`. If the law says 30 days, record 30 days, not 720 hours; if it says 3 business days, not 72 hours; if it says one month, not 30 days. When a law sets several deadlines, record the one that starts at discovery or receipt and explain the others in the notes; do not add deadlines together. The note beside each deadline must name the same period in the same unit, and the test suite checks that it does.
+
 **Correcting a record:** change the value, add the official source to `sources`, set `last_verified` and bump `last_updated` in `meta.json`. If the change is not in force yet, say so in the notes with its date rather than changing the value early.
 
-**Adding a jurisdiction:** add a record with every field (see an existing record in the same file), add it to the phase sets in `tests/test_registry_data.py` if it belongs to the roadmap, and to the coverage table in the README. Sub-national records must be listed in their country's `sub_jurisdictions`.
+**Adding a jurisdiction:** add a record with every field (see an existing record in the same file), add it to the phase sets in `tests/test_registry_data.py` if it belongs to the roadmap, and to the coverage table on the wiki's [Jurisdictions and Coverage](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/wiki/Jurisdictions-and-Coverage) page. Sub-national records must be listed in their country's `sub_jurisdictions`.
 
-`tests/test_registry_data.py` checks every record: required fields and types, enums, https URLs, dates, consent profiles and overrides, transfer references and groups, inheritance, and phase coverage.
+`tests/test_registry_data.py` checks every record: required fields and types, enums, https URLs, dates, consent profiles and overrides, transfer references and groups, inheritance, that each deadline is stated in its own note, and phase coverage.
 
 ## Releases and hotfixes (maintainers)
 
@@ -87,11 +89,29 @@ Running the workflow by hand (**Actions → Release → Run workflow**) is a dry
 3. After the first release, open the `mcp-server-privacy-compliance-assistant` package under your GitHub profile's **Packages**, make it public, and link it to this repository.
 4. The MCP Registry needs no setup: the workflow's GitHub login proves you own the `io.github.itssaeedyari/` namespace.
 
-**Each release**
+**Release checklist**
 
-1. Bump the version in `pyproject.toml` and in both `version` fields of `server.json`, then run `uv lock`. `tests/test_release_metadata.py` fails if they disagree.
-2. Optionally do the dry run, then try the package from TestPyPI: `uvx --index https://test.pypi.org/simple/ --index-strategy unsafe-best-match mcp-server-privacy-compliance-assistant@X.Y.Z`.
-3. Publish the GitHub release for tag `vX.Y.Z` on `main`. PyPI never accepts the same version twice, so a fix after publishing needs a new patch version.
+Before the release:
+
+- [ ] Everything for the release is merged into `develop`, and CI is green.
+- [ ] If tools or coverage changed, the wiki's [Tools Reference](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/wiki/Tools-Reference) and [Jurisdictions and Coverage](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/wiki/Jurisdictions-and-Coverage) pages are updated.
+- [ ] If the README tour output changed, `docs/demo.gif` is re-rendered (see [Updating the demo GIF](#updating-the-demo-gif)).
+- [ ] A pull request into `develop` bumps the version in `pyproject.toml` and in both `version` fields of `server.json`, with `uv lock` run afterwards. `tests/test_release_metadata.py` fails if they disagree. In the same pull request, [`CHANGELOG.md`](CHANGELOG.md) moves the Unreleased entries under a heading for the new version and date, and gets a link for it.
+- [ ] Optional dry run: **Actions → Release → Run workflow** publishes to TestPyPI only. Then try the package: `uvx --index https://test.pypi.org/simple/ --index-strategy unsafe-best-match mcp-server-privacy-compliance-assistant@X.Y.Z`.
+
+The release:
+
+- [ ] Open a pull request from `develop` into `main` and merge it with **Create a merge commit**, never squash.
+- [ ] Publish the release: `gh release create vX.Y.Z --target main --generate-notes`.
+- [ ] Run `gh run watch` until every job of the Release workflow is green: PyPI, the ghcr.io image and the MCP Registry. PyPI never accepts the same version twice, so a fix after publishing needs a new patch version.
+
+After the release:
+
+- [ ] Open a pull request from `main` into `develop` and merge it with **Create a merge commit**, so `develop` is not behind `main`.
+- [ ] Update the wiki: the Docker version pin on the [Installation](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/wiki/Installation) page, and any page whose setup steps changed.
+- [ ] **Docker MCP Catalog** (`privacy-compliance-assistant`): if tools or their arguments changed, open a pull request to [docker/mcp-registry](https://github.com/docker/mcp-registry) that updates `servers/privacy-compliance-assistant/tools.json`. Docker's bot moves the pinned commit to the new `main` by itself.
+
+Glama, mcp.so, awesome-mcp-servers and the MCP Registry mirrors need nothing: they pick up the release by themselves. Update a listing only if its description becomes wrong.
 
 ## Setup
 
@@ -120,7 +140,7 @@ It needs the DejaVu Sans Mono font. Every result in the tour comes from a real c
 
 ## Keeping the server read-only
 
-No file writes, network calls or subprocesses in `src/`. `tests/test_read_only.py` enforces this. Every tool goes through the `@tool` decorator in `server.py`, which applies the input caps from `security.py`, adds the `advisory_only` flag and writes the audit log.
+No file writes, network calls or subprocesses in `src/`. `tests/test_read_only.py` enforces this. Every tool goes through the `@tool` decorator in `server.py`, which applies the input caps from `security.py`, adds the `advisory_only` flag and writes the audit log. A tool that returns compact JSON text (`search_privacy_rules`, `evaluate_cross_border_transfer`) is declared `-> str` and builds its result with `compact(_advisory(...))`. `uv run python benchmark_mcp.py` checks those results against the size, speed and ID targets.
 
 ## Pull requests
 

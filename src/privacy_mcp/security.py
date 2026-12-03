@@ -8,6 +8,7 @@ import sys
 from datetime import UTC, datetime
 
 PARAM_LIMIT = 40  # codes, data categories, tracking types
+PARAM_LIMITS = {"query": 200}
 MAX_LIST = 30
 AUDIT_ENV = "PRIVACY_MCP_AUDIT_LOG"
 
@@ -18,8 +19,9 @@ def check_params(arguments: dict) -> None:
         if isinstance(value, list) and len(value) > MAX_LIST:
             raise ValueError(f"{name} has {len(value)} items; the limit is {MAX_LIST}.")
         for v in items:
-            if isinstance(v, str) and len(v) > PARAM_LIMIT:
-                raise ValueError(f"{name} is {len(v):,} characters; the limit is {PARAM_LIMIT}.")
+            limit = PARAM_LIMITS.get(name, PARAM_LIMIT)
+            if isinstance(v, str) and len(v) > limit:
+                raise ValueError(f"{name} is {len(v):,} characters; the limit is {limit}.")
 
 
 def audit_log(**fields) -> None:

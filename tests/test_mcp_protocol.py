@@ -11,8 +11,8 @@ import sys
 from mcp import ClientSession
 from mcp.client.stdio import StdioServerParameters, stdio_client
 
-TOOLS = {"get_jurisdiction_compliance", "evaluate_cross_border_transfer", "get_consent_requirements",
-         "compare_jurisdictions"}
+TOOLS = {"search_privacy_rules", "get_jurisdiction_compliance", "evaluate_cross_border_transfer",
+         "get_consent_requirements", "compare_jurisdictions"}
 
 
 def run(scenario):
@@ -49,7 +49,7 @@ def test_every_tool_is_advisory_over_protocol():
     async def scenario(s):
         return [payload(await s.call_tool(name, args)) for name, args in [
             ("get_jurisdiction_compliance", {"jurisdiction_code": "GB"}),
-            ("evaluate_cross_border_transfer", {"origin_code": "GB", "destination_code": "IN"}),
+            ("evaluate_cross_border_transfer", {"origin_code": "GB", "destination_code": "IN", "detail": True}),
             ("get_consent_requirements", {"jurisdiction_code": "US-CA", "tracking_type": "advertising"}),
             ("compare_jurisdictions", {"jurisdiction_codes": ["GB", "EU", "US-CA", "BR"]}),
         ]], json.loads((await s.read_resource("privacy://registry/frameworks")).contents[0].text)
@@ -57,7 +57,25 @@ def test_every_tool_is_advisory_over_protocol():
     results, index = run(scenario)
     assert all(r["advisory_only"] is True and r["disclaimer"] for r in results)
     assert results[0]["jurisdiction"]["code"] == "GB" and results[0]["jurisdiction"]["regulator"]
+    assert results[0]["jurisdiction"]["id"] == "PRIVACY:GB"
     assert index["advisory_only"] is True and index["count"] >= 60
+    assert all(j["id"] == "PRIVACY:" + j["code"] for j in index["jurisdictions"])
+
+
+def test_lean_tools_send_compact_text_and_no_structured_copy():
+    async def scenario(s):
+        return (await s.call_tool("search_privacy_rules", {"query": "GDPR breach notification deadline"}),
+                await s.call_tool("evaluate_cross_border_transfer", {"origin_code": "GB", "destination_code": "US"}),
+                await s.call_tool("get_jurisdiction_compliance", {"jurisdiction_code": "GB"}))
+
+    search, transfer, full = run(scenario)
+    assert search.content[0].text == ('{"advisory_only":true,"matches":[{"id":"PRIVACY:EU:BREACH_NOTIFY",'
+                                      '"title":"Breach notification deadline","score":1.0,"value":72,'
+                                      '"unit":"hours"}],"total":1}')
+    assert transfer.content[0].text == ('{"advisory_only":true,"id":"PRIVACY:GB:TRANSFER","to":"US",'
+                                        '"status":"conditional","risk":"low"}')
+    assert search.structured_content is None and transfer.structured_content is None
+    assert payload(full)["jurisdiction"]["id"] == "PRIVACY:GB" and payload(full)["disclaimer"]
 
 
 def test_errors_are_reported_and_session_survives():

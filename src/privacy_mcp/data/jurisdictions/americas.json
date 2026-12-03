@@ -25,10 +25,10 @@
       "regulator_url": "https://www.gov.br/anpd/",
       "consent_model": "opt-in",
       "lawful_bases_required": true,
-      "dsar_sla_days": 15,
+      "dsar_deadline": {"value": 15, "unit": "days"},
       "dsar_notes": "Confirmation of processing or access: in simplified form immediately, or as a clear and complete statement within 15 days of the data subject's request (Art. 19, II). The complete statement covers origin, absence of records, criteria used and purposes.",
-      "breach_notification_hours": 72,
-      "breach_notes": "Resolution CD/ANPD 15/2024: when a security incident may cause relevant risk or damage to data subjects, the controller notifies the ANPD and the affected data subjects within 3 business days of learning that personal data were affected (stored here as 72 h; business days make the real window longer). Missing details may be added within 20 business days. Keep an incident record for at least 5 years.",
+      "breach_deadline": {"value": 3, "unit": "business days"},
+      "breach_notes": "Resolution CD/ANPD 15/2024: when a security incident may cause relevant risk or damage to data subjects, the controller notifies the ANPD and the affected data subjects within 3 business days of learning that personal data were affected. Missing details may be added within 20 business days. Keep an incident record for at least 5 years.",
       "dpo_mandatory_conditions": [
         "controller_not_small_processing_agent",
         "small_processing_agent_with_high_risk_processing"
@@ -100,9 +100,9 @@
       "regulator_url": "https://www.priv.gc.ca/",
       "consent_model": "opt-in",
       "lawful_bases_required": false,
-      "dsar_sla_days": 30,
+      "dsar_deadline": {"value": 30, "unit": "days"},
       "dsar_notes": "Respond with due diligence and within 30 days of receipt (s. 8(3)). Extension of up to 30 more days if meeting the limit would unreasonably interfere with operations or consultations are needed, or longer to convert to an alternative format; the extension notice must go out within the first 30 days (s. 8(4)). No answer in time is a deemed refusal.",
-      "breach_notification_hours": null,
+      "breach_deadline": null,
       "breach_notes": "Breach of security safeguards creating a real risk of significant harm (RROSH): report to the OPC as soon as feasible after determining the breach occurred (s. 10.1), notify affected individuals directly as soon as feasible, and notify other organizations or government institutions that can reduce the harm. Keep a record of every breach, reportable or not, for 24 months from the day the breach is determined (Breach of Security Safeguards Regulations s. 6). Knowingly failing to report, notify or keep records is an offence.",
       "dpo_mandatory_conditions": [
         "all_organizations"
@@ -173,9 +173,9 @@
       "regulator_url": "https://www.cai.gouv.qc.ca/",
       "consent_model": "opt-in",
       "lawful_bases_required": false,
-      "dsar_sla_days": 30,
+      "dsar_deadline": {"value": 30, "unit": "days"},
       "dsar_notes": "The person in charge of protection of personal information must answer access or rectification requests in writing within 30 days of receipt; no answer in time is a deemed refusal (s. 32). No extension is provided. Since 2024-09-22, computerized data collected from the person must on request be released in a structured, commonly used technological format.",
-      "breach_notification_hours": null,
+      "breach_deadline": null,
       "breach_notes": "Confidentiality incident (unauthorized access, use or disclosure, loss, or other breach of protection): take reasonable steps to reduce the risk. If there is a risk of serious injury, notify the CAI promptly using its form, and notify each person whose information is involved (s. 3.5). Notice to individuals may be withheld only while it could hamper a criminal or regulatory investigation. Keep a register of every incident, including non-serious ones, for at least 5 years after the business became aware of it; give the CAI a copy on request.",
       "dpo_mandatory_conditions": [
         "all_enterprises"
@@ -250,10 +250,10 @@
       "regulator_url": "https://cppa.ca.gov/",
       "consent_model": "opt-out",
       "lawful_bases_required": false,
-      "dsar_sla_days": 45,
+      "dsar_deadline": {"value": 45, "unit": "days"},
       "dsar_notes": "Requests to know, delete and correct: respond within 45 calendar days, extendable once by 45 more days (90 total) if the consumer is told within the first 45. Confirm receipt within 10 business days; act on opt-out of sale/sharing and limit requests within 15 business days. From 2027-01-01 (SB 923) deletion also covers personal information obtained from other sources, and online-only businesses must offer an online request method.",
-      "breach_notification_hours": 1080,
-      "breach_notes": "Separate statute: Cal. Civ. Code 1798.82 (businesses; 1798.29 for agencies), amended by SB 446 (signed 2025-10-03, effective 2026-01-01). Notify affected California residents within 30 calendar days of discovering or being told of the breach, subject to delay for legitimate law-enforcement needs. If more than 500 residents are notified, send a sample copy of the notice to the Attorney General within 15 calendar days of notifying residents. 1080 h = 30 + 15 days, the latest AG deadline counted from discovery. CCPA 1798.150 private right of action for breaches caused by unreasonable security: USD 107-799 per consumer per incident or actual damages.",
+      "breach_deadline": {"value": 30, "unit": "days"},
+      "breach_notes": "Separate statute: Cal. Civ. Code 1798.82 (businesses; 1798.29 for agencies), amended by SB 446 (signed 2025-10-03, effective 2026-01-01). Notify affected California residents within 30 calendar days of discovering or being told of the breach, subject to delay for legitimate law-enforcement needs. If more than 500 residents are notified, send a sample copy of the notice to the Attorney General within 15 calendar days of notifying residents. The deadline recorded here is the 30 days for residents; the Attorney General's copy follows it. CCPA 1798.150 private right of action for breaches caused by unreasonable security: USD 107-799 per consumer per incident or actual damages.",
       "dpo_mandatory_conditions": [],
       "mandatory_disclosures": [
         "Notice at collection: categories of personal and sensitive personal information, purposes, whether sold or shared, retention period per category",
@@ -330,9 +330,9 @@
       "regulator_url": "https://www.ftc.gov/",
       "consent_model": "notice",
       "lawful_bases_required": false,
-      "dsar_sla_days": 30,
+      "dsar_deadline": {"value": 30, "unit": "days"},
       "dsar_notes": "No general federal access right. HIPAA right of access (45 CFR 164.524): act within 30 days of the request, with one extension of up to 30 days if the individual gets written reasons within the first 30. A final Privacy Rule published 2026-11-19 (effective 2027-01-18, compliance 2027-07-17) cuts this to as soon as practicable and no later than 15 calendar days, still with one 30-day extension; a shorter state deadline counts as what is practicable, and portal access must be free. FERPA gives parents and eligible students access to education records under its own timeline.",
-      "breach_notification_hours": 1440,
+      "breach_deadline": {"value": 60, "unit": "days"},
       "breach_notes": "No general federal breach statute; state laws apply. HIPAA Breach Notification Rule (45 CFR 164.400-414): notify individuals without unreasonable delay and within 60 days of discovery; notify HHS within 60 days if 500+ people are affected, or within 60 days after the end of the calendar year for smaller breaches; notify prominent media when more than 500 residents of one state or jurisdiction are affected. Business associates tell the covered entity. GLBA Safeguards Rule (16 CFR 314.4(j), in force since May 2024): non-bank financial institutions notify the FTC within 30 days of discovering unauthorized acquisition of unencrypted data of 500+ consumers. The 1440 h value is HIPAA's 60-day HHS deadline.",
       "dpo_mandatory_conditions": [
         "hipaa_covered_entity_privacy_and_security_official",
@@ -387,7 +387,7 @@
     "US-FEDERAL.transfer: the rule that government-related data has no bulk threshold comes from the DSP's design; the 28 CFR 202.222 definition was not opened today",
     "US-FEDERAL.max_penalty: amounts are the 45 CFR 160.404 regulatory table; HHS's 2019 enforcement-discretion notice (lower annual caps for tiers 1-3) was not checked",
     "US-FEDERAL.dsar_notes: the 2026 final rule's dates (effective 2027-01-18, compliance 2027-07-17) are computed from the 2026-11-19 publication and the 60/240-day DATES text; the published 45 CFR 164.524 text was not opened",
-    "US-CA.breach_notification_hours: leginfo blocked automated access, so SB 446's deadlines (30 days to residents, AG sample copy within 15 days of resident notice) come from law-firm summaries. 1080 h (30+15 days) is derived, and it is unclear whether time to determine scope or restore systems extends the 30 days",
+    "US-CA.breach_deadline: leginfo blocked automated access, so SB 446's deadlines (30 days to residents, AG sample copy within 15 days of resident notice) come from law-firm summaries, and it is unclear whether time to determine scope or restore systems extends the 30 days",
     "US-CA.effective_date: 2020-01-01 (CPRA amendments 2023-01-01) is from memory and was not re-checked today",
     "US-CA.dsar_notes: the regulatory 10-business-day receipt confirmation and 15-business-day opt-out deadlines were not re-checked today",
     "US-CA.consent: GPC duty cited to CCPA regs s.7025 from memory; the regulation text was not opened",
