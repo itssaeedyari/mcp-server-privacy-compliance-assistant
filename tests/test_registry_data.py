@@ -14,6 +14,7 @@ from privacy_mcp.registry import (
     RISKS,
     TRACKING_TYPES,
     UNIT_HOURS,
+    country,
     get_registry,
 )
 
@@ -104,6 +105,16 @@ def test_consent(code):
         assert set(override) <= {"opt_in_required", "opt_out_link_required", "notes"}, f"{code}: {override}"
     consent = REG.consent(REG.records[code])
     assert all(isinstance(t["opt_in_required"], bool) for t in consent["tracking"].values())
+
+
+def test_states_share_the_federal_transfer_rules():
+    """evaluate_cross_border_transfer answers 'US' with the federal verdict and asks for no state: that holds only
+    while no state has transfer rules of its own."""
+    for country_code, entry in REG.meta["fragmented"].items():
+        federal = REG.transfer_rules(REG.records[entry["federal"]])
+        for code, record in REG.records.items():
+            if country(code) == country_code:
+                assert REG.transfer_rules(record) is federal, code
 
 
 @pytest.mark.parametrize("code", CODES)
