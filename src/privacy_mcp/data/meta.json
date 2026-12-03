@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.0.0",
-  "last_updated": "2026-12-02",
+  "schema_version": "2.0.0",
+  "last_updated": "2026-12-04",
   "baseline": "EU",
   "groups": {
     "EU": ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU",

@@ -25,12 +25,15 @@ Statutory deadlines, thresholds and penalties come from a bundled, versioned reg
 
 | Tool | Ask it | Returns |
 |---|---|---|
+| `search_privacy_rules` | "GDPR breach notification deadline", "How long for a DSAR in California?", "PRIVACY:BR:CHILDREN" | Up to 3 rule IDs (at most 50) with their value and unit, and `total`, the number that matched: `{"id":"PRIVACY:EU:BREACH_NOTIFY","title":"Breach notification deadline","score":1.0,"value":72,"unit":"hours"}`. With `detail=true`: each rule's note (its conditions, exceptions and who must be told by when), source and last-verified date. Rules: `DSAR`, `BREACH_NOTIFY`, `CONSENT`, `CHILDREN`, `SENSITIVE`, `GPC`, `TRANSFER` |
 | `get_jurisdiction_compliance` | "What does LGPD require?", "What applies to children's data in Quebec?" | Framework, regulator, consent model, lawful bases, DSAR deadline, breach notification window, DPO conditions, mandatory disclosures and UI controls, children's age threshold, maximum penalty, transfer rules, effective date and sources. `data_category`: `standard`, `sensitive` or `children` |
-| `evaluate_cross_border_transfer` | "Can we host UK user data in the US?", "Can our Chinese subsidiary send HR data to Germany?" | `adequacy_status` (`adequate`, `conditional`, `restricted` or `prohibited`), the legal mechanisms required (EU SCCs, UK IDTA, EU-US Data Privacy Framework, China CAC security assessment and so on), a `risk_level` and warnings |
+| `evaluate_cross_border_transfer` | "Can we host UK user data in the US?", "Can our Chinese subsidiary send HR data to Germany?" | `status` (`adequate`, `conditional`, `restricted` or `prohibited`) and `risk`. With `detail=true`: the reason, the legal mechanisms required (EU SCCs, UK IDTA, EU-US Data Privacy Framework, China CAC security assessment and so on), warnings and sources |
 | `get_consent_requirements` | "What does our cookie banner need in France?", "Do we have to honor GPC in Colorado?" | `opt_in_required`, `opt_out_link_required`, `honor_gpc_signal` and the elements the banner must show, for `essential`, `analytics`, `advertising` or `ai_training` |
 | `compare_jurisdictions` | "We launch in the UK, EU, California and Brazil: what's the strictest bar?" | A side-by-side matrix, the strictest overlapping value per field (the highest common denominator), which jurisdictions set it, and the fields that differ |
 
-**Resource:** `privacy://registry/frameworks` is the index of every jurisdiction, with its code, framework, regulator, phase, status, effective date, source URL and last-verified date.
+**Resource:** `privacy://registry/frameworks` is the index of every jurisdiction, with its ID, code, framework, regulator, phase, status, effective date, source URL and last-verified date.
+
+**IDs:** every jurisdiction record has a canonical ID, `PRIVACY:<code>` (`PRIVACY:US-CA`), and every rule in it `PRIVACY:<code>:<RULE>` (`PRIVACY:US-CA:BREACH_NOTIFY`). Results carry them in `id`, and every tool takes them wherever it takes a code, along with the law names `GDPR`, `CCPA`, `CPRA`, `LGPD`, `PIPL` and `DPDP`. `"fallback": true` on a lean result means the values are the EU GDPR baseline, not local law.
 
 Parameters, limits and errors are in the [Tools Reference](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/wiki/Tools-Reference).
 
@@ -85,7 +88,17 @@ For HIPAA, the two servers split the work: this one covers the Privacy and Breac
 
 ## Example result
 
-`evaluate_cross_border_transfer("GB", "US")`, shortened:
+`search_privacy_rules` and `evaluate_cross_border_transfer` answer in one line of compact JSON, with IDs and values only. A deadline keeps the unit the law states (`72 hours`, `30 days`, `3 business days`, `2 months`) and is never converted. A value is the headline number: pass `detail=true` for the note that qualifies it before you act on it.
+
+```json
+{"advisory_only":true,"matches":[{"id":"PRIVACY:US-CA:DSAR","title":"DSAR response deadline","score":1.0,"value":45,"unit":"days"}],"total":1}
+```
+
+```json
+{"advisory_only":true,"id":"PRIVACY:GB:TRANSFER","to":"US","status":"conditional","risk":"low"}
+```
+
+`evaluate_cross_border_transfer("GB", "US", detail=true)` adds the reasoning, shortened here:
 
 ```json
 {
@@ -100,6 +113,7 @@ For HIPAA, the two servers split the work: this one covers the Privacy and Breac
     "..."
   ],
   "origin": {
+    "id": "PRIVACY:GB",
     "code": "GB",
     "framework": "UK GDPR & Data Protection Act 2018 (as amended by the Data (Use and Access) Act 2025) & PECR 2003",
     "source_url": "https://www.legislation.gov.uk/eur/2016/679/contents"
@@ -110,8 +124,8 @@ For HIPAA, the two servers split the work: this one covers the Privacy and Breac
 
 ## Guardrails
 
-- **Advisory only:** every tool result and the registry resource carry `"advisory_only": true` and a disclaimer telling the assistant to say the result is operational guidance, not legal advice.
-- **Deterministic:** statutory timelines, thresholds and penalties are read from the registry. The server instructions tell the assistant never to answer them from memory, and to cite the `source_url`.
+- **Advisory only:** every tool result and the registry resource carry `"advisory_only": true`. Full results also carry a disclaimer telling the assistant to say the result is operational guidance, not legal advice; the two lean results leave it to the server instructions, to stay small.
+- **Deterministic:** statutory timelines, thresholds and penalties are read from the registry. The server instructions tell the assistant never to answer them from memory, and to cite the `source_url`. Every tool description tells it to cite IDs exactly as returned.
 - **Auditable:** every record has `effective_date`, `source_url`, `sources` and `last_verified`; the registry has a `schema_version` and `last_updated`. Changes go through pull requests that cite official sources (see [CONTRIBUTING](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/blob/main/CONTRIBUTING.md)).
 - **Read-only and offline:** no file writes, network calls or subprocesses (enforced by a test). Inputs are capped and validated against the code format before use.
 

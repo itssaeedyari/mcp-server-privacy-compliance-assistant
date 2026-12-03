@@ -13,6 +13,7 @@ from privacy_mcp.registry import (
     CONSENT_STRICTNESS,
     RISKS,
     TRACKING_TYPES,
+    UNIT_HOURS,
     get_registry,
 )
 
@@ -28,8 +29,8 @@ FIELDS = {  # field -> allowed types (None allowed where listed)
     **{f: str for f in ("framework", "regulator", "dsar_notes", "breach_notes", "sensitive_data_notes",
                          "children_notes", "max_penalty", "name")},
     "lawful_bases_required": bool,
-    "dsar_sla_days": (int, type(None)),
-    "breach_notification_hours": (int, type(None)),
+    "dsar_deadline": (dict, type(None)),
+    "breach_deadline": (dict, type(None)),
     "children_age_threshold": (int, type(None)),
     "dpo_mandatory_conditions": list,
     "mandatory_disclosures": list,
@@ -81,8 +82,16 @@ def test_record(code):
     assert date.fromisoformat(r["last_verified"]) <= UPDATED
     effective = date.fromisoformat(r["effective_date"])
     assert (r["status"] == "enacted_not_yet_effective") == (effective > UPDATED), f"{code}: status vs effective_date"
-    for n in ("dsar_sla_days", "breach_notification_hours", "children_age_threshold"):
-        assert r[n] is None or 0 < r[n] < 10_000, f"{code}.{n}"
+    assert r["children_age_threshold"] is None or 0 < r["children_age_threshold"] < 100, code
+    for field, note in (("dsar_deadline", "dsar_notes"), ("breach_deadline", "breach_notes")):
+        if (period := r[field]) is not None:
+            assert set(period) == {"value", "unit"} and period["unit"] in UNIT_HOURS, f"{code}.{field}"
+            assert isinstance(period["value"], int) and 0 < period["value"] < 1000, f"{code}.{field}"
+            # as the law states it: the note beside it names the same period, in the same unit
+            number = "|".join({str(period["value"]), {1: "one", 2: "two"}.get(period["value"], "")} - {""})
+            unit = {"hours": "hours?", "days": "(?:calendar )?days?", "business days": "(?:business|working) days?",
+                    "months": "months?"}[period["unit"]]
+            assert re.search(rf"\b(?:{number})[ -]{unit}\b", r[note], re.IGNORECASE), f"{code}.{field} vs {note}"
 
 
 @pytest.mark.parametrize("code", CODES)

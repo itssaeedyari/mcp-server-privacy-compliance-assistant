@@ -25,9 +25,9 @@
       "regulator_url": "https://www.edoeb.admin.ch/en",
       "consent_model": "notice",
       "lawful_bases_required": false,
-      "dsar_sla_days": 30,
+      "dsar_deadline": {"value": 30, "unit": "days"},
       "dsar_notes": "Information is in general due within 30 days and free of charge (Art. 25(6)-(7) FADP); if more time is needed the controller must say so within the 30 days and give the new deadline. The Federal Council allows a fee only where the effort is disproportionate. Minimum content (Art. 25(2)) includes the data, purpose, retention, source, automated decisions and recipients incl. countries abroad.",
-      "breach_notification_hours": null,
+      "breach_deadline": null,
       "breach_notes": "Controller notifies the FDPIC as soon as possible when a breach is likely to result in a high risk to the person's personality or fundamental rights (Art. 24(1) FADP); no fixed hour limit. Report via the FDPIC DataBreach portal with the Art. 15 DPO content; missing details may follow. Processors tell the controller as soon as possible about any breach, whatever the risk. Individuals are informed when needed for their protection or if the FDPIC asks (Art. 24(4)), judged separately from the high-risk test. Not notifying is not itself a criminal offence, but the FDPIC can order it.",
       "dpo_mandatory_conditions": [
         "federal_body"
@@ -134,9 +134,9 @@
       "regulator_url": "https://www.edpb.europa.eu/",
       "consent_model": "opt-in",
       "lawful_bases_required": true,
-      "dsar_sla_days": 30,
+      "dsar_deadline": {"value": 1, "unit": "months"},
       "dsar_notes": "One month from receipt (Art. 12(3)), extendable by two further months where needed because of complexity or the number of requests; the requester must be told of the extension and why within the first month. Free of charge; a reasonable fee or refusal is possible only for manifestly unfounded or excessive requests.",
-      "breach_notification_hours": 72,
+      "breach_deadline": {"value": 72, "unit": "hours"},
       "breach_notes": "Controller notifies the competent (lead) supervisory authority without undue delay and, where feasible, within 72 hours of becoming aware, unless the breach is unlikely to result in a risk (Art. 33); a late notice must give reasons. Processors tell the controller without undue delay. Individuals are informed without undue delay when the risk is high (Art. 34). Every breach is recorded internally. The Digital Omnibus proposal (96 hours, high-risk threshold) is still in negotiation and not law.",
       "dpo_mandatory_conditions": [
         "public_authority",
@@ -279,9 +279,9 @@
       "regulator_url": "https://ico.org.uk/",
       "consent_model": "opt-in",
       "lawful_bases_required": true,
-      "dsar_sla_days": 30,
+      "dsar_deadline": {"value": 1, "unit": "months"},
       "dsar_notes": "One month, starting when the request is received or, if later, when ID or a permitted fee arrives; extendable by two further months for complex or numerous requests. The clock stops while the controller waits for clarification it reasonably needs (e.g. large volumes of data). Only a reasonable and proportionate search is required (DUAA s.78, in force since Royal Assent and treated as effective from 2024-01-01). The statutory timing rules (DUAA s.76) apply to requests received from 2026-02-05.",
-      "breach_notification_hours": 72,
+      "breach_deadline": {"value": 72, "unit": "hours"},
       "breach_notes": "Controller notifies the ICO without undue delay and, where feasible, within 72 hours unless the breach is unlikely to result in a risk (UK GDPR Art. 33); individuals are told without undue delay when the risk is high (Art. 34). Processors tell the controller without undue delay. Public telecoms providers' PECR breach deadline moved from 24 to 72 hours under the DUAA.",
       "dpo_mandatory_conditions": [
         "public_authority",

@@ -9,6 +9,7 @@ commands shown in the tour change. Every value shown comes from a real tool call
 Pass frames_dir to also save the last frame of each scene as PNG for a visual check.
 """
 
+import json
 import sys
 from pathlib import Path
 
@@ -127,8 +128,9 @@ def short(text, n: int) -> str:
     return text if len(text) <= n else text[: n - 1] + "…"
 
 
-def hours(h) -> str:
-    return "no fixed deadline" if h is None else f"{h} hours"
+def period(p) -> str:
+    """A deadline as the law states it: {"value": 3, "unit": "business days"} -> '3 business days'."""
+    return "no fixed deadline" if not p or p.get("value") is None else f"{p['value']} {p['unit']}"
 
 
 def kv(key: str, value, color: str = "white", ms: int = 130) -> None:
@@ -144,7 +146,8 @@ def flags(c: dict) -> None:
 
 
 def strictest(label: str, item: dict, fmt=str) -> None:
-    out(seg("      " + label.ljust(16), "dim"), seg(fmt(item["value"]).ljust(16), "white", True),
+    text = period(item) if "unit" in item else fmt(item["value"])  # a deadline carries its own unit
+    out(seg("      " + label.ljust(16), "dim"), seg(text.ljust(16), "white", True),
         seg("set by " + ", ".join(item["from"]), "purple"), ms=160)
 
 
@@ -158,7 +161,7 @@ ads_de = server.get_consent_requirements("DE", "advertising")
 ai_gb = server.get_consent_requirements("GB", "ai_training")
 TRANSFERS = [("GB", "US", "standard"), ("FR", "IN", "standard"), ("CN", "US", "standard"),
              ("US-CA", "CN", "sensitive")]
-transfers = [server.evaluate_cross_border_transfer(*t) for t in TRANSFERS]
+transfers = [json.loads(server.evaluate_cross_border_transfer(*t, detail=True)) for t in TRANSFERS]
 LAUNCH = ["GB", "EU", "US-CA", "BR"]
 launch = server.compare_jurisdictions(LAUNCH)["strictest"]
 mx = server.get_jurisdiction_compliance("MX")
@@ -178,7 +181,7 @@ for line in ('{', '  "mcpServers": {', '    "privacy": {', '      "command": "uv
 out("")
 out(seg(f"privacy-mcp: loaded {len(reg.records)} jurisdictions (registry {reg.meta['schema_version']}, updated "
         f"{reg.meta['last_updated']})", "dim"), ms=300)
-out(seg("✓ ", "green", True), seg("4 tools · 1 resource", "white", True),
+out(seg("✓ ", "green", True), seg("5 tools · 1 resource", "white", True),
     "  over stdio, read-only, offline, every answer advisory_only", ms=1100)
 hold(2600)
 
@@ -187,8 +190,8 @@ you("We launch in Brazil next month. What do we owe users if we're breached?")
 tool("get_jurisdiction_compliance", '("BR")')
 kv("framework", br["framework"])
 kv("regulator", br["regulator"])
-kv("DSAR deadline", f"{br['dsar_sla_days']} days", "yellow")
-kv("breach window", hours(br["breach_notification_hours"]), "yellow")
+kv("DSAR deadline", period(br["dsar_deadline"]), "yellow")
+kv("breach window", period(br["breach_deadline"]), "yellow")
 kv("max penalty", br["max_penalty"], "orange")
 kv("source", br["source_url"], "blue", ms=900)
 out("")
@@ -229,8 +232,8 @@ out("")
 you("We launch in the UK, EU, California and Brazil. What's the strictest bar?")
 tool("compare_jurisdictions", f"({LAUNCH})".replace("'", '"'))
 strictest("consent", launch["consent_model"])
-strictest("DSAR deadline", launch["dsar_sla_days"], lambda v: f"{v} days")
-strictest("breach window", launch["breach_notification_hours"], hours)
+strictest("DSAR deadline", launch["dsar_deadline"])
+strictest("breach window", launch["breach_deadline"])
 strictest("children under", launch["children_age_threshold"])
 strictest("honor GPC", launch["honor_gpc_signal"], lambda v: str(v).lower())
 hold(3400)
