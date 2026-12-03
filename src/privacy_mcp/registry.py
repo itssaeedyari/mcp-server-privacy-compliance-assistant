@@ -308,7 +308,9 @@ class Registry:
         'PRIVACY:US-CA:DSAR' or 'California'. An exact rule ID answers alone. Otherwise the jurisdictions the query
         names are routed like any code, and each rule scores the share of the remaining words it covers; a query
         that names no rule lists the jurisdiction's rules in RULES order. "fallback": true when the answer is the
-        EU GDPR baseline because no jurisdiction was named or the one named has no record. total counts every
+        EU GDPR baseline because no jurisdiction was named or the one named has no record;
+        "needs_subnational_resolution": true when it is the federal baseline of a country named without its state
+        (US). total counts every
         match, so a caller sees when limit cut the list. detail: each match also carries its note, source_url and
         last_verified."""
         limit = min(max(1, limit), MAX_MATCHES)
@@ -331,8 +333,10 @@ class Registry:
 
     @staticmethod
     def _found(matches: list[dict], notes: list[dict | None], limit: int) -> dict:
-        fallback = matches and any(note and note.get("fallback_applied") for note in notes)
-        return {"matches": matches[:limit], "total": len(matches), **({"fallback": True} if fallback else {})}
+        flags = {flag: True for flag, key in (("fallback", "fallback_applied"),
+                                              ("needs_subnational_resolution", "needs_subnational_resolution"))
+                 if matches and any(note and note.get(key) for note in notes)}
+        return {"matches": matches[:limit], "total": len(matches), **flags}
 
     # ------------------------------------------------------------------ comparison
 

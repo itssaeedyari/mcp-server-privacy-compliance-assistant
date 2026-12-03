@@ -4,6 +4,17 @@ Notable changes to this project, newest first. Each released version links to it
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-04
+
+Two fixes. The server, its tools and the registry are otherwise unchanged.
+
+### Fixed
+
+- **`search_privacy_rules` now says when a query names the US without a state.** The result then carries `"needs_subnational_resolution": true`, the flag `get_jurisdiction_compliance("US")` already returns. The values are the federal sectoral rules (`PRIVACY:US-FEDERAL`), not a state's law: "US breach notification deadline" returns 60 days, where California's is 30 days. In 0.2.0 that result had no flag, so the federal value could be read as the rule for the whole country. The assistant is told to ask which state applies and to search again with its code (`US-CA`).
+  - A query that names a state (`US-CA`, `California`) or `US-FEDERAL` itself is not flagged.
+  - The short transfer verdict is not flagged for a `US` origin, because it needs no state: every state's transfer rules are the federal ones, and a test now checks that this stays true.
+- **Error messages keep their opening quote.** An error that starts with the rejected input read `Germany' is not a jurisdiction code`; it now reads `'Germany' is not a jurisdiction code`.
+
 ## [0.2.0] - 2026-12-04
 
 Deadline and threshold questions now get a rule ID and an exact value instead of a full record. A new search tool answers in about 70 tokens where a jurisdiction lookup takes about 2,000, the transfer check gives its verdict in about 25 instead of about 900, and every record and rule has a canonical ID. Deadlines are now given in the unit the law itself uses and are never converted. **This release changes what `evaluate_cross_border_transfer` returns and renames the two deadline fields of every record.**
@@ -88,7 +99,8 @@ First release.
 - Guardrails: every result is marked advisory, inputs are capped, and the server never writes files, opens network connections or starts processes.
 - PyPI package `mcp-server-privacy-compliance-assistant`, a Docker image on ghcr.io and an MCP Registry entry.
 
-[Unreleased]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/compare/v0.2.0...develop
+[Unreleased]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/compare/v0.2.1...develop
+[0.2.1]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.2.1
 [0.2.0]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.2.0
 [0.1.1]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.1.1
 [0.1.0]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.1.0
