@@ -113,6 +113,18 @@ def test_fallback_is_flagged():
     assert "fallback" not in search("EU breach notification")
 
 
+def test_us_without_a_state_is_flagged():
+    for query in ("US breach", "US", "usa DSAR", "PRIVACY:US:BREACH_NOTIFY", "GB and US breach"):
+        result = search(query)
+        assert result["needs_subnational_resolution"] is True and "fallback" not in result, query
+        assert any(m["id"].startswith("PRIVACY:US-FEDERAL:") for m in result["matches"]), query
+    for query in ("US-CA breach", "US-FEDERAL breach", "California", "GB breach", "MX breach"):
+        assert "needs_subnational_resolution" not in search(query), query
+    # the transfer rules are federal, so the verdict for a 'US' origin holds in every state and needs no flag
+    assert json.loads(server.evaluate_cross_border_transfer("US", "CN")) == {
+        "advisory_only": True, "id": "PRIVACY:US-FEDERAL:TRANSFER", "to": "CN", "status": "restricted", "risk": "high"}
+
+
 def test_codes_route_as_in_the_other_tools():
     assert ids("US breach") == ["PRIVACY:US-FEDERAL:BREACH_NOTIFY"]      # no federal law: the federal baseline
     assert ids("US-WY breach") == ["PRIVACY:US-FEDERAL:BREACH_NOTIFY"]   # no record of its own: its country

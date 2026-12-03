@@ -86,7 +86,7 @@ def tool(fn):
             return result if lean else _advisory(result)
         except (ValueError, KeyError) as e:
             status, error = "error", type(e).__name__
-            raise ToolError(str(e).strip("'\"")) from e
+            raise ToolError(str(e.args[0]) if e.args else str(e)) from e  # str(KeyError) would add quotes
         except Exception as e:
             status, error = "error", type(e).__name__
             raise
@@ -125,7 +125,9 @@ def search_privacy_rules(query: str, limit: int = 3, detail: bool = False) -> st
     exceptions and who must be told by when. Pass detail=true to add note, source_url and last_verified to each
     match, and do so before you give the user a deadline to act on; call get_jurisdiction_compliance with the id
     for the whole record. fallback: true means no jurisdiction was recognized, or it has no record, and the values
-    are the EU GDPR baseline, not local law."""
+    are the EU GDPR baseline, not local law. needs_subnational_resolution: true means the query named the US
+    without a state: the values are the federal sectoral rules only, so ask which state applies and search again
+    with its code (US-CA)."""
     return compact(_advisory(get_registry().search(query, limit, detail=detail), full=detail))
 
 
@@ -176,6 +178,7 @@ def evaluate_cross_border_transfer(origin_code: str, destination_code: str, data
             "status": result["adequacy_status"], "risk": result["risk_level"]}
     if result.get("routing", {}).get("fallback_applied"):
         lean["fallback"] = True
+    # No state flag for a 'US' origin: every state's transfer rules are the federal ones (test_registry_data checks).
     return compact(_advisory(lean, full=False))
 
 

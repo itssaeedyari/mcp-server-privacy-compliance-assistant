@@ -245,3 +245,8 @@ def test_compare_routes_codes():
 def test_bad_input_is_a_clear_error(call, message):
     with pytest.raises(ToolError, match=message):
         call()
+
+
+def test_an_error_quotes_the_input_in_full():
+    with pytest.raises(ToolError, match="^'Germany' is not a jurisdiction code"):
+        server.get_jurisdiction_compliance("Germany")
