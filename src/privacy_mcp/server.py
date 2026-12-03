@@ -178,7 +178,6 @@ def evaluate_cross_border_transfer(origin_code: str, destination_code: str, data
             "status": result["adequacy_status"], "risk": result["risk_level"]}
     if result.get("routing", {}).get("fallback_applied"):
         lean["fallback"] = True
-    # No state flag for a 'US' origin: every state's transfer rules are the federal ones (test_registry_data checks).
     return compact(_advisory(lean, full=False))
 
 
