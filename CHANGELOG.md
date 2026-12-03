@@ -4,6 +4,15 @@ Notable changes to this project, newest first. Each released version links to it
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-12-04
+
+One fix. The server, its tools and the registry are otherwise unchanged.
+
+### Fixed
+
+- **The short transfer verdict now says when the origin has its own privacy law that the registry does not cover.** `evaluate_cross_border_transfer` answers a transfer from Alberta or British Columbia (`CA-AB`, `CA-BC`) with Canada's rules, because the registry does not hold those provinces' own laws yet. The short verdict now carries `"own_law_not_covered": true` in that case, so the verdict is read as a baseline only. Before, only the full result (`detail=true`) said so, in its `routing` note.
+  - Nothing else is flagged. Where the country's law is the one that applies (`CA-ON`, `US-WY`, `US`), the verdict is unchanged.
+
 ## [0.2.3] - 2026-12-04
 
 One fix. The server, its tools and the registry are otherwise unchanged.
@@ -120,7 +129,8 @@ First release.
 - Guardrails: every result is marked advisory, inputs are capped, and the server never writes files, opens network connections or starts processes.
 - PyPI package `mcp-server-privacy-compliance-assistant`, a Docker image on ghcr.io and an MCP Registry entry.
 
-[Unreleased]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/compare/v0.2.3...develop
+[Unreleased]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/compare/v0.2.4...develop
+[0.2.4]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.2.4
 [0.2.3]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.2.3
 [0.2.2]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.2.2
 [0.2.1]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.2.1
