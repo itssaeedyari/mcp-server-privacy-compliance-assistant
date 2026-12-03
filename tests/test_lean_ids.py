@@ -120,9 +120,13 @@ def test_us_without_a_state_is_flagged():
         assert any(m["id"].startswith("PRIVACY:US-FEDERAL:") for m in result["matches"]), query
     for query in ("US-CA breach", "US-FEDERAL breach", "California", "GB breach", "MX breach"):
         assert "needs_subnational_resolution" not in search(query), query
-    # the transfer rules are federal, so the verdict for a 'US' origin holds in every state and needs no flag
+    # the transfer rules are federal, so the verdict for a 'US' origin holds in every state: no flag, no state to ask for
     assert json.loads(server.evaluate_cross_border_transfer("US", "CN")) == {
         "advisory_only": True, "id": "PRIVACY:US-FEDERAL:TRANSFER", "to": "CN", "status": "restricted", "risk": "high"}
+    full = json.loads(server.evaluate_cross_border_transfer("US", "CN", detail=True))
+    assert "routing" not in full and full["origin"]["requested"] == "US" and full["origin"]["code"] == "US-FEDERAL"
+    assert json.loads(server.evaluate_cross_border_transfer("MX", "CN", detail=True))["routing"]["fallback_applied"]
+    assert json.loads(server.evaluate_cross_border_transfer("US-WY", "CN", detail=True))["routing"]["resolved_via"] == "parent"
 
 
 def test_codes_route_as_in_the_other_tools():

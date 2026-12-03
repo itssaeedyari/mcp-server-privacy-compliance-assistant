@@ -252,7 +252,8 @@ class Registry:
                   "required_mechanisms": mechanisms, "warnings": warnings,
                   "origin_transfer_notes": rules.get("notes"), "origin_localization": rules.get("localization"),
                   "sources": o_rec.get("sources", [o_rec["source_url"]])}
-        if o_note:
+        # 'US' without a state needs no note: every state's transfer rules are the federal ones (test_registry_data)
+        if o_note and not o_note.get("needs_subnational_resolution"):
             result["routing"] = o_note
         return result
 
