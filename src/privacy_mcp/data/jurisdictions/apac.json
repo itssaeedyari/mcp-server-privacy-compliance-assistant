@@ -26,9 +26,9 @@
       "regulator_url": "https://www.oaic.gov.au/",
       "consent_model": "notice",
       "lawful_bases_required": false,
-      "dsar_sla_days": 30,
+      "dsar_deadline": {"value": 30, "unit": "days"},
       "dsar_notes": "APP 12: agencies must respond within 30 calendar days; organisations within a reasonable period (OAIC guidance: generally no more than 30 calendar days). Give access in the form requested where reasonable. Organisations may charge a non-excessive fee for giving access (not for making the request); agencies may not charge. Refusals need written reasons and complaint options. APP 13 correction requests follow the same timing.",
-      "breach_notification_hours": null,
+      "breach_deadline": null,
       "breach_notes": "Notifiable Data Breaches scheme (Part IIIC): an eligible data breach is unauthorised access, disclosure or loss of personal information likely to cause serious harm that remedial action has not prevented. An entity that suspects one must take reasonable steps to assess it within 30 calendar days. Once it has reasonable grounds to believe one has occurred, it must give the OAIC a statement and notify affected individuals (directly, or by publication if that is impracticable) as soon as practicable. No fixed hour deadline.",
       "dpo_mandatory_conditions": [
         "australian_government_agency"
@@ -109,9 +109,9 @@
       "regulator_url": "https://www.cac.gov.cn/",
       "consent_model": "opt-in",
       "lawful_bases_required": true,
-      "dsar_sla_days": null,
+      "dsar_deadline": null,
       "dsar_notes": "PIPL Arts. 44-50 give rights to know, access, copy, port, correct, delete and get an explanation. Art. 50 requires a convenient request channel and written reasons for refusals but sets no deadline. Recommended (non-binding) national standards fill the gap: GB/T 35273-2020 says answer within 30 days; GB/T 45574-2025 (sensitive PI, effective 2025-11-01) sets 15 working days for requests about children under 14; GB/T 46901-2025 on portability requests applies from 2026-07-01. A CAC draft for processors of 10M+ people (Aug 2026) proposes 15 working days for deletion replies and complaints and 30 working days for portability.",
-      "breach_notification_hours": 1,
+      "breach_deadline": {"value": 1, "unit": "hours"},
       "breach_notes": "Shortest deadline: under the CAC Administrative Measures for Reporting National Cybersecurity Incidents (in force 2025-11-01), a critical information infrastructure operator (CIIO) must report an incident graded 'relatively major' or above within 1 hour to its protection department and public security; other network operators must report such incidents to the provincial CAC within 4 hours. A leak of PI of over 1 million people is at least 'relatively major' (over 10 million 'major', over 100 million 'particularly major'); loss of important data also qualifies. A review report is due within 30 days after the incident is handled. Separately, PIPL Art. 57 requires immediate remediation and notice to the regulator and affected individuals for any leak, tampering or loss of PI (no hour limit); notice to individuals may be skipped if the measures effectively prevent harm, unless the regulator requires it.",
       "dpo_mandatory_conditions": [
         "processing_over_1m_individuals",
@@ -186,9 +186,9 @@
       "regulator_url": "https://www.dpbi.gov.in/",
       "consent_model": "opt-in",
       "lawful_bases_required": true,
-      "dsar_sla_days": 90,
+      "dsar_deadline": {"value": 90, "unit": "days"},
       "dsar_notes": "Rights to a summary of data and processing, correction, completion, updating, erasure, grievance redress and nomination (ss. 11-14). Rule 14 requires each data fiduciary (and consent manager) to publish how to make requests and a grievance response period of no more than 90 days; the government's explainer reads this as covering access, correction, updating and erasure requests. A person must use the fiduciary's grievance route before complaining to the Board. Applies from 2027-05-13.",
-      "breach_notification_hours": 72,
+      "breach_deadline": {"value": 72, "unit": "hours"},
       "breach_notes": "Every personal data breach is notifiable; there is no harm or size threshold. Rule 7: tell each affected person without delay (what happened, likely consequences, mitigation, steps they can take, a contact), and tell the Board without delay with a short description, then send a detailed report (updated facts, causes, mitigation, who caused it, prevention, and the notices sent to people) within 72 hours of becoming aware, or longer if the Board allows on written request. Applies from 2027-05-13. Separately, CERT-In directions under the IT Act already require cyber incidents, including data breaches, to be reported to CERT-In within 6 hours.",
       "dpo_mandatory_conditions": [
         "significant_data_fiduciary"
@@ -251,9 +251,9 @@
       "regulator_url": "https://www.ppc.go.jp/en/",
       "consent_model": "notice",
       "lawful_bases_required": false,
-      "dsar_sla_days": null,
+      "dsar_deadline": null,
       "dsar_notes": "Requests to disclose retained personal data, correct it, stop using or erase it, and to see third-party provision records must be handled without delay; no fixed number of days. Since 2022 people can ask for electronic disclosure. Operators must publish request procedures and may charge a reasonable fee for disclosure. The 2026 amendment (not yet in force) makes stop-use requests easier for under-16s and facial feature data.",
-      "breach_notification_hours": null,
+      "breach_deadline": null,
       "breach_notes": "Report to the PPC (or a delegated ministry) and notify affected people when a leak, loss or damage of personal data, or a risk of it, involves special care-required data, data whose misuse could cause financial loss, an unlawful purpose such as a cyberattack, or more than 1,000 people. A preliminary report is due promptly (PPC guidance: about 3-5 days after becoming aware) and a final report within 30 days, or 60 days for unlawful-purpose cases. People must be told promptly. The 2026 amendment (not yet in force) allows alternative measures instead of individual notice where risk is low, waives some preliminary reports, lets single-person misdelivery final reports be batched, and makes unlawful third-party provision reportable.",
       "dpo_mandatory_conditions": [],
       "mandatory_disclosures": [
@@ -326,9 +326,9 @@
       "regulator_url": "https://www.pipc.go.kr/eng/index.do",
       "consent_model": "opt-in",
       "lawful_bases_required": true,
-      "dsar_sla_days": 10,
+      "dsar_deadline": {"value": 10, "unit": "days"},
       "dsar_notes": "Access requests must be answered within 10 days under the Enforcement Decree; if access is limited, refused or delayed for a valid reason, the person is told why within that period. Correction, deletion and suspension requests follow the same 10-day timing. Since 2024 people can also ask for an explanation of, or refuse, fully automated decisions that significantly affect them (Art. 37-2).",
-      "breach_notification_hours": 72,
+      "breach_deadline": {"value": 72, "unit": "hours"},
       "breach_notes": "Tell affected people within 72 hours of learning of a breach (website posting for at least 30 days if contact details are unknown), and report to the PIPC or KISA within 72 hours when 1,000+ people are affected, sensitive or unique identifying information is involved, or the breach came from unauthorised outside access (any number of people). Since 2026-09-11 a 'breach' also covers forgery, alteration and damage (e.g. ransomware), and people must be notified within 72 hours of learning of a possible breach, before it is confirmed, with a follow-up once it is confirmed or ruled out.",
       "dpo_mandatory_conditions": [
         "all_personal_information_controllers"
@@ -401,9 +401,9 @@
       "regulator_url": "https://www.pdpc.gov.sg/",
       "consent_model": "opt-in",
       "lawful_bases_required": true,
-      "dsar_sla_days": 30,
+      "dsar_deadline": {"value": 30, "unit": "days"},
       "dsar_notes": "Respond to access and correction requests as soon as reasonably possible. If the organisation cannot respond within 30 days of the request, it must tell the person in writing within those 30 days when it will be able to (Personal Data Protection Regulations 2021). A reasonable fee may be charged for access, with a written estimate first. Access covers the data held and how it was used or disclosed in the past year.",
-      "breach_notification_hours": 72,
+      "breach_deadline": {"value": 3, "unit": "days"},
       "breach_notes": "A breach is notifiable if it is likely to cause significant harm (prescribed classes of data) or affects 500 or more people. Assess it reasonably and quickly (PDPC expects within 30 days of becoming aware); then notify the PDPC as soon as practicable and no later than 3 calendar days after deciding it is notifiable. Where significant harm is likely, notify affected individuals as soon as practicable, at the same time as or after notifying the PDPC (exceptions for effective remedial action or law-enforcement instructions). Data intermediaries must alert the organisation without undue delay.",
       "dpo_mandatory_conditions": [
         "all_organisations"
@@ -440,25 +440,25 @@
     }
   ],
   "open_questions": [
-    "CN.dsar_sla_days: PIPL sets no deadline; 30 days (GB/T 35273-2020) and 15 working days (GB/T 45574-2025, children only) come from recommended standards, read via secondary summaries, not the standard texts.",
-    "CN.breach_notification_hours: 1 hour applies only to CIIOs for 'relatively major' or worse incidents; other network operators have 4 hours; below the thresholds only PIPL Art. 57 'immediately' applies. Grading thresholds taken from a Mayer Brown summary, not the CAC annex.",
+    "CN.dsar_deadline: PIPL sets no deadline; 30 days (GB/T 35273-2020) and 15 working days (GB/T 45574-2025, children only) come from recommended standards, read via secondary summaries, not the standard texts.",
+    "CN.breach_deadline: 1 hour applies only to CIIOs for 'relatively major' or worse incidents; other network operators have 4 hours; below the thresholds only PIPL Art. 57 'immediately' applies. Grading thresholds taken from a Mayer Brown summary, not the CAC annex.",
     "CN.max_penalty: amended CSL fine tiers (RMB 500,000 general, RMB 10 million severe) come from secondary summaries; renumbered CSL articles not checked.",
     "IN.effective_date: 18 months from Gazette date 2025-11-13 gives 2027-05-13; PIB says the Rules were notified 2025-11-14, and some trackers use 2027-05-14.",
     "IN.status: the Jan 2026 MeitY proposal to compress the timeline to 12 months had not been notified per Oct-Nov 2026 trackers; MeitY gazette not checked directly for a later notification.",
     "IN.regulator_url: dpbi.gov.in returned HTTP 403 and is cited only by Wikipedia; not confirmed as the Board's official site.",
     "IN.transfer.localization: no official confirmation found on whether any data has yet been specified for SDF localisation under Rule 13(4); RBI 2018 directive cited from knowledge, not re-read.",
-    "JP.breach_notification_hours: preliminary report has no fixed statutory deadline (PPC guidance about 3-5 days); the fixed deadline is the final report at 30 days (720 h), or 60 days (1440 h) for unlawful-purpose cases. Current PPC Rules Arts. 7-8 not re-read (English rules on the PPC site are the 2016 version).",
+    "JP.breach_deadline: preliminary report has no fixed statutory deadline (PPC guidance about 3-5 days); the fixed deadline is the final report at 30 days, or 60 days for unlawful-purpose cases. Current PPC Rules Arts. 7-8 not re-read (English rules on the PPC site are the 2016 version).",
     "JP.children_age_threshold: 16 comes from the 2026 amendment, which is not yet in force; until then only PPC Q&A guidance (about 12-15) applies.",
     "JP.max_penalty: current criminal penalties for order breaches and false reports are from knowledge of APPI Arts. 178-184; only the database offence and JPY 100M corporate fine were confirmed in the PPC amendment table (English statute page returned 403).",
     "JP.source_url: e-Gov page rendered only its header via fetch; law ID 415AC0000000057 (Act No. 57 of 2003) not confirmed from page text.",
     "KR.max_penalty: KRW 5 billion revenue-absent cap and 40% reduction come from BKL and Law Times summaries, not the statute text.",
-    "KR.dsar_sla_days: 10-day deadline is in the Enforcement Decree; not re-read today (law.go.kr page showed no article text).",
+    "KR.dsar_deadline: 10-day deadline is in the Enforcement Decree; not re-read today (law.go.kr page showed no article text).",
     "KR.transfer.adequate: PIPC notice names the EU as recognised (Sept 2025); unclear whether Iceland, Liechtenstein and Norway are covered.",
     "SG.children_age_threshold: 13 is PDPC guidance, not statute; guidance text not re-read today.",
     "SG.dsar_notes: 30-day rule from the PDP Regulations 2021 and the 3-day/500-person breach rules not re-read from SSO today (web search budget ran out).",
     "AU.children_age_threshold: 15 is an OAIC guidance presumption; the Children's Online Privacy Code is due to be registered by 2026-12-10 and its final age and consent rules were not available.",
     "AU.transfer.adequate: no prescribed countries found in secondary sources (2026); Privacy Regulations 2013 not checked directly.",
     "AU.max_penalty: body-corporate figures for ss. 13H and 13K apply the standard 5x multiplier; OAIC pages returned 403, so this was not confirmed against OAIC guidance.",
-    "AU.dsar_sla_days: 30 days is statutory only for agencies; for organisations it is OAIC guidance on a 'reasonable period'."
+    "AU.dsar_deadline: 30 days is statutory only for agencies; for organisations it is OAIC guidance on a 'reasonable period'."
   ]
 }

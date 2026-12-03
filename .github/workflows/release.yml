@@ -46,7 +46,7 @@ jobs:
           import asyncio
           from privacy_mcp import server
           from privacy_mcp.registry import get_registry
-          assert len(get_registry().records) >= 60 and len(asyncio.run(server.mcp.list_tools())) == 4
+          assert len(get_registry().records) >= 60 and len(asyncio.run(server.mcp.list_tools())) == 5
           print('wheel OK')"
 
       - uses: actions/upload-artifact@v4
