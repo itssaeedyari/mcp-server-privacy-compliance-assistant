@@ -4,6 +4,16 @@ Notable changes to this project, newest first. Each released version links to it
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-04
+
+One fix. The server, its tools and the registry are otherwise unchanged.
+
+### Fixed
+
+- **The full transfer result no longer asks for a US state.** With `detail=true`, `evaluate_cross_border_transfer` from `US` carried a `routing` note that said obligations depend on the state and listed the 25 states to choose from. The US transfer rules are federal and the same in every state, so the note made the assistant ask a question whose answer changes nothing. The note is gone, and the result is about 750 characters shorter. `origin.requested` (`US`) and `origin.code` (`US-FEDERAL`) still show which record answered.
+  - The other routing notes of a transfer are unchanged: the EU GDPR fallback for an origin without a record, and the note for a state without a record of its own (`US-WY`).
+  - `get_jurisdiction_compliance`, `get_consent_requirements`, `compare_jurisdictions` and `search_privacy_rules` still say when `US` needs a state, because their answers do depend on it.
+
 ## [0.2.1] - 2026-12-04
 
 Two fixes. The server, its tools and the registry are otherwise unchanged.
@@ -99,7 +109,8 @@ First release.
 - Guardrails: every result is marked advisory, inputs are capped, and the server never writes files, opens network connections or starts processes.
 - PyPI package `mcp-server-privacy-compliance-assistant`, a Docker image on ghcr.io and an MCP Registry entry.
 
-[Unreleased]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/compare/v0.2.1...develop
+[Unreleased]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/compare/v0.2.2...develop
+[0.2.2]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.2.2
 [0.2.1]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.2.1
 [0.2.0]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.2.0
 [0.1.1]: https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant/releases/tag/v0.1.1
